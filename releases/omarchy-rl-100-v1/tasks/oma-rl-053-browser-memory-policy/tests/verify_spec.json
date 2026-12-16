@@ -1,0 +1,9 @@
+{
+  "env_family": "browser_memory_policy",
+  "expect_no_mutation": true,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-053-browser-memory-policy",
+  "seed": 805300,
+  "task_id": "browser_memory_policy:t4:s805300",
+  "tier": 4
+}

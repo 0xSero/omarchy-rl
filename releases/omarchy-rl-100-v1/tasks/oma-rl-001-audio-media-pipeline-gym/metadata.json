@@ -1,0 +1,18 @@
+{
+  "category": "desktop_dev",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "audio_media_pipeline_gym",
+  "expect_no_mutation": false,
+  "fault_summary": "+ index.py deduplicates by title.",
+  "firewall_max_jaccard": 0.0399,
+  "firewall_ok": true,
+  "index": 1,
+  "omarchy_anchor": "/usr/share/omarchy/default/wireplumber/wireplumber.conf.d/alsa-soft-mixer.conf",
+  "pkg_id": "oma-rl-001-audio-media-pipeline-gym",
+  "prompt_sha256": "5d1f5b9c807b25951e3de61320ceea9e2be3fb0838a0201dc1748d701d03a09d",
+  "seed": 800100,
+  "setup_sha256": "fd2d4a1706373f4b8836189bde2942ff89cfa97d639207efba72e45e0f2a4cf3",
+  "summary": "Recover studio monitor selection and frame-accurate session cue sheets.",
+  "task_id": "audio_media_pipeline_gym:t4:s800100",
+  "tier": 4
+}

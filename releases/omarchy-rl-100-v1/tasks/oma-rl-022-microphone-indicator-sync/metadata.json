@@ -1,0 +1,18 @@
+{
+  "category": "plugins_apps",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "microphone_indicator_sync",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Derives the indicator from the initial state.",
+  "firewall_max_jaccard": 0.0322,
+  "firewall_ok": true,
+  "index": 22,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-audio-input-mute",
+  "pkg_id": "oma-rl-022-microphone-indicator-sync",
+  "prompt_sha256": "1b5ae3691cba0b24d300720798ddd446b38323147a374b756414335343ed0062",
+  "seed": 802200,
+  "setup_sha256": "2d54680dab1cc6d2592fb1c556d33fb8bc43b6c645d8b28dca1dc2732926ffec",
+  "summary": "Synchronize the microphone mute indicator and on-screen feedback with the observed post-toggle state.",
+  "task_id": "microphone_indicator_sync:t3:s802200",
+  "tier": 3
+}

@@ -1,0 +1,9 @@
+{
+  "env_family": "systemd_user_env_import",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-042-systemd-user-env-import",
+  "seed": 804200,
+  "task_id": "systemd_user_env_import:t3:s804200",
+  "tier": 3
+}

@@ -1,0 +1,9 @@
+{
+  "env_family": "optional_tool_migration",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-080-optional-tool-migration",
+  "seed": 808001,
+  "task_id": "optional_tool_migration:t4:s808001",
+  "tier": 4
+}

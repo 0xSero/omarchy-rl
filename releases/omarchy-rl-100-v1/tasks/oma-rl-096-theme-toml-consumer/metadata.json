@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "theme_toml_consumer",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.054,
+  "firewall_ok": true,
+  "index": 96,
+  "omarchy_anchor": "omawrite#34 + omacalc#17",
+  "pkg_id": "oma-rl-096-theme-toml-consumer",
+  "prompt_sha256": "b3554eae4cc5a0fc5c396d7ffdc5bc870fe075a4e45c1b67e175a2bdf87f4048",
+  "seed": 809605,
+  "setup_sha256": "1f07419bfd0ad110dbb8d36b1fe83e913d236cd36ee51bdf3a465a4451c8d648",
+  "summary": "Recover colors from flat theme files with quoted comments and bare hex values.",
+  "task_id": "theme_toml_consumer:t2:s809605",
+  "tier": 2
+}

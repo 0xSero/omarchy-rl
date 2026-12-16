@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "systemd_user_env_import",
+  "expect_no_mutation": false,
+  "fault_summary": "Two or three across \u22652 files where available. Condition moves to .service.d/session.conf.",
+  "firewall_max_jaccard": 0.0262,
+  "firewall_ok": true,
+  "index": 42,
+  "omarchy_anchor": "omarchy#22512",
+  "pkg_id": "oma-rl-042-systemd-user-env-import",
+  "prompt_sha256": "0a3c1276d4a6d8a33466df3c8b5c0c92a41575c6787d52f33a74d3c5469a85ae",
+  "seed": 804200,
+  "setup_sha256": "ab5028f4017568877d6e22dfe2897c3286c524626e1b98f67414e36a3057fa6d",
+  "summary": "Restore a session variable before the user manager evaluates its service condition.",
+  "task_id": "systemd_user_env_import:t3:s804200",
+  "tier": 3
+}

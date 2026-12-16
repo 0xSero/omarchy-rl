@@ -1,0 +1,9 @@
+{
+  "env_family": "cpu_allowlist_migration",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-060-cpu-allowlist-migration",
+  "seed": 806001,
+  "task_id": "cpu_allowlist_migration:t2:s806001",
+  "tier": 2
+}

@@ -1,0 +1,18 @@
+{
+  "category": "plugins_apps",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "vault_stylesheet_sync",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Creates .obsidian in ordinary directories.",
+  "firewall_max_jaccard": 0.0372,
+  "firewall_ok": true,
+  "index": 48,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-theme-set-obsidian",
+  "pkg_id": "oma-rl-048-vault-stylesheet-sync",
+  "prompt_sha256": "e470cb7f619d38427a5d8f1a50e7e3a5f82d3e14a0de7110efa546c992ba976d",
+  "seed": 804800,
+  "setup_sha256": "b7fe93cd3e115fdcbea7366ee8d8595d7f38c168f93cd5173df79ac0d991eecb",
+  "summary": "Distribute a rendered stylesheet to valid Obsidian vaults while preserving existing theme metadata.",
+  "task_id": "vault_stylesheet_sync:t3:s804800",
+  "tier": 3
+}

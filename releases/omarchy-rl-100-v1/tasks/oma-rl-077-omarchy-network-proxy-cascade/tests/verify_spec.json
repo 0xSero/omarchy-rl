@@ -1,0 +1,9 @@
+{
+  "env_family": "omarchy_network_proxy_cascade",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-077-omarchy-network-proxy-cascade",
+  "seed": 807700,
+  "task_id": "omarchy_network_proxy_cascade:t2:s807700",
+  "tier": 2
+}

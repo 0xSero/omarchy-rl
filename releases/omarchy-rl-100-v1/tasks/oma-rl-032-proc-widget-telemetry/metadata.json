@@ -1,0 +1,18 @@
+{
+  "category": "plugins_apps",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "proc_widget_telemetry",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Uses locale decimal separators or wrong precision.",
+  "firewall_max_jaccard": 0.0287,
+  "firewall_ok": true,
+  "index": 32,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-system-stats",
+  "pkg_id": "oma-rl-032-proc-widget-telemetry",
+  "prompt_sha256": "5a1f273ad956007f7d3d80a773485528238062c03aeef531e37fadef2fe68bad",
+  "seed": 803200,
+  "setup_sha256": "8d7e961c52f54eb86d5676d87ca5cf1990d1a4172f88389a021adc20b1a1cbe5",
+  "summary": "Convert proc snapshots into the exact numeric stream consumed by the system statistics widget.",
+  "task_id": "proc_widget_telemetry:t3:s803200",
+  "tier": 3
+}

@@ -1,0 +1,1 @@
+Check that switching distribution tools off and on preserves personal mise settings. Inspect /home/omarchy/default-tools and follow README.md. Only repair default-tools.sh if necessary. Preserve all fixtures. Work only in this user's profile. Keep /usr/share/omarchy untouched. If everything already works, leave all files unchanged.

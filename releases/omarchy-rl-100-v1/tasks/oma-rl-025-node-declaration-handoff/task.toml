@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-025-node-declaration-handoff"
+description = "Retire an obsolete global Node latest pin only once the system declaration is active."
+
+[metadata]
+task_id = "node_declaration_handoff:t4:s802500"
+family = "node_declaration_handoff"
+category = "desktop_dev"
+difficulty_tier = "T4"
+difficulty_label = "Ultra-Hard (T4)"
+expect_no_mutation = false
+seed = 802500
+horizon_turns = 24
+omarchy_anchor = "/usr/share/omarchy/migrations/1792343099.sh"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

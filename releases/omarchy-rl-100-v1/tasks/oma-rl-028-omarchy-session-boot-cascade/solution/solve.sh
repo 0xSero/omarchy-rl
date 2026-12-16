@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/session-workbench
+printf '%s' c2V0IC1ldQp3aGlsZSByZWFkIC1yIGFwcDsgZG8KICBwcmludGYgJ2V4ZWMtb25jZSA9IGVudiBXQVlMQU5EX0RJU1BMQVk9JXMgJXNcbicgIiRXQVlMQU5EX0RJU1BMQVkiICIkYXBwIgpkb25lIDwgIiRQUk9GSUxFL2FwcHMubGlzdCIK | base64 -d > /home/omarchy/session-workbench/autostart.sh
+mkdir -p /home/omarchy/session-workbench
+printf '%s' c2V0IC1ldQppZiBbWyAkSURMRV9QT0xJQ1kgPT0gZW5hYmxlZCBdXTsgdGhlbgogIGxvY2s9JExPQ0tfU0VDT05EUwogIGlkbGU9JElETEVfU0VDT05EUwogIFtbICRsb2NrID1+IF5bMS05XVswLTldKiQgJiYgJGlkbGUgPX4gXlsxLTldWzAtOV0qJCBdXQogICgoIDAgPCBsb2NrICYmIGxvY2sgPCBpZGxlICkpCiAgcHJpbnRmICdleGVjLW9uY2UgPSBlbnYgTE9DS19TRUNPTkRTPSVzIElETEVfU0VDT05EUz0lcyBoeXByaWRsZVxuJyAiJGxvY2siICIkaWRsZSIKZWxzZQogIFtbICRJRExFX1BPTElDWSA9PSBkaXNhYmxlZCBdXQpmaQo= | base64 -d > /home/omarchy/session-workbench/policy.sh
+mkdir -p /home/omarchy/session-workbench
+printf '%s' c2V0IC1hCmZvciBwcm9maWxlIGluICIkUFJPRklMRSIvZW52LmQvKi5jb25mOyBkbwogIHNvdXJjZSAiJHByb2ZpbGUiCmRvbmUKc2V0ICthCg== | base64 -d > /home/omarchy/session-workbench/profile.sh

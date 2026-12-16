@@ -1,0 +1,1 @@
+Check that audio startup waits for every bound SoundWire peripheral without delaying other machines. Inspect /home/omarchy/wait-sdw and follow README.md. Only repair wait-sdw.sh if necessary. Preserve all fixtures. Work only in this user's profile. Keep /usr/share/omarchy untouched. If everything already works, leave all files unchanged.

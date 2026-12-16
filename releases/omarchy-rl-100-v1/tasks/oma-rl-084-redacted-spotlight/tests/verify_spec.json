@@ -1,0 +1,9 @@
+{
+  "env_family": "redacted_spotlight",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-084-redacted-spotlight",
+  "seed": 808400,
+  "task_id": "redacted_spotlight:t3:s808400",
+  "tier": 3
+}

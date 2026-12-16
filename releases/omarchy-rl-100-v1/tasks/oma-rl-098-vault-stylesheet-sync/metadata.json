@@ -1,0 +1,18 @@
+{
+  "category": "plugins_apps",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "vault_stylesheet_sync",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0372,
+  "firewall_ok": true,
+  "index": 98,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-theme-set-obsidian",
+  "pkg_id": "oma-rl-098-vault-stylesheet-sync",
+  "prompt_sha256": "e470cb7f619d38427a5d8f1a50e7e3a5f82d3e14a0de7110efa546c992ba976d",
+  "seed": 809802,
+  "setup_sha256": "3edb5f42627e686ec54c1b25ff24e38138274f9b408e06ad87f4b503dc10d38e",
+  "summary": "Distribute a rendered stylesheet to valid Obsidian vaults while preserving existing theme metadata.",
+  "task_id": "vault_stylesheet_sync:t4:s809802",
+  "tier": 4
+}

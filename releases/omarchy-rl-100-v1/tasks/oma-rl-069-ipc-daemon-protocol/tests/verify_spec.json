@@ -1,0 +1,9 @@
+{
+  "env_family": "ipc_daemon_protocol",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-069-ipc-daemon-protocol",
+  "seed": 806901,
+  "task_id": "ipc_daemon_protocol:t2:s806901",
+  "tier": 2
+}

@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "systemd_service_mesh",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0393,
+  "firewall_ok": true,
+  "index": 91,
+  "omarchy_anchor": "/usr/share/omarchy/default/systemd/user/omarchy-clock-resync.timer",
+  "pkg_id": "oma-rl-091-systemd-service-mesh",
+  "prompt_sha256": "e19fc788c1aae924239f0d80933fdf3e1e593d0c4f9abc20cbc8318fdc0e556f",
+  "seed": 809100,
+  "setup_sha256": "89fd5b4267d38b1d23c01e82974d7bb8acfe022199250cdacaab8ac888b29cfc",
+  "summary": "Recover systemd user activation, ordering and command overrides.",
+  "task_id": "systemd_service_mesh:t3:s809100",
+  "tier": 3
+}

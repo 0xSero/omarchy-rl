@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "graphical_slice_budget",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Overwrites the destination in place and leaves an extra temporary file.",
+  "firewall_max_jaccard": 0.0432,
+  "firewall_ok": true,
+  "index": 64,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-apply-high-memory",
+  "pkg_id": "oma-rl-064-graphical-slice-budget",
+  "prompt_sha256": "c8dcf9b42eee55513c28c19b7fb8f93661fc8ad6356203d97dd11a93e1db9f02",
+  "seed": 806400,
+  "setup_sha256": "48102232afeb8b26694c9f9aeaa592a2b3ffc8d122a0e12dc1765553b705371b",
+  "summary": "Calculate a graphical slice limit from installed RAM and publish the drop-in atomically.",
+  "task_id": "graphical_slice_budget:t4:s806400",
+  "tier": 4
+}

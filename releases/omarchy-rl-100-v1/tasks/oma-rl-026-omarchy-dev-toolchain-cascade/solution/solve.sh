@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/project-check
+printf '%s' c2V0IC1ldQpleHBvcnQgTk9ERV9QSU49IiQxIgpleHBvcnQgUFJPSkVDVD0iJDIiCmV4cG9ydCBQQVRIPSIkUFdEL3NoaW1zOiRQV0Qvc3lzdGVtOiRQQVRIIgpiYXNoIGJ1aWxkLnNoCmJhc2ggcHJlLWNvbW1pdAo= | base64 -d > /home/omarchy/project-check/activate.sh
+mkdir -p /home/omarchy/project-check
+printf '%s' aW1wb3J0IHRvbWxsaWIKCmRlZiByZXNvbHZlKHByb2plY3QpOgogICAgY29uZmlnID0gcHJvamVjdCAvICJtaXNlLnRvbWwiCiAgICBmYWxsYmFjayA9IHByb2plY3QgLyAiLnRvb2wtdmVyc2lvbnMiCiAgICBpZiBjb25maWcuZXhpc3RzKCk6CiAgICAgICAgZGF0YSA9IHRvbWxsaWIubG9hZHMoY29uZmlnLnJlYWRfdGV4dCgpKQogICAgICAgIHJldHVybiBkYXRhWyJ0b29scyJdWyJub2RlIl0KICAgIHJldHVybiBkaWN0KGxpbmUuc3BsaXQoKSBmb3IgbGluZSBpbiBmYWxsYmFjay5yZWFkX3RleHQoKS5zcGxpdGxpbmVzKCkpWyJub2RlIl0K | base64 -d > /home/omarchy/project-check/pins.py
+mkdir -p /home/omarchy/project-check
+printf '%s' c2V0IC1ldQp3aGlsZSBJRlM9IHJlYWQgLXIgZmlsZTsgZG8KICAgIGlmIFtbICRmaWxlID09ICoudHMgXV07IHRoZW4KICAgICAgICBub2RlIGZvcm1hdCAtLWNoZWNrICIkZmlsZSIKICAgIGZpCmRvbmUgPCAiJFBST0pFQ1Qvc3RhZ2VkIgo= | base64 -d > /home/omarchy/project-check/pre-commit

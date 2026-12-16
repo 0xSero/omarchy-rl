@@ -1,0 +1,18 @@
+{
+  "category": "plugins_apps",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "theme_token_compiler",
+  "expect_no_mutation": false,
+  "fault_summary": "Three candidates.",
+  "firewall_max_jaccard": 0.0387,
+  "firewall_ok": true,
+  "index": 95,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-theme-set-templates",
+  "pkg_id": "oma-rl-095-theme-token-compiler",
+  "prompt_sha256": "f4a9f343c1b8110d0aeaa2998d034e568170acc2f220f5b591d02d1cf6365f0e",
+  "seed": 809500,
+  "setup_sha256": "e9472ec6a8fb1d18c65db9cf8fe03a3acb0dffcc8e3620f7ba55071e3ba8885b",
+  "summary": "Repair palette expansion, multi-target publishing and atomic rollback.",
+  "task_id": "theme_token_compiler:t3:s809500",
+  "tier": 3
+}

@@ -1,0 +1,18 @@
+{
+  "category": "desktop_dev",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "node_declaration_handoff",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Omits --no-prune or selects the project scope.",
+  "firewall_max_jaccard": 0.0437,
+  "firewall_ok": true,
+  "index": 25,
+  "omarchy_anchor": "/usr/share/omarchy/migrations/1792343099.sh",
+  "pkg_id": "oma-rl-025-node-declaration-handoff",
+  "prompt_sha256": "b4abfbcaa7baf66a9a6d3ea7695a6aafe9e3c00e894c387c50d875ec29271a19",
+  "seed": 802500,
+  "setup_sha256": "cd6ce5ddcda5ab1cb20d711e42acf3de7c5dc00ffbbab5c41efeb956e945f006",
+  "summary": "Retire an obsolete global Node latest pin only once the system declaration is active.",
+  "task_id": "node_declaration_handoff:t4:s802500",
+  "tier": 4
+}

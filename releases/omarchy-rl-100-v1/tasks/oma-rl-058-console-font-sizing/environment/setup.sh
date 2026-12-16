@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/select-console
+printf '%s' UnVuIHNlbGVjdC1jb25zb2xlLnNoIFRUWSBbQVJUIFtURVhULi4uXV0uIGdlb21ldHJ5LnRzdiBoYXMgZm91ciBwb3NpdGl2ZQppbnRlZ2Vyczogcm93cywgY29sdW1ucywgY2VsbCB3aWR0aCBhbmQgaGVpZ2h0LiBDaG9vc2UgdGVyLXYzMmIgaWYKNCAqIGZsb29yKGNvbHVtbnMgKiB3aWR0aCAvIDE2KSAqIGZsb29yKHJvd3MgKiBoZWlnaHQgLyAzMikgPj0gMjIsMDAwLApvdGhlcndpc2UgdGVyLXYxNmIuIFVzZSBidWlsZCBGT05UIGNhY2hlL0ZPTlQucHNmIFtBUlQgVEVYVC4uLl0gYW5kIHRoZW4Kc2V0Zm9udCAtQyBUVFkgT1VUUFVULiBBZGQgLWFydCBiZWZvcmUgLnBzZiBmb3IgcGVyc29uYWxpemVkIG91dHB1dC4gQWx3YXlzCnJlYnVpbGQgYXJ0LCBldmVuIGZvciBpZGVudGljYWwgYXJndW1lbnRzLiBSZXVzZSBub25lbXB0eSBwbGFpbiBvdXRwdXQuCkludmFsaWQgZ2VvbWV0cnkgb3IgYnVpbGRlciBmYWlsdXJlIHJldHVybnMgMSB3aXRob3V0IHNldHRpbmcgdGhlIGZvbnQuClJ1biB3aXRoIGJhc2ggZnJvbSBhIGRpc3Bvc2FibGUgY29weSBvZiB0aGlzIGRpcmVjdG9yeS4gVXNlIEhPTUU9JFBXRC9ob21lLCBQQVRIPSRQV0QvYmluOi91c3IvYmluLCBMQ19BTEw9QyBhbmQgVFJBQ0UgcG9pbnRpbmcgdG8gYW4gZW1wdHkgbG9nLiBVbmxlc3Mgc3BlY2lmaWVkLCBrZWVwIHN0ZG91dCBhbmQgc3RkZXJyIGVtcHR5Lgo= | base64 -d > /home/omarchy/select-console/README.md
+mkdir -p /home/omarchy/select-console/bin
+printf '%s' IyEvYmluL2Jhc2gKcHJpbnRmICclc1wwJyBidWlsZCAiJEAiID4+ICIkVFJBQ0UiCltbICEgLWUgYnVpbGQtZXJyb3IgXV0gfHwgZXhpdCA3CnByaW50ZiAnJXNcMCcgIiRAIiA+ICIkMiIK | base64 -d > /home/omarchy/select-console/bin/build
+mkdir -p /home/omarchy/select-console/bin
+printf '%s' IyEvYmluL2Jhc2gKcHJpbnRmICclc1wwJyBzZXRmb250ICIkQCIgPj4gIiRUUkFDRSIKW1sgLXMgJDMgXV0K | base64 -d > /home/omarchy/select-console/bin/setfont
+mkdir -p /home/omarchy/select-console/cache
+printf '%s' '' | base64 -d > /home/omarchy/select-console/cache/.keep
+mkdir -p /home/omarchy/select-console
+printf '%s' NTUJMTM1CTE2CTMyCg== | base64 -d > /home/omarchy/select-console/geometry.tsv
+mkdir -p /home/omarchy/select-console
+printf '%s' IyEvYmluL2Jhc2gKdHR5PSQxCnNoaWZ0CnJlYWQgLXIgcm93cyBjb2xzIHcgaCBleHRyYSA8IGdlb21ldHJ5LnRzdiB8fCBleGl0IDEKW1sgLXogJGV4dHJhIF1dIHx8IGV4aXQgMQpmb3IgbiBpbiAiJHJvd3MiICIkY29scyIgIiR3IiAiJGgiOyBkbwogIFtbICRuID1+IF5bMS05XVswLTldKiQgXV0gfHwgZXhpdCAxCmRvbmUKY2VsbHM9JCgoNCAqIChjb2xzICogdyAvIDE2KSAqIChyb3dzICogaCAvIDMyKSkpCmZvbnQ9dGVyLXYxNmIKaWYgKCggY2VsbHMgPj0gMjIgKiAxMDAwICkpOyB0aGVuIGZvbnQ9dGVyLXYzMmI7IGZpCm91dD1jYWNoZS8kZm9udCR7MTorLWFydH0ucHNmCmlmIFtbICEgLXMgJG91dCB8fCAkIyAtZ3QgMCBdXTsgdGhlbgogIGJ1aWxkICIkZm9udCIgIiRvdXQiICIkQCIgfHwgZXhpdCAxCmZpCnNldGZvbnQgLUMgIiR0dHkiICIkb3V0Igo= | base64 -d > /home/omarchy/select-console/select-console.sh
+
+# Environment fixture initialization
+set -euo pipefail
+cd /home/omarchy
+cd /home/omarchy/select-console
+chmod +x bin/*
+chown -R omarchy:omarchy /home/omarchy 2>/dev/null || true

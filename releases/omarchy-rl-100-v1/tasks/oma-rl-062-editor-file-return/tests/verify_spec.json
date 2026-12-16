@@ -1,0 +1,9 @@
+{
+  "env_family": "editor_file_return",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-062-editor-file-return",
+  "seed": 806200,
+  "task_id": "editor_file_return:t3:s806200",
+  "tier": 3
+}

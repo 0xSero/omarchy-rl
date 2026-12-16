@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "device_tree_compatibility",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0429,
+  "firewall_ok": true,
+  "index": 61,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-hw-match-device-tree",
+  "pkg_id": "oma-rl-061-device-tree-compatibility",
+  "prompt_sha256": "56c486f097d447d15624b655f781bd552d16e556adc951853affc1114565d528",
+  "seed": 806100,
+  "setup_sha256": "905b85af974aa8b310f959441db8617d9023df92de2d803b3c12e46aecbb1ad0",
+  "summary": "Resolve board compatibility from NUL-delimited firmware records without accidentally matching a related board.",
+  "task_id": "device_tree_compatibility:t3:s806100",
+  "tier": 3
+}

@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-021-locale-availability-guard"
+description = "Resolve requested locales with UTF-8 aliases, locale.gen activation, ordered fallbacks and non-destructive locale.conf/vconsole.conf preservation."
+
+[metadata]
+task_id = "locale_availability_guard:t4:s802100"
+family = "locale_availability_guard"
+category = "github_prs"
+difficulty_tier = "T4"
+difficulty_label = "Ultra-Hard (T4)"
+expect_no_mutation = false
+seed = 802100
+horizon_turns = 24
+omarchy_anchor = "omarchy#22030"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

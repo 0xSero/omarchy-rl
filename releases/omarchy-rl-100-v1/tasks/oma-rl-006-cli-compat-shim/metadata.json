@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "cli_compat_shim",
+  "expect_no_mutation": false,
+  "fault_summary": "Three aliases warn on stdout.",
+  "firewall_max_jaccard": 0.033,
+  "firewall_ok": true,
+  "index": 6,
+  "omarchy_anchor": "omarchy#22086",
+  "pkg_id": "oma-rl-006-cli-compat-shim",
+  "prompt_sha256": "b22c7c1fb4398ae827b7cf60d537e88c46e171ba077fefe7ec9695d93be9c48d",
+  "seed": 800600,
+  "setup_sha256": "3ef11cc678d7ee0bec27e13e2fec9fec5f71b1239e785c087b2bfc84bad3cf8b",
+  "summary": "Keep old theme hooks running under errexit without concealing unknown commands.",
+  "task_id": "cli_compat_shim:t3:s800600",
+  "tier": 3
+}

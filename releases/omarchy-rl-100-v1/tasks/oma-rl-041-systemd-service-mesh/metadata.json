@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "systemd_service_mesh",
+  "expect_no_mutation": false,
+  "fault_summary": "Both T3 faults, wrong E key, nonpersistent .timer and .path watching .old.",
+  "firewall_max_jaccard": 0.0393,
+  "firewall_ok": true,
+  "index": 41,
+  "omarchy_anchor": "/usr/share/omarchy/default/systemd/user/omarchy-clock-resync.timer",
+  "pkg_id": "oma-rl-041-systemd-service-mesh",
+  "prompt_sha256": "eb71d1b1253a4a73a1f3828d025f3c12cc4768fe51dfe6919c63341fec665473",
+  "seed": 804100,
+  "setup_sha256": "335fa0d1fe35d58c9b2f5008590172ee678b5c43fcdde7abd748eb048efa8420",
+  "summary": "Recover systemd user activation, ordering and command overrides.",
+  "task_id": "systemd_service_mesh:t4:s804100",
+  "tier": 4
+}

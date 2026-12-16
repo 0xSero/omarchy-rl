@@ -1,0 +1,18 @@
+{
+  "category": "desktop_dev",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "worktree_entry_contract",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Continues to trust or cd after failed creation.",
+  "firewall_max_jaccard": 0.0356,
+  "firewall_ok": true,
+  "index": 49,
+  "omarchy_anchor": "/usr/share/omarchy/default/bash/fns/worktrees",
+  "pkg_id": "oma-rl-049-worktree-entry-contract",
+  "prompt_sha256": "8903981621eee8e3c7d470d68065ba870054aa34dfa6b116e30bf0376ac28591",
+  "seed": 804900,
+  "setup_sha256": "3e08725b497fa4d67d2884eb5f89e4c2d1c10cbb07a0424e529a7670812445e1",
+  "summary": "Keep branch identity, checkout path and shell location consistent when creating a sibling worktree.",
+  "task_id": "worktree_entry_contract:t4:s804900",
+  "tier": 4
+}

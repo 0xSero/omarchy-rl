@@ -1,0 +1,9 @@
+{
+  "env_family": "inline_code_shield",
+  "expect_no_mutation": true,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-068-inline-code-shield",
+  "seed": 806805,
+  "task_id": "inline_code_shield:t4:s806805",
+  "tier": 4
+}

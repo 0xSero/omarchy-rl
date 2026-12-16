@@ -1,0 +1,69 @@
+{
+  "mock": true,
+  "model": "LFM3-1.7B",
+  "passed": true,
+  "checks": {
+    "A0": {
+      "S1": 20,
+      "S2": 20
+    },
+    "A1": {
+      "samples": 32,
+      "version": "default"
+    },
+    "A2a": {
+      "tokens": 64,
+      "mean": 0.0,
+      "p99": 0.0,
+      "max_abs_logp_delta": 0.0,
+      "outliers": 0.0
+    },
+    "A2b": {
+      "tokens": 256,
+      "mean": 3.809308646296472e-09,
+      "p99": 3.809308646296472e-09,
+      "max_abs_logp_delta": 3.809308646296472e-09,
+      "outliers": 0.0,
+      "traces": 64,
+      "attempts": 64
+    },
+    "A3": {
+      "prompts": 8,
+      "version": "canary-0001",
+      "shift": {
+        "tokens": 16,
+        "mean": 0.17201106075713013,
+        "p99": 0.17201106075713013,
+        "max_abs_logp_delta": 0.17201106075713013,
+        "outliers": 0.0
+      },
+      "learner": {
+        "tokens": 16,
+        "mean": 7.244222821611856e-08,
+        "p99": 7.244222821611856e-08,
+        "max_abs_logp_delta": 7.244222821611856e-08,
+        "outliers": 0.0
+      }
+    },
+    "A4": {
+      "loaded_base": {
+        "tokens": 64,
+        "mean": 0.0,
+        "p99": 0.0,
+        "max_abs_logp_delta": 0.0,
+        "outliers": 0.0
+      },
+      "retry_status": 400,
+      "restored": {
+        "tokens": 2,
+        "mean": 0.0,
+        "p99": 0.0,
+        "max_abs_logp_delta": 0.0,
+        "outliers": 0.0
+      }
+    }
+  },
+  "seed": 391,
+  "stage": "complete",
+  "restored_version": "default"
+}

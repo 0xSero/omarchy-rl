@@ -1,0 +1,9 @@
+{
+  "env_family": "nftables_firewall_policy",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-024-nftables-firewall-policy",
+  "seed": 802400,
+  "task_id": "nftables_firewall_policy:t3:s802400",
+  "tier": 3
+}

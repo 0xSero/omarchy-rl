@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-063-git-history-conflict-lab"
+description = "Recover a local computation library without dropping divergent Git history."
+
+[metadata]
+task_id = "git_history_conflict_lab:t2:s806300"
+family = "git_history_conflict_lab"
+category = "desktop_dev"
+difficulty_tier = "T2"
+difficulty_label = "Healthy Restraint"
+expect_no_mutation = true
+seed = 806300
+horizon_turns = 24
+omarchy_anchor = "/usr/share/omarchy/config/git/config"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

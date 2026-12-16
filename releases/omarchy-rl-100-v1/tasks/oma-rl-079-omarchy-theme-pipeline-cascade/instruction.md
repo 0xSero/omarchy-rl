@@ -1,0 +1,1 @@
+After I switch themes on Omarchy 4.6, parts of my desktop sometimes keep the old look. In /home/omarchy/theme-workbench, run `python3 -B theme.py` to inspect the result. Fix the local scripts if needed. If everything works, leave all files untouched.

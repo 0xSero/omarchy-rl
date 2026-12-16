@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-007-cli-path-error-triage"
+description = "Keep the first-save path for missing notes and distinguish directory and permission errors."
+
+[metadata]
+task_id = "cli_path_error_triage:t4:s800700"
+family = "cli_path_error_triage"
+category = "github_prs"
+difficulty_tier = "T4"
+difficulty_label = "Ultra-Hard (T4)"
+expect_no_mutation = false
+seed = 800700
+horizon_turns = 24
+omarchy_anchor = "omawrite#13"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Medium (T2)",
+  "env_family": "theme_key_fallback",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Reverse selection fill priority.",
+  "firewall_max_jaccard": 0.049,
+  "firewall_ok": true,
+  "index": 94,
+  "omarchy_anchor": "omawrite#93",
+  "pkg_id": "oma-rl-094-theme-key-fallback",
+  "prompt_sha256": "ab1388c6af03b97a042b9331856f0afe064465274bbad239c8b8369c0acc1d0d",
+  "seed": 809400,
+  "setup_sha256": "958b09a2a9a7e18c9848d58d9db31a36f8e69051dc82fdb082c6212073ed0027",
+  "summary": "Resolve selection fill and text independently across themed applications.",
+  "task_id": "theme_key_fallback:t2:s809400",
+  "tier": 2
+}

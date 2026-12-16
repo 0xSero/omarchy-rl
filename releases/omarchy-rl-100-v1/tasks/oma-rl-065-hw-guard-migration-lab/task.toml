@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-065-hw-guard-migration-lab"
+description = "Check controller readiness and migrate a stock shutdown unit exactly once."
+
+[metadata]
+task_id = "hw_guard_migration_lab:t2:s806500"
+family = "hw_guard_migration_lab"
+category = "github_prs"
+difficulty_tier = "T2"
+difficulty_label = "Medium (T2)"
+expect_no_mutation = false
+seed = 806500
+horizon_turns = 24
+omarchy_anchor = "omarchy#22678"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

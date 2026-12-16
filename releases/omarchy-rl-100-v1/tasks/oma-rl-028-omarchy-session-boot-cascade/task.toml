@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-028-omarchy-session-boot-cascade"
+description = "Diagnose incomplete Omarchy 4.6 desktop startup."
+
+[metadata]
+task_id = "omarchy_session_boot_cascade:t3:s802800"
+family = "omarchy_session_boot_cascade"
+category = "composed"
+difficulty_tier = "T3"
+difficulty_label = "Hard (T3)"
+expect_no_mutation = false
+seed = 802800
+horizon_turns = 24
+omarchy_anchor = "/usr/share/omarchy/default/hypr/autostart.lua"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

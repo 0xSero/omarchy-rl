@@ -1,0 +1,18 @@
+{
+  "category": "desktop_dev",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "audio_media_pipeline_gym",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0399,
+  "firewall_ok": true,
+  "index": 51,
+  "omarchy_anchor": "/usr/share/omarchy/default/wireplumber/wireplumber.conf.d/alsa-soft-mixer.conf",
+  "pkg_id": "oma-rl-051-audio-media-pipeline-gym",
+  "prompt_sha256": "fe31d8d8debac7655dbb08424cf9409732ed5020f4f914f6120036f1b9c74f99",
+  "seed": 805101,
+  "setup_sha256": "a2f0ddd667862034a702c38f83509e1a602530a1c2ea7f7685dca008f396a31f",
+  "summary": "Recover studio monitor selection and frame-accurate session cue sheets.",
+  "task_id": "audio_media_pipeline_gym:t2:s805101",
+  "tier": 2
+}

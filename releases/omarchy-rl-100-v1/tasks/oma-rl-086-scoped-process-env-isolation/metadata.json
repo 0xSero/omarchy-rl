@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "scoped_process_env_isolation",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0386,
+  "firewall_ok": true,
+  "index": 86,
+  "omarchy_anchor": "omarchy#22184",
+  "pkg_id": "oma-rl-086-scoped-process-env-isolation",
+  "prompt_sha256": "afdada33adec778a7325c28950a90f3c0ccd04cd9ead1fd0bd22671ab45f737a",
+  "seed": 808601,
+  "setup_sha256": "318d17ae3023ece021bf8d5930cff4e72d95abe67199475f7887b33ce8fac9e9",
+  "summary": "Isolate one backend override without changing sibling applications or user defaults.",
+  "task_id": "scoped_process_env_isolation:t4:s808601",
+  "tier": 4
+}

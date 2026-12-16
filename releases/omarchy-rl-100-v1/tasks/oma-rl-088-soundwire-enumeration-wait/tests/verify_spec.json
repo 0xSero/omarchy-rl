@@ -1,0 +1,9 @@
+{
+  "env_family": "soundwire_enumeration_wait",
+  "expect_no_mutation": true,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-088-soundwire-enumeration-wait",
+  "seed": 808805,
+  "task_id": "soundwire_enumeration_wait:t3:s808805",
+  "tier": 3
+}

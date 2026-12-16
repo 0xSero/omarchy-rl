@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "redacted_spotlight",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Sample mutable lens output.",
+  "firewall_max_jaccard": 0.0429,
+  "firewall_ok": true,
+  "index": 84,
+  "omarchy_anchor": "omasnap#47",
+  "pkg_id": "oma-rl-084-redacted-spotlight",
+  "prompt_sha256": "e74feff1d9926b918e0886050bf82d441d8aabe6984542812b1e77fb9b1b0e3c",
+  "seed": 808400,
+  "setup_sha256": "6b8f744164cab85448b7f60f12d31297e5f9311170043417ec97e157994793bb",
+  "summary": "Composite spotlights from an immutable masked image.",
+  "task_id": "redacted_spotlight:t3:s808400",
+  "tier": 3
+}

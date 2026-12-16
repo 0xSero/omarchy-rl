@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "sysfs_scoped_override",
+  "expect_no_mutation": false,
+  "fault_summary": "Two or three across \u22652 files where available. Add headless case with existing line.",
+  "firewall_max_jaccard": 0.0228,
+  "firewall_ok": true,
+  "index": 40,
+  "omarchy_anchor": "omarchy#22214",
+  "pkg_id": "oma-rl-040-sysfs-scoped-override",
+  "prompt_sha256": "3df7a3ae4cf45d32fe4dfe7dc889ce30627f6b02f7eb104991b961595b0f9937",
+  "seed": 804000,
+  "setup_sha256": "243d5486d04f72d6cac49cf325adcfe68c44c54d0e236c064d8d1bb6ce3edf39",
+  "summary": "Scope a GPU cursor workaround to devices with display connectors and append it idempotently.",
+  "task_id": "sysfs_scoped_override:t3:s804000",
+  "tier": 3
+}

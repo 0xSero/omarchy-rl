@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/.config/omarchy/plan-memory
+printf '%s' dG90YWw9CmlmIFtbIC1mIG1lbWluZm8gXV07IHRoZW4KICB0b3RhbD0kKGF3ayAnJDEgPT0gIk1lbVRvdGFsOiIge3ByaW50ICQyOyBleGl0fScgbWVtaW5mbykKZmkKaWYgW1sgISAtZSBpbWFnZS90YXJnZXQgJiYgJHRvdGFsID1+IF4wKihbMC05XXsxLDd9KSQgXV0gJiYKICAgKCggMTAjJHtCQVNIX1JFTUFUQ0hbMV19ID49IDEgJiYgMTAjJHtCQVNIX1JFTUFUQ0hbMV19IDw9IDk0MzcxODQgKSk7IHRoZW4KICBlY2hvIElOU1RBTEwKZWxzZQogIGVjaG8gUkVNT1ZFCmZpCg== | base64 -d > /home/omarchy/.config/omarchy/plan-memory/plan-memory.sh

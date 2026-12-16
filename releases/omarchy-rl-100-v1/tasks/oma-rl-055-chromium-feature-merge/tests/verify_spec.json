@@ -1,0 +1,9 @@
+{
+  "env_family": "chromium_feature_merge",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-055-chromium-feature-merge",
+  "seed": 805500,
+  "task_id": "chromium_feature_merge:t4:s805500",
+  "tier": 4
+}

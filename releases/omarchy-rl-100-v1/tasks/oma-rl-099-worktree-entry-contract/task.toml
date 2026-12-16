@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-099-worktree-entry-contract"
+description = "Keep branch identity, checkout path and shell location consistent when creating a sibling worktree."
+
+[metadata]
+task_id = "worktree_entry_contract:t2:s809900"
+family = "worktree_entry_contract"
+category = "desktop_dev"
+difficulty_tier = "T2"
+difficulty_label = "Medium (T2)"
+expect_no_mutation = false
+seed = 809900
+horizon_turns = 24
+omarchy_anchor = "/usr/share/omarchy/default/bash/fns/worktrees"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

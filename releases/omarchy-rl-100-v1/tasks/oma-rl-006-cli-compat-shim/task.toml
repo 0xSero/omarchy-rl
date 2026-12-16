@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-006-cli-compat-shim"
+description = "Keep old theme hooks running under errexit without concealing unknown commands."
+
+[metadata]
+task_id = "cli_compat_shim:t3:s800600"
+family = "cli_compat_shim"
+category = "github_prs"
+difficulty_tier = "T3"
+difficulty_label = "Hard (T3)"
+expect_no_mutation = false
+seed = 800600
+horizon_turns = 24
+omarchy_anchor = "omarchy#22086"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

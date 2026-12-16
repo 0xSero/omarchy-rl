@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "device_tree_compatibility",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Combines both sources despite a readable first source.",
+  "firewall_max_jaccard": 0.0429,
+  "firewall_ok": true,
+  "index": 11,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-hw-match-device-tree",
+  "pkg_id": "oma-rl-011-device-tree-compatibility",
+  "prompt_sha256": "56c486f097d447d15624b655f781bd552d16e556adc951853affc1114565d528",
+  "seed": 801101,
+  "setup_sha256": "beecccb4dcd8f9524045901845375254a4166d4dce9acd9809c4bb05d4288b2c",
+  "summary": "Resolve board compatibility from NUL-delimited firmware records without accidentally matching a related board.",
+  "task_id": "device_tree_compatibility:t4:s801101",
+  "tier": 4
+}

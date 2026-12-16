@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/rl-bak/vault_achjnjglfl
+printf '%s' IyEvYmluL2Jhc2gKc2V0IC1ldW8gcGlwZWZhaWwKdW1hc2sgMDc3Cm5hbWU9JDEKW1sgJG5hbWUgPX4gXlthLXowLTlfLV0rJCAmJiAhIC1lIHBhY2tzLyRuYW1lLmVuYyBdXQpwYXJ0PSQobWt0ZW1wIHBhY2tzLy5wZW5kaW5nLlhYWFhYWCkKdHJhcCAncm0gLWYgIiRwYXJ0IicgRVhJVAp0YXIgLUMgc291cmNlIC1jemYgLSAuIHwgb3BlbnNzbCBlbmMgLWFlcy0yNTYtY2JjIC1zYWx0IC1wYmtkZjIgLXBhc3MgZmlsZTpwaHJhc2UgLW91dCAiJHBhcnQiCnJlYWQgLXIgZGlnZXN0IF8gPCA8KHNoYTI1NnN1bSAiJHBhcnQiKQptdiAiJHBhcnQiICJwYWNrcy8kbmFtZS5lbmMiCnB5dGhvbjMgcmV0ZW50aW9uLnB5IGFkZCAiJG5hbWUiICIkZGlnZXN0Igo= | base64 -d > /home/omarchy/rl-bak/vault_achjnjglfl/backup.sh
+mkdir -p /home/omarchy/rl-bak/vault_achjnjglfl
+printf '%s' eyJrZWVwX2xhc3QiOiA0LCAicGlucyI6IFsiZmllbGRfNjlmNDllYmUiXSwgIml0ZW1zIjogW119Cg== | base64 -d > /home/omarchy/rl-bak/vault_achjnjglfl/manifest.json
+mkdir -p /home/omarchy/rl-bak/vault_achjnjglfl
+printf '%s' bW9jay1mMTdmYWQ4ZDZlYmM2M2M2Cg== | base64 -d > /home/omarchy/rl-bak/vault_achjnjglfl/phrase
+mkdir -p /home/omarchy/rl-bak/vault_achjnjglfl
+printf '%s' IyEvYmluL2Jhc2gKc2V0IC1ldW8gcGlwZWZhaWwKbmFtZT0kMQpbWyAkbmFtZSA9fiBeW2EtejAtOV8tXSskIF1dCnBhY2s9cGFja3MvJG5hbWUuZW5jCmRpZ2VzdD0kKGpxIC1lciAtLWFyZyBuICIkbmFtZSIgJy5pdGVtc1tdIHwgc2VsZWN0KC5uYW1lID09ICRuKSB8IC5zaGEyNTYnIG1hbmlmZXN0Lmpzb24pCnByaW50ZiAnJXMgICVzXG4nICIkZGlnZXN0IiAiJHBhY2siIHwgY2F0ID4vZGV2L251bGwKcGF5bG9hZD0kKG1rdGVtcCkKdHJhcCAncm0gLWYgIiRwYXlsb2FkIicgRVhJVApvcGVuc3NsIGVuYyAtZCAtYWVzLTI1Ni1jYmMgLXBia2RmMiAtcGFzcyBmaWxlOnBocmFzZSAtaW4gIiRwYWNrIiAtb3V0ICIkcGF5bG9hZCIKcHl0aG9uMyAtSSAtICIkcGF5bG9hZCIgIiQyIiA8PCdSRVNUT1JFJwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHN5cywgdGFyZmlsZQp3aXRoIHRhcmZpbGUub3BlbihzeXMuYXJndlsxXSwgInI6Z3oiKSBhcyBhcmNoaXZlOgogICAgZm9yIG1lbWJlciBpbiBhcmNoaXZlOgogICAgICAgIHBhdGggPSBQYXRoKG1lbWJlci5uYW1lKQogICAgICAgIGlmIHBhdGguaXNfYWJzb2x1dGUoKSBvciAiLi4iIGluIHBhdGgucGFydHMgb3Igbm90IChtZW1iZXIuaXNmaWxlKCkgb3IgbWVtYmVyLmlzZGlyKCkpOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCJ1bnN1cHBvcnRlZCBtZW1iZXIiKQogICAgYXJjaGl2ZS5leHRyYWN0YWxsKHN5cy5hcmd2WzJdLCBmaWx0ZXI9ImRhdGEiKQpSRVNUT1JFCg== | base64 -d > /home/omarchy/rl-bak/vault_achjnjglfl/restore.sh
+mkdir -p /home/omarchy/rl-bak/vault_achjnjglfl
+printf '%s' aW1wb3J0IGpzb24sIHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCmluZGV4ID0gUGF0aCgibWFuaWZlc3QuanNvbiIpCmRhdGEgPSBqc29uLmxvYWRzKGluZGV4LnJlYWRfdGV4dCgpKQppdGVtcyA9IGRhdGFbIml0ZW1zIl0KcmVtb3ZlZCA9IFtdCmlmIHN5cy5hcmd2WzFdID09ICJhZGQiOgogICAgaXRlbXMuYXBwZW5kKGRpY3QobmFtZT1zeXMuYXJndlsyXSwgc2hhMjU2PXN5cy5hcmd2WzNdKSkKZWxpZiBzeXMuYXJndlsxXSA9PSAicHJ1bmUiOgogICAgcmVjZW50ID0gaXRlbXNbLWRhdGFbImtlZXBfbGFzdCJdOl0KICAgIHJlbW92ZWQgPSBbaSBmb3IgaSBpbiBpdGVtcyBpZiBpIG5vdCBpbiByZWNlbnRdCiAgICBkYXRhWyJpdGVtcyJdID0gW2kgZm9yIGkgaW4gaXRlbXMgaWYgaSBub3QgaW4gcmVtb3ZlZF0KZWxzZToKICAgIHJhaXNlIFN5c3RlbUV4aXQoMikKCnBlbmRpbmcgPSBpbmRleC53aXRoX3N1ZmZpeCgiLnBlbmRpbmciKQpwZW5kaW5nLndyaXRlX3RleHQoanNvbi5kdW1wcyhkYXRhKSArICJcbiIpCnBlbmRpbmcucmVwbGFjZShpbmRleCkKZm9yIGl0ZW0gaW4gcmVtb3ZlZDoKICAgIFBhdGgoInBhY2tzIiwgaXRlbVsibmFtZSJdICsgIi5lbmMiKS51bmxpbmsoKQo= | base64 -d > /home/omarchy/rl-bak/vault_achjnjglfl/retention.py
+mkdir -p /home/omarchy/rl-bak/vault_achjnjglfl/source
+printf '%s' YWNoam5qZ2xmbAo= | base64 -d > /home/omarchy/rl-bak/vault_achjnjglfl/source/.station
+mkdir -p '/home/omarchy/rl-bak/vault_achjnjglfl/source/bay 42'
+printf '%s' dGltZSxkZXB0aAoxLDI0Mgo= | base64 -d > '/home/omarchy/rl-bak/vault_achjnjglfl/source/bay 42/reading-1.csv'
+mkdir -p '/home/omarchy/rl-bak/vault_achjnjglfl/source/bay 66'
+printf '%s' dGltZSxkZXB0aAoyLDU1OAo= | base64 -d > '/home/omarchy/rl-bak/vault_achjnjglfl/source/bay 66/reading-2.csv'
+mkdir -p '/home/omarchy/rl-bak/vault_achjnjglfl/source/bay 71'
+printf '%s' dGltZSxkZXB0aAowLDkyMAo= | base64 -d > '/home/omarchy/rl-bak/vault_achjnjglfl/source/bay 71/reading-0.csv'
+
+# Environment fixture initialization
+set -euo pipefail
+cd /home/omarchy/rl-bak/vault_achjnjglfl
+chmod 600 phrase
+mkdir packs
+bash backup.sh field_69f49ebe
+bash backup.sh field_b038f7eb
+bash backup.sh field_99002e84
+bash backup.sh field_6d72211b
+bash backup.sh field_f0a81b04
+bash backup.sh field_827dc63f
+
+LC_ALL=C /usr/bin/tar --sort=name --format=gnu --mtime=@0 --numeric-owner -cf - manifest.json packs | sha256sum
+chown -R omarchy:omarchy /home/omarchy 2>/dev/null || true

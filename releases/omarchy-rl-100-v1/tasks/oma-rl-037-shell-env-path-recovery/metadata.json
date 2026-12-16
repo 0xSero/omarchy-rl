@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "shell_env_path_recovery",
+  "expect_no_mutation": false,
+  "fault_summary": "Late override, W splitting, F duplication and a self-link at ~/.local/bin/{tool}.",
+  "firewall_max_jaccard": 0.0347,
+  "firewall_ok": true,
+  "index": 37,
+  "omarchy_anchor": "/usr/share/omarchy/default/bash/init",
+  "pkg_id": "oma-rl-037-shell-env-path-recovery",
+  "prompt_sha256": "725b22cf3c064e1dade72e140d446fe64ebffcce1ac3f134a265a19da690e890",
+  "seed": 803700,
+  "setup_sha256": "6e051a81014f7b13ad982ce1cb83d102f6ba1d265976fbebbdcb02277cebc699",
+  "summary": "Repair command lookup, exported settings and a relative dotfile link.",
+  "task_id": "shell_env_path_recovery:t4:s803700",
+  "tier": 4
+}

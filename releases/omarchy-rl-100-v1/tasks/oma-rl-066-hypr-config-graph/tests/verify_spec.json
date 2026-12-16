@@ -1,0 +1,9 @@
+{
+  "env_family": "hypr_config_graph",
+  "expect_no_mutation": true,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-066-hypr-config-graph",
+  "seed": 806602,
+  "task_id": "hypr_config_graph:t2:s806602",
+  "tier": 2
+}

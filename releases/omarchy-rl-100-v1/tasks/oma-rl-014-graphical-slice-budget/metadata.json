@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "graphical_slice_budget",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Computes floor((KiB \u2212 11264) / 1024), mixing MiB and KiB.",
+  "firewall_max_jaccard": 0.0432,
+  "firewall_ok": true,
+  "index": 14,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-apply-high-memory",
+  "pkg_id": "oma-rl-014-graphical-slice-budget",
+  "prompt_sha256": "c8dcf9b42eee55513c28c19b7fb8f93661fc8ad6356203d97dd11a93e1db9f02",
+  "seed": 801400,
+  "setup_sha256": "79e9eab5f15535deaaf18c83a11b07f47b94f735ba7eb5a7d503ace1076f0ddb",
+  "summary": "Calculate a graphical slice limit from installed RAM and publish the drop-in atomically.",
+  "task_id": "graphical_slice_budget:t3:s801400",
+  "tier": 3
+}

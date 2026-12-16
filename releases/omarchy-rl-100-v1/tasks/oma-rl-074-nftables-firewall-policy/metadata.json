@@ -1,0 +1,18 @@
+{
+  "category": "security_net",
+  "difficulty_label": "Medium (T2)",
+  "env_family": "nftables_firewall_policy",
+  "expect_no_mutation": false,
+  "fault_summary": "+ conf.d/flow.nft loses established state or swaps rate accept and drop.",
+  "firewall_max_jaccard": 0.0286,
+  "firewall_ok": true,
+  "index": 74,
+  "omarchy_anchor": "/usr/share/omarchy/install/config/firewall.sh",
+  "pkg_id": "oma-rl-074-nftables-firewall-policy",
+  "prompt_sha256": "042d171aa2919a512403cc556a7ba9a2b6c997605499d3ece8eedd969cecea77",
+  "seed": 807400,
+  "setup_sha256": "e75cc21dac008f57fde1778682ca3015b8700d67ba09e17a9a668f587e16f1e1",
+  "summary": "Repair a modular IPv4 ruleset for a laboratory telemetry rack.",
+  "task_id": "nftables_firewall_policy:t2:s807400",
+  "tier": 2
+}

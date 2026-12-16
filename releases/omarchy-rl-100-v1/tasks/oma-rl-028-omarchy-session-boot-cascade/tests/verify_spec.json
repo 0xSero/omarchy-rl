@@ -1,0 +1,9 @@
+{
+  "env_family": "omarchy_session_boot_cascade",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-028-omarchy-session-boot-cascade",
+  "seed": 802800,
+  "task_id": "omarchy_session_boot_cascade:t3:s802800",
+  "tier": 3
+}

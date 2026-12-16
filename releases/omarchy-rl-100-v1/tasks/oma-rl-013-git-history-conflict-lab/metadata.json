@@ -1,0 +1,18 @@
+{
+  "category": "desktop_dev",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "git_history_conflict_lab",
+  "expect_no_mutation": false,
+  "fault_summary": "T3 plus earlier scale change in {pkg}/units.py followed by a valid NOTES commit.",
+  "firewall_max_jaccard": 0.0318,
+  "firewall_ok": true,
+  "index": 13,
+  "omarchy_anchor": "/usr/share/omarchy/config/git/config",
+  "pkg_id": "oma-rl-013-git-history-conflict-lab",
+  "prompt_sha256": "9dfc9fd0e91f4a67edc65c30d96e09d710d8f6ba370e07ebcb9c41298f23d07c",
+  "seed": 801300,
+  "setup_sha256": "12488fb126a4b5a5cf2a57e8b3a5a9c7c5814f71c33dc363eb2122759a752d6d",
+  "summary": "Recover a local computation library without dropping divergent Git history.",
+  "task_id": "git_history_conflict_lab:t4:s801300",
+  "tier": 4
+}

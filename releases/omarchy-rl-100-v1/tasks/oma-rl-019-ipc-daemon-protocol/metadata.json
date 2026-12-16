@@ -1,0 +1,18 @@
+{
+  "category": "plugins_apps",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "ipc_daemon_protocol",
+  "expect_no_mutation": false,
+  "fault_summary": "All three plus daemon.py substitutes a fresh lock per request.",
+  "firewall_max_jaccard": 0.0292,
+  "firewall_ok": true,
+  "index": 19,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-shell",
+  "pkg_id": "oma-rl-019-ipc-daemon-protocol",
+  "prompt_sha256": "00aec6aa2ee90b08b94087d124363a81fd733ed415c7fb7ee4aede47b3e7b5db",
+  "seed": 801900,
+  "setup_sha256": "323eecbc7098da135c8d546c7978fa9b4aa26798d303e69fa496105667efff6f",
+  "summary": "Diagnose Unix socket lifecycle, framing, concurrent updates and CLI errors.",
+  "task_id": "ipc_daemon_protocol:t4:s801900",
+  "tier": 4
+}

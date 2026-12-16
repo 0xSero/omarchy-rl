@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-070-ipc-handler-precedence"
+description = "Route a shell request to the first live enabled handler for its target."
+
+[metadata]
+task_id = "ipc_handler_precedence:t3:s807000"
+family = "ipc_handler_precedence"
+category = "plugins_apps"
+difficulty_tier = "T3"
+difficulty_label = "Hard (T3)"
+expect_no_mutation = false
+seed = 807000
+horizon_turns = 24
+omarchy_anchor = "/usr/share/omarchy/shell/Commons/IpcRegistry.qml + /usr/share/omarchy/shell/Commons/ShellIpc.qml"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-043-terminal-mux-profile-stack"
+description = "Resolve layered workstation profiles and multiplexed shortcuts."
+
+[metadata]
+task_id = "terminal_mux_profile_stack:t4:s804300"
+family = "terminal_mux_profile_stack"
+category = "desktop_dev"
+difficulty_tier = "T4"
+difficulty_label = "Ultra-Hard (T4)"
+expect_no_mutation = false
+seed = 804300
+horizon_turns = 24
+omarchy_anchor = "/usr/share/omarchy/config/tmux/tmux.conf"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

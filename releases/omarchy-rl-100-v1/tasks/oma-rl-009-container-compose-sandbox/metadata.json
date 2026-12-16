@@ -1,0 +1,18 @@
+{
+  "category": "security_net",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "container_compose_sandbox",
+  "expect_no_mutation": false,
+  "fault_summary": "+ compose.yaml embeds a synthetic value and healthcheck.sh accepts substrings.",
+  "firewall_max_jaccard": 0.046,
+  "firewall_ok": true,
+  "index": 9,
+  "omarchy_anchor": "/usr/share/omarchy/install/config/docker.sh",
+  "pkg_id": "oma-rl-009-container-compose-sandbox",
+  "prompt_sha256": "090b5b0683b7e455552659d37c7f6d1bfd4d07947b6b20c05943d03ff17dc6fa",
+  "seed": 800900,
+  "setup_sha256": "ada96650690e402d6a4b675ca2f883cfceb23afdeff100b49b04bd7cebe29589",
+  "summary": "Correct isolation, file-based configuration and process behavior in a Compose bundle.",
+  "task_id": "container_compose_sandbox:t4:s800900",
+  "tier": 4
+}

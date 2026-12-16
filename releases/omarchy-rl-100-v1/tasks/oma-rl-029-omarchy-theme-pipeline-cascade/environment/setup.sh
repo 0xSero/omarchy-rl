@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/theme-workbench
+printf '%s' cm9vdCA9IHRydWUKClsqXQppbmRlbnRfc3R5bGUgPSBzcGFjZQppbmRlbnRfc2l6ZSA9IDQKaW5zZXJ0X2ZpbmFsX25ld2xpbmUgPSB0cnVlCg== | base64 -d > /home/omarchy/theme-workbench/.editorconfig
+mkdir -p /home/omarchy/theme-workbench
+printf '%s' UnVuIHB5dGhvbjMgLUIgdGhlbWUucHkgdG8gcHJldmlldywgb3IgcGFzcyBQQUxFVFRFIFNUQVRFIFJFTEVBU0UgdG8gcHVibGlzaC4KVXNlIFtjb2xvcnNdIG92ZXIgW2RlZmF1bHRzXS4gRXhwYW5kIGV2ZXJ5IHRlbXBsYXRlcy8qLnRwbCB3aXRoIHRoZXNlIHZhbHVlcywKcmVtb3ZpbmcganVzdCAudHBsLiBSdW4gcmVndWxhciBob29rcyBpbiBmaWxlbmFtZSBvcmRlciB3aXRoIHRoZSByZWxlYXNlIG5hbWUuCktlZXAgdGhlaXIgc3Rkb3V0IGluIHJlbG9hZC5sb2cuIE9ubHkgb24gc3VjY2VzcywgYXRvbWljYWxseSByZXBsYWNlIGN1cnJlbnQKd2l0aCBhIHJlbGF0aXZlIGxpbmsgdG8gcmVsZWFzZXMvUkVMRUFTRS4gTmV2ZXIgbW9kaWZ5IHByZXZpb3VzIHJlbGVhc2VzLgo= | base64 -d > /home/omarchy/theme-workbench/README.md
+mkdir -p /home/omarchy/theme-workbench
+printf '%s' ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpkZWYgY29tcGlsZV90ZW1wbGF0ZXMoY29sb3JzKToKICAgIHJldHVybiB7cGF0aC5uYW1lOiBwYXRoLnJlYWRfdGV4dCgpLmZvcm1hdF9tYXAoY29sb3JzKQogICAgICAgICAgICBmb3IgcGF0aCBpbiBQYXRoKCJ0ZW1wbGF0ZXMiKS5nbG9iKCIqLnRwbCIpfQo= | base64 -d > /home/omarchy/theme-workbench/compile_theme.py
+mkdir -p /home/omarchy/theme-workbench
+printf '%s' ZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdWJwcm9jZXNzCgpkZWYgcmVsb2FkX2xvZyhuYW1lKToKICAgIGhvb2tzID0gUGF0aCgiaG9va3MiKQogICAgcmV0dXJuICIiLmpvaW4oc3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWyJiYXNoIiwgaG9vaywgbmFtZV0sIHRleHQ9VHJ1ZSkKICAgICAgICAgICAgICAgICAgIGZvciBob29rIGluIHNvcnRlZChob29rcy5pdGVyZGlyKCksIHJldmVyc2U9VHJ1ZSkgaWYgaG9vay5pc19maWxlKCkpCg== | base64 -d > /home/omarchy/theme-workbench/dispatch.py
+mkdir -p /home/omarchy/theme-workbench/hooks
+printf '%s' ZWNobyAid2F5YmFyOiAkMSIK | base64 -d > /home/omarchy/theme-workbench/hooks/10-bar
+mkdir -p /home/omarchy/theme-workbench/hooks
+printf '%s' ZWNobyAid2Fsa2VyOiAkMSIK | base64 -d > /home/omarchy/theme-workbench/hooks/20-launcher
+mkdir -p /home/omarchy/theme-workbench/hypr
+printf '%s' IyBMb2NhbCBvdmVycmlkZXMsIGxvYWRlZCBhZnRlciB0aGUgT21hcmNoeSBkZWZhdWx0cwpiaW5kZCA9IFNVUEVSIFNISUZULCBCLCBGam9yZCwgZXhlYywgb21hcmNoeS1sYXVuY2gtb3ItZm9jdXMgZmpvcmQKYmluZGQgPSBTVVBFUiBBTFQsIFgsIFRvZ2dsZSBiYXIsIGV4ZWMsIHBraWxsIC1TSUdVU1IxIHdheWJhcgo= | base64 -d > /home/omarchy/theme-workbench/hypr/bindings.conf
+mkdir -p /home/omarchy/theme-workbench/notes
+printf '%s' IyBIaXN0b3J5CgotIE1vdmVkIHRoZSBpbmRpZ28ga2V5YmluZGluZyB0byBTVVBFUitMLgotIFJlbmFtZWQgdGhlIG5pbWJ1cyBwcm9maWxlOyBvbGQgbmFtZSBrZXB0IGFzIGFuIGFsaWFzLgotIENsZWFuZWQgdXAgc3RhbGUgY29tbWVudHMgaW4gdGhlIGhlbHBlcnMuCg== | base64 -d > /home/omarchy/theme-workbench/notes/HISTORY.md
+mkdir -p /home/omarchy/theme-workbench
+printf '%s' aW1wb3J0IHRvbWxsaWIKCmRlZiBsb2FkKHBhdGgpOgogICAgZGF0YSA9IHRvbWxsaWIubG9hZHMocGF0aC5yZWFkX3RleHQoKSkKICAgIHJldHVybiBkYXRhWyJkZWZhdWx0cyJdIHwgZGF0YVsiZGVmYXVsdHMiXQo= | base64 -d > /home/omarchy/theme-workbench/palette.py
+mkdir -p /home/omarchy/theme-workbench
+printf '%s' W2RlZmF1bHRzXQpmb3JlZ3JvdW5kID0gIiNhYmNkZWYiCmJhY2tncm91bmQgPSAiI2FhYWFhYSIKYWNjZW50ID0gIiNiYmJiYmIiCltjb2xvcnNdCmJhY2tncm91bmQgPSAiI2FkZmJlZSIKYWNjZW50ID0gIiNkYWRiZWUiICAjIGRlc2t0b3AgaGlnaGxpZ2h0Cg== | base64 -d > /home/omarchy/theme-workbench/sample.toml
+mkdir -p /home/omarchy/theme-workbench
+printf '%s' aW1wb3J0IG9zCgpkZWYgbGluayhuYW1lKToKICAgIHJldHVybiAicHJldmlvdXMiLCAicmVsZWFzZXMvIiArIG5hbWUKCmRlZiBwdWJsaXNoKHN0YXRlLCBuYW1lKToKICAgIHNsb3QsIHRhcmdldCA9IGxpbmsobmFtZSkKICAgIHBlbmRpbmcgPSBzdGF0ZSAvICIucGVuZGluZyIKICAgIHBlbmRpbmcuc3ltbGlua190byh0YXJnZXQpCiAgICBvcy5yZXBsYWNlKHBlbmRpbmcsIHN0YXRlIC8gc2xvdCkK | base64 -d > /home/omarchy/theme-workbench/switch.py
+mkdir -p /home/omarchy/theme-workbench/templates
+printf '%s' YmFja2dyb3VuZCA9IHtiYWNrZ3JvdW5kfQpmb3JlZ3JvdW5kID0ge2ZvcmVncm91bmR9Cg== | base64 -d > /home/omarchy/theme-workbench/templates/ghostty.tpl
+mkdir -p /home/omarchy/theme-workbench/templates
+printf '%s' I2VudHJ5IHt7IGJhY2tncm91bmQ6IEBhY2NlbnQ7IH19CkBkZWZpbmUtY29sb3IgYWNjZW50IHthY2NlbnR9Owo= | base64 -d > /home/omarchy/theme-workbench/templates/walker.css.tpl
+mkdir -p /home/omarchy/theme-workbench/templates
+printf '%s' QGRlZmluZS1jb2xvciBhY2NlbnQge2FjY2VudH07Cg== | base64 -d > /home/omarchy/theme-workbench/templates/waybar.css.tpl
+mkdir -p /home/omarchy/theme-workbench
+printf '%s' aW1wb3J0IHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKZnJvbSBwYWxldHRlIGltcG9ydCBsb2FkCmZyb20gY29tcGlsZV90aGVtZSBpbXBvcnQgY29tcGlsZV90ZW1wbGF0ZXMKZnJvbSBkaXNwYXRjaCBpbXBvcnQgcmVsb2FkX2xvZwpmcm9tIHN3aXRjaCBpbXBvcnQgbGluaywgcHVibGlzaAoKcHJldmlldyA9IGxlbihzeXMuYXJndikgPT0gMQpwYWxldHRlLCBiYXNlLCBuYW1lID0gKCJzYW1wbGUudG9tbCIsICIuIiwgInByZXZpZXciKSBpZiBwcmV2aWV3IGVsc2Ugc3lzLmFyZ3ZbMTpdCm91dHB1dHMgPSBjb21waWxlX3RlbXBsYXRlcyhsb2FkKFBhdGgocGFsZXR0ZSkpKQpvdXRwdXRzWyJyZWxvYWQubG9nIl0gPSByZWxvYWRfbG9nKG5hbWUpCmlmIHByZXZpZXc6CiAgICBmb3IgcGF0aCwgdGV4dCBpbiBzb3J0ZWQob3V0cHV0cy5pdGVtcygpKToKICAgICAgICBwcmludChwYXRoLCB0ZXh0LCBzZXA9IlxuIiwgZW5kPSIiKQogICAgcHJpbnQoKmxpbmsobmFtZSksIHNlcD0iIC0+ICIpCmVsc2U6CiAgICBzdGF0ZSA9IFBhdGgoYmFzZSkKICAgIHJlbGVhc2UgPSBzdGF0ZSAvICJyZWxlYXNlcyIgLyBuYW1lCiAgICByZWxlYXNlLm1rZGlyKHBhcmVudHM9VHJ1ZSkKICAgIGZvciBwYXRoLCB0ZXh0IGluIG91dHB1dHMuaXRlbXMoKToKICAgICAgICAocmVsZWFzZSAvIHBhdGgpLndyaXRlX3RleHQodGV4dCkKICAgIHB1Ymxpc2goc3RhdGUsIG5hbWUpCg== | base64 -d > /home/omarchy/theme-workbench/theme.py
+mkdir -p /home/omarchy/theme-workbench/waybar
+printf '%s' I2Nsb2NrIHsgbWFyZ2luOiAwIDZweDsgfQojdHJheSB7IHBhZGRpbmc6IDAgNHB4OyB9Cg== | base64 -d > /home/omarchy/theme-workbench/waybar/style.css
+chown -R omarchy:omarchy /home/omarchy 2>/dev/null || true

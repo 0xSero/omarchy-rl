@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-023-mise-declaration-optout"
+description = "Respect a user’s choice to disable and re-enable system mise declarations without replacing their settings."
+
+[metadata]
+task_id = "mise_declaration_optout:t4:s802300"
+family = "mise_declaration_optout"
+category = "desktop_dev"
+difficulty_tier = "T4"
+difficulty_label = "Ultra-Hard (T4)"
+expect_no_mutation = false
+seed = 802300
+horizon_turns = 24
+omarchy_anchor = "/usr/share/omarchy/bin/omarchy-mise-default-tools"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "hypr_config_graph",
+  "expect_no_mutation": false,
+  "fault_summary": "hyprland.lua loads fallback last or K recursively includes R.",
+  "firewall_max_jaccard": 0.0485,
+  "firewall_ok": true,
+  "index": 16,
+  "omarchy_anchor": "/usr/share/omarchy/config/hypr/hyprland.lua",
+  "pkg_id": "oma-rl-016-hypr-config-graph",
+  "prompt_sha256": "bf3d171624b537e27c2778a550603159a8eecbcf8417b0a01f17d5960e838a3b",
+  "seed": 801601,
+  "setup_sha256": "9c326e9437d678fd9bd169693415712faf1a2ebf46b99821867d7ed8999a027f",
+  "summary": "Repair a Hyprland Lua include graph and its effective dispatch rules.",
+  "task_id": "hypr_config_graph:t3:s801601",
+  "tier": 3
+}

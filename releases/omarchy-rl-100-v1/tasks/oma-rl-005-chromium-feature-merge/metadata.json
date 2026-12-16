@@ -1,0 +1,18 @@
+{
+  "category": "plugins_apps",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "chromium_feature_merge",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Creates absent files or breaks a symlink during replay.",
+  "firewall_max_jaccard": 0.0302,
+  "firewall_ok": true,
+  "index": 5,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-chromium-add-feature + /usr/share/omarchy/config/chromium-flags.conf + /usr/share/omarchy/config/chrome-flags.conf",
+  "pkg_id": "oma-rl-005-chromium-feature-merge",
+  "prompt_sha256": "337bd7448f4bcd1ab7c6fc119bc9fef7920a7557d8d3399226ffc0caee1b71be",
+  "seed": 800500,
+  "setup_sha256": "7a87418bb2718e26cc49780b2c247fa6040e724fc5a7e0f92fc8115e08f2b533",
+  "summary": "Merge an individual Chromium feature switch into two independently maintained flag files.",
+  "task_id": "chromium_feature_merge:t4:s800500",
+  "tier": 4
+}

@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "optional_tool_migration",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Ignore manager error.",
+  "firewall_max_jaccard": 0.0375,
+  "firewall_ok": true,
+  "index": 80,
+  "omarchy_anchor": "omarchy#22135",
+  "pkg_id": "oma-rl-080-optional-tool-migration",
+  "prompt_sha256": "fed7328a5f256adb94f13625c527766e17496e29f44de17960bc2bb81070ba86",
+  "seed": 808001,
+  "setup_sha256": "9040d7af1b3a8cd43ae9040cc41e97cf4a8f26d835bf3107cb1e73c27eaa8de8",
+  "summary": "Plan mandatory installs even after a user removes the optional shim manager.",
+  "task_id": "optional_tool_migration:t4:s808001",
+  "tier": 4
+}

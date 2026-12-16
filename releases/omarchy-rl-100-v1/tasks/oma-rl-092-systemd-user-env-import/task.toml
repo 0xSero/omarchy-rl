@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-092-systemd-user-env-import"
+description = "Restore a session variable before the user manager evaluates its service condition."
+
+[metadata]
+task_id = "systemd_user_env_import:t3:s809200"
+family = "systemd_user_env_import"
+category = "github_prs"
+difficulty_tier = "T3"
+difficulty_label = "Hard (T3)"
+expect_no_mutation = false
+seed = 809200
+horizon_turns = 24
+omarchy_anchor = "omarchy#22512"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

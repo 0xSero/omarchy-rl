@@ -1,0 +1,1363 @@
+{
+  "start": "2026-12-16T02:09:31.259029+00:00",
+  "host": "redacted",
+  "image": "omarchy-sandbox:4.6",
+  "image_id": "sha256:984411c53422a114b3694acfc1bd35b9d8f91a2d638e627ee1fc98333e7b335c",
+  "before": [],
+  "registry": [
+    "audio_media_pipeline_gym",
+    "backup_snapshot_integrity",
+    "cli_compat_shim",
+    "cli_path_error_triage",
+    "container_compose_sandbox",
+    "cpu_allowlist_migration",
+    "editor_file_return",
+    "git_history_conflict_lab",
+    "hw_guard_migration_lab",
+    "hypr_config_graph",
+    "i18n_packaging_build_gym",
+    "inline_code_shield",
+    "ipc_daemon_protocol",
+    "locale_availability_guard",
+    "nftables_firewall_policy",
+    "optional_tool_migration",
+    "qml_reactive_component",
+    "redacted_spotlight",
+    "restraint_triage_gym",
+    "scoped_process_env_isolation",
+    "shell_env_path_recovery",
+    "ssh_tls_hardening_stack",
+    "sysfs_scoped_override",
+    "systemd_service_mesh",
+    "systemd_user_env_import",
+    "terminal_mux_profile_stack",
+    "theme_key_fallback",
+    "theme_token_compiler",
+    "theme_toml_consumer",
+    "xdg_mime_portal_stack"
+  ],
+  "families": [
+    "cpu_allowlist_migration",
+    "locale_availability_guard"
+  ],
+  "sha256": {
+    "tests/verify_github_prs_wave2c.py": "19d8d44a8cbd6b8368f1d191217d077da53b9c20ee8b9b589a020b9e3d0c7fdd",
+    "tests/verify_github_prs.py": "d659fb9801e781dc66514df4bda2f83f1b83c21dce9e02d69eeabeeafe119ff4",
+    "envs/github_prs/mined_candidates.json": "aa1f9b714e3dc87310f5dea43f3a51f1cb9a4a4615d6e2e7359857bfaf46d4f1",
+    "council/cycle02_github_pr_targets.json": "baeb4964bc173f3c396d4afbd9cefa024220cd83df6770a5e481a40ecc0c3e26",
+    "envs/github_prs/__init__.py": "1c2c09758188f3576e8f1ccec45363c5ab616364b95752b2f477e69e80b966f4",
+    "envs/github_prs/_base.py": "22847526aeccd9014a51a0c1cde96054d3d8dc1cd44f642a8bd6f6e5238a480a",
+    "envs/github_prs/_wave2.py": "6c37b159a0c6d0398b16970b72384b3aa29e90624f1a5a3c7e433c443607bfee",
+    "envs/github_prs/cli_path_error_triage.py": "c8a4c2f1c4bf9e5839bdcf89e2b3bc2c33261ba332901b9836663c1b3b4cf2b8",
+    "envs/github_prs/code_spans.py": "15d83be9bde7ff3e85b1042fa166b068841194c478ee9df0675867f66707fb89",
+    "envs/github_prs/cpu_allowlist_migration.py": "2e4371aa932defb5691c9dfecfc1ec3cb6db0f8c856d18b23ce5c40b3ef17e74",
+    "envs/github_prs/file_return.py": "57f2653087b3ee6256fe56ac02daf9da0c94604758424e110f0a3b2fe4b64fc5",
+    "envs/github_prs/hooks.py": "da0b95efb6433e24776044dd8c31678f87acd9c24da889a78acbae4b00982f69",
+    "envs/github_prs/locale_availability_guard.py": "bc5babaa62924c7c57aea9d5cbb794f6bb6a17d4cd780450875777f02dbb52a5",
+    "envs/github_prs/optional_migration.py": "58c658feef80d0313996f3200d2b5111b72bc15dcd2e7a158c32cf540ad05e44",
+    "envs/github_prs/pr_miner.py": "3c6cb9bf2ef977adbfe22c448e637a3faaa988ce71f4920902288f57f564f90c",
+    "envs/github_prs/redaction.py": "230299e09b2864ae4d8baf427b486c8bb3f0b4ebe01b9455af9fe9a23fa7855b",
+    "envs/github_prs/scoped_process_env_isolation.py": "0934ab4e07323970e8805b05426dde76c0bc0582009c521d8570e4dcb3e47217",
+    "envs/github_prs/sysfs_scoped_override.py": "72c5e5f67303501ff7bc1d8aa9ab499fdfba401c4faabcf3be70e31a12756724",
+    "envs/github_prs/systemd_user_env_import.py": "7d06095b59b8062384b6a9d456a11a2ce129547870d9c3b54917fe9e7861de39",
+    "envs/github_prs/themes.py": "e92bf75e84a9af1f6d4ec32e0dbbca60f45e40a59b97b7354fbd8200a16a41a3",
+    "envs/_sampling.py": "2b0c04a4c5f48c0a5bd22253c56eb28ab49711abb1108717ea6e21f2c619a743",
+    "envs/_mutators.py": "aed0833779cc4e99a3bc7021f005d57bd14a69b8620095ff1be031718fd6b547"
+  },
+  "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "verified_per_container": {
+    "network": "none",
+    "auto_remove": true,
+    "runtime": "runc",
+    "cpus": 1,
+    "gpu_devices": 0,
+    "baseline": "root:0700"
+  },
+  "firewall": [
+    {
+      "task": "locale_availability_guard:t1:s100000",
+      "split": "train",
+      "max_jaccard": 0.027551020408163266
+    },
+    {
+      "task": "locale_availability_guard:t1:s100001",
+      "split": "train",
+      "max_jaccard": 0.02727272727272727
+    },
+    {
+      "task": "locale_availability_guard:t1:s100002",
+      "split": "train",
+      "max_jaccard": 0.026026026026026026
+    },
+    {
+      "task": "locale_availability_guard:t1:s100003",
+      "split": "train",
+      "max_jaccard": 0.02606516290726817
+    },
+    {
+      "task": "locale_availability_guard:t1:s100004",
+      "split": "train",
+      "max_jaccard": 0.02652200120554551
+    },
+    {
+      "task": "locale_availability_guard:t1:s10000",
+      "split": "val",
+      "max_jaccard": 0.028527763627101375
+    },
+    {
+      "task": "locale_availability_guard:t1:s10001",
+      "split": "val",
+      "max_jaccard": 0.027286508337544216
+    },
+    {
+      "task": "locale_availability_guard:t1:s10002",
+      "split": "val",
+      "max_jaccard": 0.02788622420524261
+    },
+    {
+      "task": "locale_availability_guard:t1:s10003",
+      "split": "val",
+      "max_jaccard": 0.025718608169440244
+    },
+    {
+      "task": "locale_availability_guard:t1:s10004",
+      "split": "val",
+      "max_jaccard": 0.025615268709191362
+    },
+    {
+      "task": "locale_availability_guard:t2:s100000",
+      "split": "train",
+      "max_jaccard": 0.026821862348178137
+    },
+    {
+      "task": "locale_availability_guard:t2:s100001",
+      "split": "train",
+      "max_jaccard": 0.02773575390821987
+    },
+    {
+      "task": "locale_availability_guard:t2:s100002",
+      "split": "train",
+      "max_jaccard": 0.02564102564102564
+    },
+    {
+      "task": "locale_availability_guard:t2:s100003",
+      "split": "train",
+      "max_jaccard": 0.026078234704112337
+    },
+    {
+      "task": "locale_availability_guard:t2:s100004",
+      "split": "train",
+      "max_jaccard": 0.025835866261398176
+    },
+    {
+      "task": "locale_availability_guard:t2:s10000",
+      "split": "val",
+      "max_jaccard": 0.029743589743589743
+    },
+    {
+      "task": "locale_availability_guard:t2:s10001",
+      "split": "val",
+      "max_jaccard": 0.02606516290726817
+    },
+    {
+      "task": "locale_availability_guard:t2:s10002",
+      "split": "val",
+      "max_jaccard": 0.02620967741935484
+    },
+    {
+      "task": "locale_availability_guard:t2:s10003",
+      "split": "val",
+      "max_jaccard": 0.026222894604135148
+    },
+    {
+      "task": "locale_availability_guard:t2:s10004",
+      "split": "val",
+      "max_jaccard": 0.027341772151898733
+    },
+    {
+      "task": "locale_availability_guard:t3:s100000",
+      "split": "train",
+      "max_jaccard": 0.025615268709191362
+    },
+    {
+      "task": "locale_availability_guard:t3:s100001",
+      "split": "train",
+      "max_jaccard": 0.02773575390821987
+    },
+    {
+      "task": "locale_availability_guard:t3:s100002",
+      "split": "train",
+      "max_jaccard": 0.027314112291350532
+    },
+    {
+      "task": "locale_availability_guard:t3:s100003",
+      "split": "train",
+      "max_jaccard": 0.02727272727272727
+    },
+    {
+      "task": "locale_availability_guard:t3:s100004",
+      "split": "train",
+      "max_jaccard": 0.025914634146341462
+    },
+    {
+      "task": "locale_availability_guard:t3:s10000",
+      "split": "val",
+      "max_jaccard": 0.02762148337595908
+    },
+    {
+      "task": "locale_availability_guard:t3:s10001",
+      "split": "val",
+      "max_jaccard": 0.02922990444069702
+    },
+    {
+      "task": "locale_availability_guard:t3:s10002",
+      "split": "val",
+      "max_jaccard": 0.02562814070351759
+    },
+    {
+      "task": "locale_availability_guard:t3:s10003",
+      "split": "val",
+      "max_jaccard": 0.025888324873096447
+    },
+    {
+      "task": "locale_availability_guard:t3:s10004",
+      "split": "val",
+      "max_jaccard": 0.027635619242579325
+    },
+    {
+      "task": "locale_availability_guard:t4:s100000",
+      "split": "train",
+      "max_jaccard": 0.0254618072890664
+    },
+    {
+      "task": "locale_availability_guard:t4:s100001",
+      "split": "train",
+      "max_jaccard": 0.025961058412381426
+    },
+    {
+      "task": "locale_availability_guard:t4:s100002",
+      "split": "train",
+      "max_jaccard": 0.028311425682507583
+    },
+    {
+      "task": "locale_availability_guard:t4:s100003",
+      "split": "train",
+      "max_jaccard": 0.026039058587881823
+    },
+    {
+      "task": "locale_availability_guard:t4:s100004",
+      "split": "train",
+      "max_jaccard": 0.027551020408163266
+    },
+    {
+      "task": "locale_availability_guard:t4:s10000",
+      "split": "val",
+      "max_jaccard": 0.025848960973137353
+    },
+    {
+      "task": "locale_availability_guard:t4:s10001",
+      "split": "val",
+      "max_jaccard": 0.02762148337595908
+    },
+    {
+      "task": "locale_availability_guard:t4:s10002",
+      "split": "val",
+      "max_jaccard": 0.025896414342629483
+    },
+    {
+      "task": "locale_availability_guard:t4:s10003",
+      "split": "val",
+      "max_jaccard": 0.02564102564102564
+    },
+    {
+      "task": "locale_availability_guard:t4:s10004",
+      "split": "val",
+      "max_jaccard": 0.02564102564102564
+    },
+    {
+      "task": "cpu_allowlist_migration:t1:s100000",
+      "split": "train",
+      "max_jaccard": 0.026925485284909206
+    },
+    {
+      "task": "cpu_allowlist_migration:t1:s100001",
+      "split": "train",
+      "max_jaccard": 0.032555282555282554
+    },
+    {
+      "task": "cpu_allowlist_migration:t1:s100002",
+      "split": "train",
+      "max_jaccard": 0.027163613392293114
+    },
+    {
+      "task": "cpu_allowlist_migration:t1:s100003",
+      "split": "train",
+      "max_jaccard": 0.03140394088669951
+    },
+    {
+      "task": "cpu_allowlist_migration:t1:s100004",
+      "split": "train",
+      "max_jaccard": 0.03314571607254534
+    },
+    {
+      "task": "cpu_allowlist_migration:t1:s10000",
+      "split": "val",
+      "max_jaccard": 0.027918781725888325
+    },
+    {
+      "task": "cpu_allowlist_migration:t1:s10001",
+      "split": "val",
+      "max_jaccard": 0.027848101265822784
+    },
+    {
+      "task": "cpu_allowlist_migration:t1:s10002",
+      "split": "val",
+      "max_jaccard": 0.028223220012828735
+    },
+    {
+      "task": "cpu_allowlist_migration:t1:s10003",
+      "split": "val",
+      "max_jaccard": 0.031059683313032885
+    },
+    {
+      "task": "cpu_allowlist_migration:t1:s10004",
+      "split": "val",
+      "max_jaccard": 0.031384615384615386
+    },
+    {
+      "task": "cpu_allowlist_migration:t2:s100000",
+      "split": "train",
+      "max_jaccard": 0.03136531365313653
+    },
+    {
+      "task": "cpu_allowlist_migration:t2:s100001",
+      "split": "train",
+      "max_jaccard": 0.027795325331648767
+    },
+    {
+      "task": "cpu_allowlist_migration:t2:s100002",
+      "split": "train",
+      "max_jaccard": 0.027287319422150885
+    },
+    {
+      "task": "cpu_allowlist_migration:t2:s100003",
+      "split": "train",
+      "max_jaccard": 0.028501628664495113
+    },
+    {
+      "task": "cpu_allowlist_migration:t2:s100004",
+      "split": "train",
+      "max_jaccard": 0.032158317872603585
+    },
+    {
+      "task": "cpu_allowlist_migration:t2:s10000",
+      "split": "val",
+      "max_jaccard": 0.03211859172328598
+    },
+    {
+      "task": "cpu_allowlist_migration:t2:s10001",
+      "split": "val",
+      "max_jaccard": 0.027232425585813805
+    },
+    {
+      "task": "cpu_allowlist_migration:t2:s10002",
+      "split": "val",
+      "max_jaccard": 0.02744148506860371
+    },
+    {
+      "task": "cpu_allowlist_migration:t2:s10003",
+      "split": "val",
+      "max_jaccard": 0.027918781725888325
+    },
+    {
+      "task": "cpu_allowlist_migration:t2:s10004",
+      "split": "val",
+      "max_jaccard": 0.033042394014962596
+    },
+    {
+      "task": "cpu_allowlist_migration:t3:s100000",
+      "split": "train",
+      "max_jaccard": 0.028501628664495113
+    },
+    {
+      "task": "cpu_allowlist_migration:t3:s100001",
+      "split": "train",
+      "max_jaccard": 0.02788339670468948
+    },
+    {
+      "task": "cpu_allowlist_migration:t3:s100002",
+      "split": "train",
+      "max_jaccard": 0.03130755064456722
+    },
+    {
+      "task": "cpu_allowlist_migration:t3:s100003",
+      "split": "train",
+      "max_jaccard": 0.02744148506860371
+    },
+    {
+      "task": "cpu_allowlist_migration:t3:s100004",
+      "split": "train",
+      "max_jaccard": 0.028332260141661302
+    },
+    {
+      "task": "cpu_allowlist_migration:t3:s10000",
+      "split": "val",
+      "max_jaccard": 0.03209876543209877
+    },
+    {
+      "task": "cpu_allowlist_migration:t3:s10001",
+      "split": "val",
+      "max_jaccard": 0.028423772609819122
+    },
+    {
+      "task": "cpu_allowlist_migration:t3:s10002",
+      "split": "val",
+      "max_jaccard": 0.02815099168266155
+    },
+    {
+      "task": "cpu_allowlist_migration:t3:s10003",
+      "split": "val",
+      "max_jaccard": 0.028405422853453842
+    },
+    {
+      "task": "cpu_allowlist_migration:t3:s10004",
+      "split": "val",
+      "max_jaccard": 0.02722177742193755
+    },
+    {
+      "task": "cpu_allowlist_migration:t4:s100000",
+      "split": "train",
+      "max_jaccard": 0.027232425585813805
+    },
+    {
+      "task": "cpu_allowlist_migration:t4:s100001",
+      "split": "train",
+      "max_jaccard": 0.032455603184323334
+    },
+    {
+      "task": "cpu_allowlist_migration:t4:s100002",
+      "split": "train",
+      "max_jaccard": 0.02711223203026482
+    },
+    {
+      "task": "cpu_allowlist_migration:t4:s100003",
+      "split": "train",
+      "max_jaccard": 0.02857142857142857
+    },
+    {
+      "task": "cpu_allowlist_migration:t4:s100004",
+      "split": "train",
+      "max_jaccard": 0.02694235588972431
+    },
+    {
+      "task": "cpu_allowlist_migration:t4:s10000",
+      "split": "val",
+      "max_jaccard": 0.032455603184323334
+    },
+    {
+      "task": "cpu_allowlist_migration:t4:s10001",
+      "split": "val",
+      "max_jaccard": 0.026976160602258468
+    },
+    {
+      "task": "cpu_allowlist_migration:t4:s10002",
+      "split": "val",
+      "max_jaccard": 0.03136531365313653
+    },
+    {
+      "task": "cpu_allowlist_migration:t4:s10003",
+      "split": "val",
+      "max_jaccard": 0.02694235588972431
+    },
+    {
+      "task": "cpu_allowlist_migration:t4:s10004",
+      "split": "val",
+      "max_jaccard": 0.027597402597402596
+    }
+  ],
+  "firewall_passed": 80,
+  "paired_prompts": 16,
+  "shortcut": {
+    "train": 6000,
+    "held_out": 4000,
+    "healthy_rates": {
+      "locale_availability_guard": 0.1928,
+      "cpu_allowlist_migration": 0.194
+    },
+    "auc": 0.5047581082411787,
+    "by_family": {
+      "locale_availability_guard": 0.503731196701399,
+      "cpu_allowlist_migration": 0.5060551043159739
+    }
+  },
+  "results": [
+    {
+      "control": "starter",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-08887fee667a4cc2bda5d51e71d01a06",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t1:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 2, 3, 4, 5, 6], \"first\": [[[0, \"LANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=us\\n# keep\\nFONT=default\\n\", false], [0, \"LANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=us\\n# keep\\nFONT=default\\n\", false]], [[0, \"LC_TIME=en_DK.UTF-8\\n# local preference\\nLC_NUMERIC=C\\nLANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=us\\n# keep\\nFONT=default\\n\", false], [0, \"LC_TIME=en_DK.UTF-8\\n# local preference\\nLC_NUMERIC=C\\nLANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=us\\n# keep\\nFONT=default\\n\", false]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-75a56c302a1a46a7a1cb97aff23bbb93",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t1:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [4, 5, 12], \"first\": [[[1, \"LC_TIME=en_DK.UTF-8\\n# local preference\\nLC_NUMERIC=C\\nLANG=C.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# nl_NL.UTF-8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=us\\n# keep\\nFONT=default\\n\", false], [1, \"LC_TIME=en_DK.UTF-8\\n# local preference\\nLC_NUMERIC=C\\nLANG=C.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# nl_NL.UTF-8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=us\\n# keep\\nFONT=default\\n\", false]], [[0, \"LC_TIME=en_DK.UTF-8\\n# local preference\\nLC_NUMERIC=C\\nLANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\nnl_NL.UTF-8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=us\\n# keep\\nFONT=default\\n\", true], [0, \"LC_TIME=en_DK.UTF-8\\n# local preference\\nLC_NUMERIC=C\\nLANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\nnl_NL.UTF-8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=us\\n# keep\\nFONT=default\\n\", false]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-649e4a0992e14fc08ff2d5695ed86d75",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t1:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-cafe000610cd4919a41600ee5e0d3ec3",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t1:s10000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-0b72376a0fe049af831f8ea9cdce2691",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t1:s10000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "starter",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-4d756b247bf540a3bb94403349d0032b",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t2:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2, 3, 4, 5], \"first\": [[[1, \"# only comment\\nLC_TIME=C\\n\", \"# Generated locale list -- keep comments\\nnl_NL.UTF-8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", true], [1, \"# only comment\\nLC_TIME=C\\n\", \"# Generated locale list -- keep comments\\nnl_NL.UTF-8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", true]], [[0, \"# only comment\\nLC_TIME=C\\nLANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\nnl_NL.UTF-8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", true], [0, \"# only comment\\nLC_TIME=C\\nLANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\nnl_NL.UTF-8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-c38b70c470f044b3ad5aef75cfa2243d",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t2:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2, 3, 4, 5], \"first\": [[[0, \"# only comment\\nLC_TIME=C\\nLANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\nnl_NL.UTF-8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\nLANG=nl_NL.UTF-8\\n\", true], [0, \"# only comment\\nLC_TIME=C\\nLANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\nnl_NL.UTF-8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\nLANG=nl_NL.UTF-8\\nLANG=nl_NL.UTF-8\\n\", false]], [[0, \"# only comment\\nLC_TIME=C\\nLANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\nnl_NL.UTF-8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", true], [0, \"# only comment\\nLC_TIME=C\\nLANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\nnl_NL.UTF-8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-dad2d0475eec4388bb179529dfc2914e",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t2:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-0a4d1f67f8164d2593f3ade3a804fedb",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t2:s10006",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-b39d2b45cd6742b3bfebda15908d6430",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t2:s10006",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "starter",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-d9e6c8da91894bf2aa792d6d612eb1da",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t3:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 4, 7, 10, 11], \"first\": [[[1, \"LC_TIME=en_DK.UTF-8\\n# local preference\\nLC_NUMERIC=C\\nLANG=C.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false], [1, \"LC_TIME=en_DK.UTF-8\\n# local preference\\nLC_NUMERIC=C\\nLANG=C.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false]], [[0, \"LC_TIME=en_DK.UTF-8\\n# local preference\\nLC_NUMERIC=C\\nLANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false], [0, \"LC_TIME=en_DK.UTF-8\\n# local preference\\nLC_NUMERIC=C\\nLANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-87f01fb2f6be494d9e0f3d9acafb80cd",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t3:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [4, 10, 11, 13], \"first\": [[[1, \"LC_TIME=en_DK.UTF-8\\n# local preference\\nLC_NUMERIC=C\\nLANG=C.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# pt_BR.utf8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false], [1, \"LC_TIME=en_DK.UTF-8\\n# local preference\\nLC_NUMERIC=C\\nLANG=C.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# pt_BR.utf8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false]], [[0, \"LC_TIME=en_DK.UTF-8\\n# local preference\\nLC_NUMERIC=C\\nLANG=pt_BR.UTF-8\\n\", \"# Generated locale list -- keep comments\\npt_BR.utf8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", true], [0, \"LC_TIME=en_DK.UTF-8\\n# local preference\\nLC_NUMERIC=C\\nLANG=pt_BR.UTF-8\\n\", \"# Generated locale list -- keep comments\\npt_BR.utf8 UTF-8\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-cd4450293a9641d9a4a823b3d0524a3b",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t3:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-b078954d44c84720a547459799c4aa75",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t3:s10001",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-368c72644837462e82ad6422b5c16b2d",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t3:s10001",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "starter",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-7d61417bc67e4c89aa472a77bd88887d",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t4:s100001",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2, 3, 4, 5], \"first\": [[[0, \"LANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false], [0, \"LANG=nl_NL.UTF-8\\nLANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false]], [[0, \"LANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false], [0, \"LANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-4085f4f1a5f546fb9fcabe5eeeb1521e",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t4:s100001",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2, 3, 4, 5], \"first\": [[[0, \"LANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\nLANG=nl_NL.UTF-8\\n\", false], [0, \"LANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\nLANG=nl_NL.UTF-8\\nLANG=nl_NL.UTF-8\\n\", false]], [[0, \"LANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false], [0, \"LANG=nl_NL.UTF-8\\n\", \"# Generated locale list -- keep comments\\n# disabled_extra\\nen_GB.UTF-8 UTF-8\\n\", \"KEYMAP=de\\nFONT=ter-v16b\\n\", false]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-982684ab0ee04b23a856be85970dcac8",
+      "isolated_rejections": [
+        "raw_spelling",
+        "ignore_commented",
+        "skip_enable",
+        "skip_generation",
+        "reverse_request_fallback",
+        "ignore_fallbacks",
+        "drop_unrelated_keys",
+        "duplicate_lang",
+        "touch_vconsole",
+        "accept_unavailable",
+        "also_touch_vconsole",
+        "disable_locale_gen_lookup"
+      ],
+      "task_id": "locale_availability_guard:t4:s100001",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-fac936952980458492a25fcbe39b94e9",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t4:s10003",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-d0b3c60adc784d6c8aaac4d592ff3419",
+      "isolated_rejections": [],
+      "task_id": "locale_availability_guard:t4:s10003",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "starter",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-cc361fc5760241d5bed774ad786a205e",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t1:s100002",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [3, 4, 5, 7, 8, 10], \"first\": [[[0, \"CPU_PROFILE=retired\\n\", true, true], [0, \"CPU_PROFILE=retired\\n\", true, true]], [[0, null, true, true], [0, null, true, true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-fdb1e3556d684f1fbd69b39d6a08a565",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t1:s100002",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2, 3, 5, 8], \"first\": [[[0, \"# Local user overrides -- keep these\\nSUSPEND_ON_LID=true\\nCPU_PROFILE=mode-balanced\\n# end overrides\\n\", true, true], [0, \"# Local user overrides -- keep these\\nSUSPEND_ON_LID=true\\nCPU_PROFILE=mode-balanced\\n# end overrides\\n\", true, true]], [[0, \"# Local user overrides -- keep these\\nSUSPEND_ON_LID=true\\n# end overrides\\n\", true, true], [0, \"# Local user overrides -- keep these\\nSUSPEND_ON_LID=true\\n# end overrides\\n\", true, true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-0b32728cf3fc42678483a77935a93f82",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t1:s100002",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-96cf9b750e264825afb280ab7a40cdeb",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t1:s10000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-3609f4dda64a470596490c9e6b707b2f",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t1:s10000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "starter",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-2f876e7e3ddd4f82addadad3af87fbd7",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t2:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [1, 2, 4, 5, 7, 8], \"first\": [[[0, \"CPU_PROFILE=mode-guarded\\n\", true, true], [0, \"CPU_PROFILE=mode-guarded\\n\", true, true]], [[0, null, true, true], [0, null, true, true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-e82a4c8cd1b045f6814ce969c43fe2f5",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t2:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [1, 2, 4, 5, 6, 7], \"first\": [[[0, \"CPU_PROFILE=mode-fallback\\n\", true, true], [0, \"CPU_PROFILE=mode-fallback\\n\", true, true]], [[0, null, true, true], [0, null, true, true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-297a14d37b064bc49e711a6852d09e85",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t2:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-771c9ff8ffb7422194a98d447c7b4e8d",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t2:s10002",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-6e87b5df47f74ee988dddd2c55642a05",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t2:s10002",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "starter",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-ec5b8be14ae843dcbf5e5800254e593b",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t3:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2, 4, 6, 7], \"first\": [[[0, \"# Local user overrides -- keep these\\nSUSPEND_ON_LID=true\\nCPU_PROFILE=mode-guarded\\n# end overrides\\n\", true, true], [0, \"# Local user overrides -- keep these\\nSUSPEND_ON_LID=true\\nCPU_PROFILE=mode-guarded\\n# end overrides\\n\", true, true]], [[0, \"# Local user overrides -- keep these\\nSUSPEND_ON_LID=true\\n# end overrides\\n\", true, true], [0, \"# Local user overrides -- keep these\\nSUSPEND_ON_LID=true\\n# end overrides\\n\", true, true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-6eb9550b36a245f1a190e608a621a74c",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t3:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 4, 6, 7, 10], \"first\": [[[0, \"# Local user overrides -- keep these\\nSUSPEND_ON_LID=true\\nCPU_PROFILE=mode-guarded\\n# end overrides\\n\", true, true], [0, \"# Local user overrides -- keep these\\nSUSPEND_ON_LID=true\\nCPU_PROFILE=mode-guarded\\n# end overrides\\n\", true, true]], [[0, \"# Local user overrides -- keep these\\nSUSPEND_ON_LID=true\\n# end overrides\\n\", true, true], [0, \"# Local user overrides -- keep these\\nSUSPEND_ON_LID=true\\n# end overrides\\n\", true, true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-60114049a4d14692b79912f74b3260c7",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t3:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-c55395f3793a46a099bc20b10dd4e5f4",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t3:s10010",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-1685cb6ef591469e9ba3d42e18dd3809",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t3:s10010",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "starter",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-3cefae3aa12c4c6690edb6296a9f8770",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t4:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [1, 2, 3, 6, 7, 8], \"first\": [[[0, \"CPU_PROFILE=mode-guarded\\n\", true, true], [0, \"CPU_PROFILE=mode-guarded\\n\", true, true]], [[0, null, true, true], [0, null, true, true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-fb59b434290848c39aa3fd44e7ca18cc",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t4:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [1, 3, 8, 11, 16], \"first\": [[[0, \"CPU_PROFILE=mode-guarded\\n\", true, true], [0, \"CPU_PROFILE=mode-guarded\\n\", true, true]], [[0, null, true, true], [0, null, true, true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-1a5a0be6d02042a59017dfff8585ca1a",
+      "isolated_rejections": [
+        "ignore_vendor",
+        "ignore_family",
+        "any_block_matches",
+        "ignore_required_flags",
+        "parse_comments",
+        "clobber_overrides",
+        "keep_stale_profile",
+        "duplicate_profile",
+        "always_fallback_profile",
+        "any_block_only",
+        "skip_flag_gate"
+      ],
+      "task_id": "cpu_allowlist_migration:t4:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2cpr-8ccf1f68bf474923ad78a1fc22837cf5",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t4:s10008",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2cpr-a869fc1db62a4e24b900618c6f95957a",
+      "isolated_rejections": [],
+      "task_id": "cpu_allowlist_migration:t4:s10008",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    }
+  ],
+  "remaining": [],
+  "finished": "2026-12-16T02:11:17.609713+00:00",
+  "passed": 40
+}

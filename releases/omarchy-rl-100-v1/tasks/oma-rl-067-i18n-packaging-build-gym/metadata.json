@@ -1,0 +1,18 @@
+{
+  "category": "desktop_dev",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "i18n_packaging_build_gym",
+  "expect_no_mutation": false,
+  "fault_summary": "+ PKGBUILD bumps version and removes Python dependency.",
+  "firewall_max_jaccard": 0.0354,
+  "firewall_ok": true,
+  "index": 67,
+  "omarchy_anchor": "/usr/share/omarchy/install/config/language.sh",
+  "pkg_id": "oma-rl-067-i18n-packaging-build-gym",
+  "prompt_sha256": "817360a08b5ae085cdadfe26de829a9fbc0d3ef1c915e0a7851d39155cc8eaeb",
+  "seed": 806701,
+  "setup_sha256": "bef26cb561bca46acdab043dc0b0ed450138e001ab4b675b08c13b82a2ed1370",
+  "summary": "Build and relocate a translated workstation utility with Arch package metadata.",
+  "task_id": "i18n_packaging_build_gym:t3:s806701",
+  "tier": 3
+}

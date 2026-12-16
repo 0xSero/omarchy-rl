@@ -1,0 +1,1 @@
+After signing in to Omarchy 4.6, I sometimes get only part of my usual desktop. In /home/omarchy/session-workbench, run `bash login` to inspect the result. Fix the local scripts if needed. If everything works, leave all files untouched.

@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/.config/omarchy/sync-vaults
+printf '%s' c2V0IC1lCltbIC1mIHJlbmRlcmVkLmNzcyBdXSB8fCBleGl0IDAKd2hpbGUgSUZTPSByZWFkIC1yIHBhdGg7IGRvCiAgW1sgLWQgIiRwYXRoLy5vYnNpZGlhbiIgXV0gfHwgY29udGludWUKICB0aGVtZT0iJHBhdGgvLm9ic2lkaWFuL3RoZW1lcy9PbWFyY2h5IgogIG1rZGlyIC1wICIkdGhlbWUiCiAgW1sgLWYgIiR0aGVtZS9tYW5pZmVzdC5qc29uIiBdXSB8fCBjcCBwYWNrYWdlZC5qc29uICIkdGhlbWUvbWFuaWZlc3QuanNvbiIKICBjcCByZW5kZXJlZC5jc3MgIiR0aGVtZS90aGVtZS5jc3MiCmRvbmUgPCA8KGpxIC1yICcudmF1bHRzW10ucGF0aCcgdmF1bHQtbWFwLmpzb24pCg== | base64 -d > /home/omarchy/.config/omarchy/sync-vaults/sync-vaults.sh

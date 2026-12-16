@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/rl-ssh/profile_podeipjlig/conf.d
+printf '%s' SG9zdCBtZXRlci1wb2RlaXBqbGlnCiAgICBIb3N0TmFtZSBsb2dnZXIucG9kZWlwamxpZy50ZXN0CiAgICBVc2VyIHJlYWRlcnBvZGUKICAgIFBvcnQgMTc4MjMKICAgIElkZW50aXR5RmlsZSAvaG9tZS9vbWFyY2h5L3JsLXNzaC9wcm9maWxlX3BvZGVpcGpsaWcva2V5cy9wcm9iZV9wb2RlaXBqbGlnCiAgICBJZGVudGl0aWVzT25seSB5ZXMKICAgIFByb3h5SnVtcCBsb2Z0LXBvZGVpcGpsaWcK | base64 -d > /home/omarchy/rl-ssh/profile_podeipjlig/conf.d/20-meter.conf
+mkdir -p /home/omarchy/rl-ssh/profile_podeipjlig
+printf '%s' SW5jbHVkZSAvaG9tZS9vbWFyY2h5L3JsLXNzaC9wcm9maWxlX3BvZGVpcGpsaWcvY29uZi5kLyouY29uZgpIb3N0ICoKICAgIFVzZXIgZ3Vlc3Rwb2QKICAgIFBvcnQgMjIKICAgIEZvcndhcmRBZ2VudCBubwogICAgU3RyaWN0SG9zdEtleUNoZWNraW5nIHllcwogICAgVXNlcktub3duSG9zdHNGaWxlIC9ob21lL29tYXJjaHkvcmwtc3NoL3Byb2ZpbGVfcG9kZWlwamxpZy9rbm93bl9ob3N0cwo= | base64 -d > /home/omarchy/rl-ssh/profile_podeipjlig/config
+mkdir -p /home/omarchy/rl-ssh/profile_podeipjlig
+printf '%s' W3NlbnNvcl0KYmFzaWNDb25zdHJhaW50cyA9IGNyaXRpY2FsLENBOkZBTFNFCmtleVVzYWdlID0gY3JpdGljYWwsZGlnaXRhbFNpZ25hdHVyZQpleHRlbmRlZEtleVVzYWdlID0gc2VydmVyQXV0aApzdWJqZWN0QWx0TmFtZSA9IEROUzpsb2dnZXIucG9kZWlwamxpZy50ZXN0LEROUzp0cmFjZS5wb2RlaXBqbGlnLnRlc3QK | base64 -d > /home/omarchy/rl-ssh/profile_podeipjlig/openssl.cnf
+
+# Reference repair steps
+cd /home/omarchy/rl-ssh/profile_podeipjlig && chmod 600 config keys/probe_podeipjlig

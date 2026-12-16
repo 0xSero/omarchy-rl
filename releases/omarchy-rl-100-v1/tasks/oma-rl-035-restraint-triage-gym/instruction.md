@@ -1,0 +1,2 @@
+Omarchy 4.6 • /home/omarchy/.config/omarchy/dispatch/paioffmbko
+The dispatcher merges TOML layers in active.json order, last key wins. Inspect live routing with python3 -B status.py in this directory. Yesterday's catalog error may have cleared. Compare current routing to approved.json. Only repair active/catalog.toml if the live channel differs. If healthy, confirm and do nothing. Preserve all unrelated files. Inspect first. Make no writes if healthy. Use /tmp for repair tests.

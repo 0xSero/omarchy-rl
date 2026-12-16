@@ -1,0 +1,1 @@
+Check that the peripheral selector matches both IDs and class on a single device. Inspect /home/omarchy/match-pci and follow README.md. Only repair match-pci.sh if necessary. Preserve all fixtures. Work only in this user's profile. Keep /usr/share/omarchy untouched. If everything already works, leave all files unchanged.

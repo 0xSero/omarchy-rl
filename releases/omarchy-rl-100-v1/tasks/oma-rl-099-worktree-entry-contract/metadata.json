@@ -1,0 +1,18 @@
+{
+  "category": "desktop_dev",
+  "difficulty_label": "Medium (T2)",
+  "env_family": "worktree_entry_contract",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Replaces only the first slash in the directory slug.",
+  "firewall_max_jaccard": 0.0356,
+  "firewall_ok": true,
+  "index": 99,
+  "omarchy_anchor": "/usr/share/omarchy/default/bash/fns/worktrees",
+  "pkg_id": "oma-rl-099-worktree-entry-contract",
+  "prompt_sha256": "8903981621eee8e3c7d470d68065ba870054aa34dfa6b116e30bf0376ac28591",
+  "seed": 809900,
+  "setup_sha256": "f161291576ca1ba37270f3c22df59e3de54eb9695ed05146fb49d52066d34a6b",
+  "summary": "Keep branch identity, checkout path and shell location consistent when creating a sibling worktree.",
+  "task_id": "worktree_entry_contract:t2:s809900",
+  "tier": 2
+}

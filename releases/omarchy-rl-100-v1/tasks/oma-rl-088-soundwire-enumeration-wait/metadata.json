@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "soundwire_enumeration_wait",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0414,
+  "firewall_ok": true,
+  "index": 88,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-hw-wait-soundwire + /usr/share/omarchy/default/systemd/user/wireplumber.service.d/20-omarchy-soundwire.conf",
+  "pkg_id": "oma-rl-088-soundwire-enumeration-wait",
+  "prompt_sha256": "7993d7a7201875b407409a7e26930d27c566f3e687739430bf46ff4cddbcdc8c",
+  "seed": 808805,
+  "setup_sha256": "6ea3559386301a8689ac095547c64ac3158a38eb716c282197dddf948f41f848",
+  "summary": "Bound WirePlumber startup delay while several SoundWire peripherals finish enumeration.",
+  "task_id": "soundwire_enumeration_wait:t3:s808805",
+  "tier": 3
+}

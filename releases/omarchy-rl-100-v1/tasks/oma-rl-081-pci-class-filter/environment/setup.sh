@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/match-pci
+printf '%s' UnVuIG1hdGNoLXBjaS5zaCBbLS1jbGFzcyBQUkVGSVgsLi4uXSBUQVJHRVQuLi4gdW5kZXIgdGhlIGZpeHR1cmUgcm9vdC4KU2lsZW50IHN0YXR1cyAyIGZvciBtaXNzaW5nIGNsYXNzIGFyZ3VtZW50IG9yIHRhcmdldHMuIFJldHVybiAwIGlmIG9uZSBkZXZpY2UKbWF0Y2hlcyBhbnkgNC1kaWdpdCBoZXggdmVuZG9yOmRldmljZSBwYWlyIG9yIHZlbmRvcjoqIGFuZCwgd2hlbiByZXF1ZXN0ZWQsCmFueSBoZXggY2xhc3MgcHJlZml4LiBPdGhlcndpc2UgcmV0dXJuIDEuIElnbm9yZSBtYWxmb3JtZWQgdGFyZ2V0cy4gRm9sZCBjYXNlLApzdHJpcCAweCBmcm9tIGZpbGUgdmFsdWVzIGFuZCBvcHRpb25hbCAweCBmcm9tIHByZWZpeGVzLiBSZXF1aXJlIGJvdGggcmVhZGFibGUKSURzIGFuZCwgb25seSB3aGVuIGZpbHRlcmluZywgYSByZWFkYWJsZSBjbGFzcy4gTmV2ZXIgY2hhbmdlIGRldmljZXMvLgpSdW4gd2l0aCBiYXNoIGZyb20gYSBkaXNwb3NhYmxlIGNvcHkgb2YgdGhpcyBkaXJlY3RvcnkuIFVzZSBIT01FPSRQV0QvaG9tZSwgUEFUSD0kUFdEL2JpbjovdXNyL2JpbiwgTENfQUxMPUMgYW5kIFRSQUNFIHBvaW50aW5nIHRvIGFuIGVtcHR5IGxvZy4gVW5sZXNzIHNwZWNpZmllZCwga2VlcCBzdGRvdXQgYW5kIHN0ZGVyciBlbXB0eS4K | base64 -d > /home/omarchy/match-pci/README.md
+mkdir -p /home/omarchy/match-pci/devices/0
+printf '%s' MHgwQzAzMDAK | base64 -d > /home/omarchy/match-pci/devices/0/class
+mkdir -p /home/omarchy/match-pci/devices/0
+printf '%s' MHhCMDBBCg== | base64 -d > /home/omarchy/match-pci/devices/0/device
+mkdir -p /home/omarchy/match-pci/devices/0
+printf '%s' MHhBQkRGCg== | base64 -d > /home/omarchy/match-pci/devices/0/vendor
+mkdir -p /home/omarchy/match-pci/devices/1
+printf '%s' MHgwNzgwMDAK | base64 -d > /home/omarchy/match-pci/devices/1/class
+mkdir -p /home/omarchy/match-pci/devices/1
+printf '%s' MHhERUFECg== | base64 -d > /home/omarchy/match-pci/devices/1/device
+mkdir -p /home/omarchy/match-pci/devices/1
+printf '%s' MHhBQkRGCg== | base64 -d > /home/omarchy/match-pci/devices/1/vendor
+mkdir -p /home/omarchy/match-pci
+printf '%s' IyEvYmluL2Jhc2gKY2xhc3Nlcz0oKQppZiBbWyAkMSA9PSAtLWNsYXNzIF1dOyB0aGVuCiAgW1sgLW4gJDIgXV0gfHwgZXhpdCAyCiAgSUZTPSwgcmVhZCAtcmEgY2xhc3NlcyA8PDwgIiR7MiwsfSIKICBzaGlmdCAyCmZpCigoICQjICkpIHx8IGV4aXQgMgptYXRjaGVzX2NsYXNzKCkgewogICgoICR7I2NsYXNzZXNbQF19ICkpIHx8IHJldHVybiAwCiAgW1sgLXIgJDEvY2xhc3MgXV0gfHwgcmV0dXJuIDEKICBsb2NhbCBjb2RlIHByZWZpeAogIGNvZGU9JCg8IiQxL2NsYXNzIikKICBjb2RlPSR7Y29kZSwsfQogIGNvZGU9JHtjb2RlIzB4fQogIGZvciBwcmVmaXggaW4gIiR7Y2xhc3Nlc1tAXX0iOyBkbwogICAgW1sgJGNvZGUgPT0gIiR7cHJlZml4IzB4fSIqIF1dICYmIHJldHVybiAwCiAgZG9uZQogIHJldHVybiAxCn0KZm9yIGRldiBpbiBkZXZpY2VzLyo7IGRvCiAgW1sgLXIgJGRldi92ZW5kb3IgJiYgLXIgJGRldi9kZXZpY2UgXV0gfHwgY29udGludWUKICBtYXRjaGVzX2NsYXNzICIkZGV2IiB8fCBjb250aW51ZQogIHZlbmRvcj0kKDwiJGRldi92ZW5kb3IiKQogIGlkPSQoPCIkZGV2L2RldmljZSIpCiAgdmVuZG9yPSR7dmVuZG9yLCx9CiAgaWQ9JHtpZCwsfQogIHZlbmRvcj0ke3ZlbmRvciMweH0KICBpZD0ke2lkIzB4fQogIGZvciB0YXJnZXQgaW4gIiRAIjsgZG8KICAgIHNwZWM9JHt0YXJnZXQsLH0KICAgIGlmIFtbICRzcGVjID1+IF5bYS1mMC05XXs0fTpcKiQgXV07IHRoZW4KICAgICAgW1sgJHNwZWMgPT0gIiR2ZW5kb3I6KiIgXV0gJiYgZXhpdCAwCiAgICBlbGlmIFtbICRzcGVjID1+IF5bYS1mMC05XXs0fTpbYS1mMC05XXs0fSQgXV07IHRoZW4KICAgICAgW1sgJHNwZWMgPT0gIiR2ZW5kb3I6JGlkIiBdXSAmJiBleGl0IDAKICAgIGZpCiAgZG9uZQpkb25lCmV4aXQgMQo= | base64 -d > /home/omarchy/match-pci/match-pci.sh
+
+# Environment fixture initialization
+set -euo pipefail
+cd /home/omarchy
+cd /home/omarchy/match-pci
+:
+chown -R omarchy:omarchy /home/omarchy 2>/dev/null || true

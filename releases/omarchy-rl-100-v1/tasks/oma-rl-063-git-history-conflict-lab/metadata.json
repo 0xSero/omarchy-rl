@@ -1,0 +1,18 @@
+{
+  "category": "desktop_dev",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "git_history_conflict_lab",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0278,
+  "firewall_ok": true,
+  "index": 63,
+  "omarchy_anchor": "/usr/share/omarchy/config/git/config",
+  "pkg_id": "oma-rl-063-git-history-conflict-lab",
+  "prompt_sha256": "ab5447ea9f74f5967c9542cda63aef1f8e79f906f3e4521867c43f0f60e7e3f3",
+  "seed": 806300,
+  "setup_sha256": "024f093f3a3710b730b94ef59c725f240186996631cff176be49b74eefc34399",
+  "summary": "Recover a local computation library without dropping divergent Git history.",
+  "task_id": "git_history_conflict_lab:t2:s806300",
+  "tier": 2
+}

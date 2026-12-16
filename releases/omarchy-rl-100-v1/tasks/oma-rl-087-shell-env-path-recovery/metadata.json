@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "shell_env_path_recovery",
+  "expect_no_mutation": false,
+  "fault_summary": "E/85-{tool}.conf overrides, W splits argv or F duplicates entries.",
+  "firewall_max_jaccard": 0.0347,
+  "firewall_ok": true,
+  "index": 87,
+  "omarchy_anchor": "/usr/share/omarchy/default/bash/init",
+  "pkg_id": "oma-rl-087-shell-env-path-recovery",
+  "prompt_sha256": "25a5c4239ee35be7674376c4275b4ab7ba5a2edafa304302fea4028618254e01",
+  "seed": 808700,
+  "setup_sha256": "2fa704d46bc93e8e6ea5d36f6aa7fd3d6a989bbe5272c82c81a580a31731a17f",
+  "summary": "Repair command lookup, exported settings and a relative dotfile link.",
+  "task_id": "shell_env_path_recovery:t3:s808700",
+  "tier": 3
+}

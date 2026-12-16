@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "xdg_mime_portal_stack",
+  "expect_no_mutation": false,
+  "fault_summary": "M selects memo and removes the intended association. A/mimeinfo.cache loses the scheme.",
+  "firewall_max_jaccard": 0.0492,
+  "firewall_ok": true,
+  "index": 100,
+  "omarchy_anchor": "/usr/share/omarchy/default/applications/mimeapps.list",
+  "pkg_id": "oma-rl-100-xdg-mime-portal-stack",
+  "prompt_sha256": "6b715edfe75b486b8aef117be1a5be64ffb4b56df5c04a288c1adebb957b30ba",
+  "seed": 810000,
+  "setup_sha256": "170173c19e76c0376aa4adb7bc94125eb0ae390444e7fac877e5981fbe9acc46",
+  "summary": "Recover a URI handler, desktop cache and lossless launcher.",
+  "task_id": "xdg_mime_portal_stack:t3:s810000",
+  "tier": 3
+}

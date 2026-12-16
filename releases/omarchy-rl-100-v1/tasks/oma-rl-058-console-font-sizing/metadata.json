@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "console_font_sizing",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0412,
+  "firewall_ok": true,
+  "index": 58,
+  "omarchy_anchor": "/usr/share/omarchy/install/provisioning/console-font.sh",
+  "pkg_id": "oma-rl-058-console-font-sizing",
+  "prompt_sha256": "f05c8fb88cdce6901bac3bfd99084b7c080602d3912fd67141d01a29fc52c7ce",
+  "seed": 805815,
+  "setup_sha256": "4620fe44d4aeaa152db245131cf0d6c013c371f218272f26b9b5e1546811e2bb",
+  "summary": "Choose a stable installer console font and rebuild personalized glyphs only when required.",
+  "task_id": "console_font_sizing:t3:s805815",
+  "tier": 3
+}

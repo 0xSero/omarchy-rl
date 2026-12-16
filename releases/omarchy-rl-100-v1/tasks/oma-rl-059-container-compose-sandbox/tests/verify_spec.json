@@ -1,0 +1,9 @@
+{
+  "env_family": "container_compose_sandbox",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-059-container-compose-sandbox",
+  "seed": 805900,
+  "task_id": "container_compose_sandbox:t3:s805900",
+  "tier": 3
+}

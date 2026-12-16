@@ -1,0 +1,9 @@
+{
+  "env_family": "tmux_pane_targeting",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-047-tmux-pane-targeting",
+  "seed": 804700,
+  "task_id": "tmux_pane_targeting:t4:s804700",
+  "tier": 4
+}

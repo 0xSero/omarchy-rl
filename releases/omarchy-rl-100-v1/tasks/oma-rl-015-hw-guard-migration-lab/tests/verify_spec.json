@@ -1,0 +1,9 @@
+{
+  "env_family": "hw_guard_migration_lab",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-015-hw-guard-migration-lab",
+  "seed": 801501,
+  "task_id": "hw_guard_migration_lab:t4:s801501",
+  "tier": 4
+}

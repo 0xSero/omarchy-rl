@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "optional_tool_migration",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Forget newly marked IDs.",
+  "firewall_max_jaccard": 0.0376,
+  "firewall_ok": true,
+  "index": 30,
+  "omarchy_anchor": "omarchy#22135",
+  "pkg_id": "oma-rl-030-optional-tool-migration",
+  "prompt_sha256": "6a496f5940210be1731778b2493e5427e0ae2fa437be64690c10a089d5d4eae4",
+  "seed": 803000,
+  "setup_sha256": "81e345907068b0ba2302e84d864376d53a86d7529cec5e00d6ea55bc4b57eb73",
+  "summary": "Plan mandatory installs even after a user removes the optional shim manager.",
+  "task_id": "optional_tool_migration:t3:s803000",
+  "tier": 3
+}

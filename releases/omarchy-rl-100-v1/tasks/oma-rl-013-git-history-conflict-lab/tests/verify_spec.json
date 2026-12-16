@@ -1,0 +1,9 @@
+{
+  "env_family": "git_history_conflict_lab",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-013-git-history-conflict-lab",
+  "seed": 801300,
+  "task_id": "git_history_conflict_lab:t4:s801300",
+  "tier": 4
+}

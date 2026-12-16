@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "locale_availability_guard",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0276,
+  "firewall_ok": true,
+  "index": 71,
+  "omarchy_anchor": "omarchy#22030",
+  "pkg_id": "oma-rl-071-locale-availability-guard",
+  "prompt_sha256": "a3757d62a6e7ec56532aff802765e50b0b44cc4c5f7adba2fb40850e83ea7088",
+  "seed": 807100,
+  "setup_sha256": "cee08b0db101280f1fe5fa9f870ee0d78f6a853324d278d49546a8a937df9135",
+  "summary": "Resolve requested locales with UTF-8 aliases, locale.gen activation, ordered fallbacks and non-destructive locale.conf/vconsole.conf preservation.",
+  "task_id": "locale_availability_guard:t4:s807100",
+  "tier": 4
+}

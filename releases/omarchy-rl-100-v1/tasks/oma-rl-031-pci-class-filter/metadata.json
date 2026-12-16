@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "pci_class_filter",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Combines a class from one device with IDs from a different one.",
+  "firewall_max_jaccard": 0.0428,
+  "firewall_ok": true,
+  "index": 31,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-hw-pci",
+  "pkg_id": "oma-rl-031-pci-class-filter",
+  "prompt_sha256": "0ebe5bdf468b2eb84c268ffe16085cb65ae7789af4d619e9597d76b36a269c77",
+  "seed": 803100,
+  "setup_sha256": "cd0b6a84dfa9c7364d0badea573ad3ee72e89c05729ff9583746a554d24238be",
+  "summary": "Match PCI vendor and device IDs with an optional class-prefix list across a synthetic inventory.",
+  "task_id": "pci_class_filter:t4:s803100",
+  "tier": 4
+}

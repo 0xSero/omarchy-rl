@@ -1,0 +1,9 @@
+{
+  "env_family": "pci_class_filter",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-031-pci-class-filter",
+  "seed": 803100,
+  "task_id": "pci_class_filter:t4:s803100",
+  "tier": 4
+}

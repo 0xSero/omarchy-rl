@@ -1,0 +1,18 @@
+{
+  "category": "security_net",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "ssh_tls_hardening_stack",
+  "expect_no_mutation": false,
+  "fault_summary": "+ openssl.cnf drops second DNS name.",
+  "firewall_max_jaccard": 0.0392,
+  "firewall_ok": true,
+  "index": 39,
+  "omarchy_anchor": "/usr/share/omarchy/install/config/ssh-keepalive.sh",
+  "pkg_id": "oma-rl-039-ssh-tls-hardening-stack",
+  "prompt_sha256": "ca141a98edfd48a242032eaa9421020fc7b08b609df85986774405a007e6f094",
+  "seed": 803900,
+  "setup_sha256": "246ce85492bdf4472c0379e09d056b7901089e51f657a01863e13d7989aca64e",
+  "summary": "Recover SSH client precedence and a two-name sensor certificate renewal.",
+  "task_id": "ssh_tls_hardening_stack:t4:s803900",
+  "tier": 4
+}

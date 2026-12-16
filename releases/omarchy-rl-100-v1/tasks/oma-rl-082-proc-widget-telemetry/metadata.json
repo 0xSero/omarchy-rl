@@ -1,0 +1,18 @@
+{
+  "category": "plugins_apps",
+  "difficulty_label": "Medium (T2)",
+  "env_family": "proc_widget_telemetry",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Adds per-core rows to aggregate counters.",
+  "firewall_max_jaccard": 0.0287,
+  "firewall_ok": true,
+  "index": 82,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-system-stats",
+  "pkg_id": "oma-rl-082-proc-widget-telemetry",
+  "prompt_sha256": "5a1f273ad956007f7d3d80a773485528238062c03aeef531e37fadef2fe68bad",
+  "seed": 808200,
+  "setup_sha256": "2572a4347c393ec53f21cdc31706aab6295dbe17dc52d6206af553ab7f8f741b",
+  "summary": "Convert proc snapshots into the exact numeric stream consumed by the system statistics widget.",
+  "task_id": "proc_widget_telemetry:t2:s808200",
+  "tier": 2
+}

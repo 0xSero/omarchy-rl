@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-005-chromium-feature-merge"
+description = "Merge an individual Chromium feature switch into two independently maintained flag files."
+
+[metadata]
+task_id = "chromium_feature_merge:t4:s800500"
+family = "chromium_feature_merge"
+category = "plugins_apps"
+difficulty_tier = "T4"
+difficulty_label = "Ultra-Hard (T4)"
+expect_no_mutation = false
+seed = 800500
+horizon_turns = 24
+omarchy_anchor = "/usr/share/omarchy/bin/omarchy-chromium-add-feature + /usr/share/omarchy/config/chromium-flags.conf + /usr/share/omarchy/config/chrome-flags.conf"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

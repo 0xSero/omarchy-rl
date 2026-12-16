@@ -1,0 +1,9 @@
+{
+  "env_family": "mise_declaration_optout",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-023-mise-declaration-optout",
+  "seed": 802300,
+  "task_id": "mise_declaration_optout:t4:s802300",
+  "tier": 4
+}

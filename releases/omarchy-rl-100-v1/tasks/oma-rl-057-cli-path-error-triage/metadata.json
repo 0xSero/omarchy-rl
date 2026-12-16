@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Medium (T2)",
+  "env_family": "cli_path_error_triage",
+  "expect_no_mutation": false,
+  "fault_summary": "Two compatible faults. Also eligible L ignores dangling links, M splits paths or appends on save.",
+  "firewall_max_jaccard": 0.0271,
+  "firewall_ok": true,
+  "index": 57,
+  "omarchy_anchor": "omawrite#13",
+  "pkg_id": "oma-rl-057-cli-path-error-triage",
+  "prompt_sha256": "f657759bb3eaac4dfb80b292f55a859eb574c8b82e722522796570e2ef7eb6e7",
+  "seed": 805700,
+  "setup_sha256": "86c9a0d4e6b2240471839ae03ef591c882ecc9ef9caec3f52648716716de95c7",
+  "summary": "Keep the first-save path for missing notes and distinguish directory and permission errors.",
+  "task_id": "cli_path_error_triage:t2:s805700",
+  "tier": 2
+}

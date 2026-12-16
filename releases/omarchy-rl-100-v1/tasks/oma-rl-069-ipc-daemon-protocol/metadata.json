@@ -1,0 +1,18 @@
+{
+  "category": "plugins_apps",
+  "difficulty_label": "Medium (T2)",
+  "env_family": "ipc_daemon_protocol",
+  "expect_no_mutation": false,
+  "fault_summary": "Two distinct from A\u2013C.",
+  "firewall_max_jaccard": 0.0292,
+  "firewall_ok": true,
+  "index": 69,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-shell",
+  "pkg_id": "oma-rl-069-ipc-daemon-protocol",
+  "prompt_sha256": "eca702e08b1a2c3e530bc4ff627818c42f5ae8f73b75941d29ed9ca5cc1cc652",
+  "seed": 806901,
+  "setup_sha256": "272d75aafe573be27ee27f843be899731071db805638d68ba0855b9e9301f659",
+  "summary": "Diagnose Unix socket lifecycle, framing, concurrent updates and CLI errors.",
+  "task_id": "ipc_daemon_protocol:t2:s806901",
+  "tier": 2
+}

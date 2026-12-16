@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/.config/hypr/rl_profile_ainehocmdn
+printf '%s' ZG9maWxlKCIvaG9tZS9vbWFyY2h5Ly5jb25maWcvaHlwci9ybF9wcm9maWxlX2FpbmVob2NtZG4vcGVyc29uYWwubHVhIikKZG9maWxlKCIvaG9tZS9vbWFyY2h5Ly5jb25maWcvaHlwci9ybF9wcm9maWxlX2FpbmVob2NtZG4vZmFsbGJhY2subHVhIikKZG9maWxlKCIvaG9tZS9vbWFyY2h5Ly5jb25maWcvaHlwci9ybF9wcm9maWxlX2FpbmVob2NtZG4vcGxhY2VtZW50Lmx1YSIpCg== | base64 -d > /home/omarchy/.config/hypr/rl_profile_ainehocmdn/hyprland.lua

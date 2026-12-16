@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "theme_toml_consumer",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Accept a valid prefix with junk.",
+  "firewall_max_jaccard": 0.054,
+  "firewall_ok": true,
+  "index": 46,
+  "omarchy_anchor": "omawrite#34 + omacalc#17",
+  "pkg_id": "oma-rl-046-theme-toml-consumer",
+  "prompt_sha256": "e95bd8d125d57163ba0f7b2b893652a703a92dfdc9e6ba079659ba18ebc24dd9",
+  "seed": 804600,
+  "setup_sha256": "c6b5735b7205f0e182fe5134e83ff2ed51a19935528a57c599810e3e17110623",
+  "summary": "Recover colors from flat theme files with quoted comments and bare hex values.",
+  "task_id": "theme_toml_consumer:t3:s804600",
+  "tier": 3
+}

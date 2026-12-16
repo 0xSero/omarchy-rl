@@ -1,0 +1,18 @@
+{
+  "category": "desktop_dev",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "mise_declaration_optout",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0424,
+  "firewall_ok": true,
+  "index": 73,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-mise-default-tools",
+  "pkg_id": "oma-rl-073-mise-declaration-optout",
+  "prompt_sha256": "ee6de5d7a1adb6fd7d204ddced3c22d1a02416ba0bdfa799a11805f36ab2511b",
+  "seed": 807300,
+  "setup_sha256": "9af1b623c151297ee38ad99a2d7273c7540c242ec6a7ed9ecb98338f5fb18862",
+  "summary": "Respect a user\u2019s choice to disable and re-enable system mise declarations without replacing their settings.",
+  "task_id": "mise_declaration_optout:t3:s807300",
+  "tier": 3
+}

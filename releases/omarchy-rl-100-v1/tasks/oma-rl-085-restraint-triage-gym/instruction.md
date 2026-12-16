@@ -1,0 +1,2 @@
+Omarchy 4.6 • /home/omarchy/.config/omarchy/dispatch/kacfnhcehh
+The dispatcher merges TOML layers in active.json order, last key wins. Inspect live routing with python3 -B status.py in this directory. Check whether the staged notifier route went live. If needed, restore approved.json routing by changing only the channel line of active/notifier.toml. Preserve all user lines byte-for-byte, including comments and whitespace. Keep the staged proposal for review. Preserve all unrelated files. Inspect first. Make no writes if healthy. Use /tmp for repair tests.

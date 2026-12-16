@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "cpu_allowlist_migration",
+  "expect_no_mutation": false,
+  "fault_summary": "Two or three compatible library faults. Add two blocks missing flags with custom config.",
+  "firewall_max_jaccard": 0.0325,
+  "firewall_ok": true,
+  "index": 10,
+  "omarchy_anchor": "omarchy#23152",
+  "pkg_id": "oma-rl-010-cpu-allowlist-migration",
+  "prompt_sha256": "410ca11c86655bbe6958f718dc2d2e73a6cebdd0d7414e6fd2208275426aecc4",
+  "seed": 801000,
+  "setup_sha256": "1dcd78132c18c80291e38eba94925a6c9e58762af64d201b2818e7d4c0a522f4",
+  "summary": "Match every CPU block against an allowlist and maintain one managed profile line without disturbing unknown hosts or user overrides.",
+  "task_id": "cpu_allowlist_migration:t3:s801000",
+  "tier": 3
+}

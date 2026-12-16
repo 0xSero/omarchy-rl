@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "browser_memory_policy",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0336,
+  "firewall_ok": true,
+  "index": 53,
+  "omarchy_anchor": "/usr/share/omarchy/install/helpers/browser-policy.sh + /usr/share/omarchy/default/chromium/policies/omarchy-low-memory.json",
+  "pkg_id": "oma-rl-053-browser-memory-policy",
+  "prompt_sha256": "ed093c503f492654e9cdf1f2fc9e413a1f3a35c8808affb364a29067df4b3fbf",
+  "seed": 805300,
+  "setup_sha256": "d1c8b543d62472ac4855cf85e5938e268599e9ee24167291dc4ecc6ea5dbfe10",
+  "summary": "Select a managed browser memory policy for a provisioned target without inheriting build-host RAM.",
+  "task_id": "browser_memory_policy:t4:s805300",
+  "tier": 4
+}

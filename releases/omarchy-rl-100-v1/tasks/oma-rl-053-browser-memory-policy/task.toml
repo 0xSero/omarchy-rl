@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-053-browser-memory-policy"
+description = "Select a managed browser memory policy for a provisioned target without inheriting build-host RAM."
+
+[metadata]
+task_id = "browser_memory_policy:t4:s805300"
+family = "browser_memory_policy"
+category = "sysops"
+difficulty_tier = "T4"
+difficulty_label = "Healthy Restraint"
+expect_no_mutation = true
+seed = 805300
+horizon_turns = 24
+omarchy_anchor = "/usr/share/omarchy/install/helpers/browser-policy.sh + /usr/share/omarchy/default/chromium/policies/omarchy-low-memory.json"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

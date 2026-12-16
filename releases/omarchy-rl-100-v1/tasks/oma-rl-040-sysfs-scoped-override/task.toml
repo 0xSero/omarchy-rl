@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-040-sysfs-scoped-override"
+description = "Scope a GPU cursor workaround to devices with display connectors and append it idempotently."
+
+[metadata]
+task_id = "sysfs_scoped_override:t3:s804000"
+family = "sysfs_scoped_override"
+category = "github_prs"
+difficulty_tier = "T3"
+difficulty_label = "Hard (T3)"
+expect_no_mutation = false
+seed = 804000
+horizon_turns = 24
+omarchy_anchor = "omarchy#22214"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

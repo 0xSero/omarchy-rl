@@ -1,0 +1,1 @@
+Check that the setup console keeps a stable font size on redraw and rebuilds personalized glyphs. Inspect /home/omarchy/select-console and follow README.md. Only repair select-console.sh if necessary. Preserve all fixtures. Work only in this user's profile. Keep /usr/share/omarchy untouched. If everything already works, leave all files unchanged.

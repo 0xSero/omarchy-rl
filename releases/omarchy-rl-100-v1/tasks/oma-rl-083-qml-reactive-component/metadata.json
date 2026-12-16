@@ -1,0 +1,18 @@
+{
+  "category": "plugins_apps",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "qml_reactive_component",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0365,
+  "firewall_ok": true,
+  "index": 83,
+  "omarchy_anchor": "/usr/share/omarchy/shell/services/PluginRegistry.qml",
+  "pkg_id": "oma-rl-083-qml-reactive-component",
+  "prompt_sha256": "9fec07dcf2bbc23121480391a8c0892fa5bae815bcd2a44abaa685e3a1d5d732",
+  "seed": 808302,
+  "setup_sha256": "8ba4f74d70fffcbb926eca1bb9425bb41b7f56326899eac1abda450f1c262b91",
+  "summary": "Debug a reactive Omarchy service plugin consuming asynchronous telemetry.",
+  "task_id": "qml_reactive_component:t4:s808302",
+  "tier": 4
+}

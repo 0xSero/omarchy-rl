@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-045-theme-token-compiler"
+description = "Repair palette expansion, multi-target publishing and atomic rollback."
+
+[metadata]
+task_id = "theme_token_compiler:t4:s804500"
+family = "theme_token_compiler"
+category = "plugins_apps"
+difficulty_tier = "T4"
+difficulty_label = "Ultra-Hard (T4)"
+expect_no_mutation = false
+seed = 804500
+horizon_turns = 24
+omarchy_anchor = "/usr/share/omarchy/bin/omarchy-theme-set-templates"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

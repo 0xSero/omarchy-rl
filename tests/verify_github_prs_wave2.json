@@ -1,0 +1,2616 @@
+{
+  "start": "2026-12-16T01:47:38.805336+00:00",
+  "host": "redacted",
+  "image": "omarchy-sandbox:4.6",
+  "image_id": "sha256:984411c53422a114b3694acfc1bd35b9d8f91a2d638e627ee1fc98333e7b335c",
+  "before": [],
+  "registry": [
+    "audio_media_pipeline_gym",
+    "backup_snapshot_integrity",
+    "cli_compat_shim",
+    "cli_path_error_triage",
+    "container_compose_sandbox",
+    "editor_file_return",
+    "git_history_conflict_lab",
+    "hw_guard_migration_lab",
+    "hypr_config_graph",
+    "i18n_packaging_build_gym",
+    "inline_code_shield",
+    "ipc_daemon_protocol",
+    "nftables_firewall_policy",
+    "optional_tool_migration",
+    "qml_reactive_component",
+    "redacted_spotlight",
+    "restraint_triage_gym",
+    "scoped_process_env_isolation",
+    "shell_env_path_recovery",
+    "ssh_tls_hardening_stack",
+    "sysfs_scoped_override",
+    "systemd_service_mesh",
+    "systemd_user_env_import",
+    "terminal_mux_profile_stack",
+    "theme_key_fallback",
+    "theme_token_compiler",
+    "theme_toml_consumer",
+    "xdg_mime_portal_stack"
+  ],
+  "families": [
+    "cli_path_error_triage",
+    "scoped_process_env_isolation",
+    "sysfs_scoped_override",
+    "systemd_user_env_import"
+  ],
+  "sha256": {
+    "tests/verify_github_prs_wave2.py": "6008bc7b9766615118e429defcdf189fd1f66a02ba4e079ea6dd4164001ba605",
+    "tests/verify_github_prs.py": "adedd8363d1c974d1b040052a0657fa43ceba3aadffb86fbf356a4a29940e762",
+    "envs/github_prs/mined_candidates.json": "aa1f9b714e3dc87310f5dea43f3a51f1cb9a4a4615d6e2e7359857bfaf46d4f1",
+    "envs/github_prs/__init__.py": "1c2c09758188f3576e8f1ccec45363c5ab616364b95752b2f477e69e80b966f4",
+    "envs/github_prs/_base.py": "22847526aeccd9014a51a0c1cde96054d3d8dc1cd44f642a8bd6f6e5238a480a",
+    "envs/github_prs/_wave2.py": "6c37b159a0c6d0398b16970b72384b3aa29e90624f1a5a3c7e433c443607bfee",
+    "envs/github_prs/cli_path_error_triage.py": "c8a4c2f1c4bf9e5839bdcf89e2b3bc2c33261ba332901b9836663c1b3b4cf2b8",
+    "envs/github_prs/code_spans.py": "15d83be9bde7ff3e85b1042fa166b068841194c478ee9df0675867f66707fb89",
+    "envs/github_prs/file_return.py": "57f2653087b3ee6256fe56ac02daf9da0c94604758424e110f0a3b2fe4b64fc5",
+    "envs/github_prs/hooks.py": "da0b95efb6433e24776044dd8c31678f87acd9c24da889a78acbae4b00982f69",
+    "envs/github_prs/optional_migration.py": "58c658feef80d0313996f3200d2b5111b72bc15dcd2e7a158c32cf540ad05e44",
+    "envs/github_prs/pr_miner.py": "3c6cb9bf2ef977adbfe22c448e637a3faaa988ce71f4920902288f57f564f90c",
+    "envs/github_prs/redaction.py": "230299e09b2864ae4d8baf427b486c8bb3f0b4ebe01b9455af9fe9a23fa7855b",
+    "envs/github_prs/scoped_process_env_isolation.py": "0934ab4e07323970e8805b05426dde76c0bc0582009c521d8570e4dcb3e47217",
+    "envs/github_prs/sysfs_scoped_override.py": "72c5e5f67303501ff7bc1d8aa9ab499fdfba401c4faabcf3be70e31a12756724",
+    "envs/github_prs/systemd_user_env_import.py": "7d06095b59b8062384b6a9d456a11a2ce129547870d9c3b54917fe9e7861de39",
+    "envs/github_prs/themes.py": "e92bf75e84a9af1f6d4ec32e0dbbca60f45e40a59b97b7354fbd8200a16a41a3",
+    "envs/_sampling.py": "2b0c04a4c5f48c0a5bd22253c56eb28ab49711abb1108717ea6e21f2c619a743",
+    "envs/_mutators.py": "aed0833779cc4e99a3bc7021f005d57bd14a69b8620095ff1be031718fd6b547"
+  },
+  "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "verified_per_container": {
+    "network": "none",
+    "auto_remove": true,
+    "runtime": "runc",
+    "cpus": 1,
+    "gpu_devices": 0,
+    "baseline": "root:0700"
+  },
+  "firewall": [
+    {
+      "task": "cli_path_error_triage:t1:s100000",
+      "split": "train",
+      "max_jaccard": 0.026232114467408585
+    },
+    {
+      "task": "cli_path_error_triage:t1:s100001",
+      "split": "train",
+      "max_jaccard": 0.028346456692913385
+    },
+    {
+      "task": "cli_path_error_triage:t1:s100002",
+      "split": "train",
+      "max_jaccard": 0.028279654359780047
+    },
+    {
+      "task": "cli_path_error_triage:t1:s100003",
+      "split": "train",
+      "max_jaccard": 0.027552674230145867
+    },
+    {
+      "task": "cli_path_error_triage:t1:s100004",
+      "split": "train",
+      "max_jaccard": 0.02810304449648712
+    },
+    {
+      "task": "cli_path_error_triage:t1:s10000",
+      "split": "val",
+      "max_jaccard": 0.025963808025177025
+    },
+    {
+      "task": "cli_path_error_triage:t1:s10001",
+      "split": "val",
+      "max_jaccard": 0.02832415420928403
+    },
+    {
+      "task": "cli_path_error_triage:t1:s10002",
+      "split": "val",
+      "max_jaccard": 0.027530364372469637
+    },
+    {
+      "task": "cli_path_error_triage:t1:s10003",
+      "split": "val",
+      "max_jaccard": 0.02832415420928403
+    },
+    {
+      "task": "cli_path_error_triage:t1:s10004",
+      "split": "val",
+      "max_jaccard": 0.027597402597402596
+    },
+    {
+      "task": "cli_path_error_triage:t2:s100000",
+      "split": "train",
+      "max_jaccard": 0.02713487629688747
+    },
+    {
+      "task": "cli_path_error_triage:t2:s100001",
+      "split": "train",
+      "max_jaccard": 0.027906976744186046
+    },
+    {
+      "task": "cli_path_error_triage:t2:s100002",
+      "split": "train",
+      "max_jaccard": 0.027950310559006212
+    },
+    {
+      "task": "cli_path_error_triage:t2:s100003",
+      "split": "train",
+      "max_jaccard": 0.025943396226415096
+    },
+    {
+      "task": "cli_path_error_triage:t2:s100004",
+      "split": "train",
+      "max_jaccard": 0.02830188679245283
+    },
+    {
+      "task": "cli_path_error_triage:t2:s10000",
+      "split": "val",
+      "max_jaccard": 0.027309236947791166
+    },
+    {
+      "task": "cli_path_error_triage:t2:s10001",
+      "split": "val",
+      "max_jaccard": 0.028279654359780047
+    },
+    {
+      "task": "cli_path_error_triage:t2:s10002",
+      "split": "val",
+      "max_jaccard": 0.027331189710610933
+    },
+    {
+      "task": "cli_path_error_triage:t2:s10003",
+      "split": "val",
+      "max_jaccard": 0.025963808025177025
+    },
+    {
+      "task": "cli_path_error_triage:t2:s10004",
+      "split": "val",
+      "max_jaccard": 0.027906976744186046
+    },
+    {
+      "task": "cli_path_error_triage:t3:s100000",
+      "split": "train",
+      "max_jaccard": 0.027993779160186624
+    },
+    {
+      "task": "cli_path_error_triage:t3:s100001",
+      "split": "train",
+      "max_jaccard": 0.027906976744186046
+    },
+    {
+      "task": "cli_path_error_triage:t3:s100002",
+      "split": "train",
+      "max_jaccard": 0.025984251968503937
+    },
+    {
+      "task": "cli_path_error_triage:t3:s100003",
+      "split": "train",
+      "max_jaccard": 0.025963808025177025
+    },
+    {
+      "task": "cli_path_error_triage:t3:s100004",
+      "split": "train",
+      "max_jaccard": 0.028346456692913385
+    },
+    {
+      "task": "cli_path_error_triage:t3:s10000",
+      "split": "val",
+      "max_jaccard": 0.027309236947791166
+    },
+    {
+      "task": "cli_path_error_triage:t3:s10001",
+      "split": "val",
+      "max_jaccard": 0.027530364372469637
+    },
+    {
+      "task": "cli_path_error_triage:t3:s10002",
+      "split": "val",
+      "max_jaccard": 0.026025236593059938
+    },
+    {
+      "task": "cli_path_error_triage:t3:s10003",
+      "split": "val",
+      "max_jaccard": 0.027287319422150885
+    },
+    {
+      "task": "cli_path_error_triage:t3:s10004",
+      "split": "val",
+      "max_jaccard": 0.02713487629688747
+    },
+    {
+      "task": "cli_path_error_triage:t4:s100000",
+      "split": "train",
+      "max_jaccard": 0.027353177795655673
+    },
+    {
+      "task": "cli_path_error_triage:t4:s100001",
+      "split": "train",
+      "max_jaccard": 0.025902668759811617
+    },
+    {
+      "task": "cli_path_error_triage:t4:s100002",
+      "split": "train",
+      "max_jaccard": 0.026232114467408585
+    },
+    {
+      "task": "cli_path_error_triage:t4:s100003",
+      "split": "train",
+      "max_jaccard": 0.026169706582077717
+    },
+    {
+      "task": "cli_path_error_triage:t4:s100004",
+      "split": "train",
+      "max_jaccard": 0.027353177795655673
+    },
+    {
+      "task": "cli_path_error_triage:t4:s10000",
+      "split": "val",
+      "max_jaccard": 0.025984251968503937
+    },
+    {
+      "task": "cli_path_error_triage:t4:s10001",
+      "split": "val",
+      "max_jaccard": 0.027993779160186624
+    },
+    {
+      "task": "cli_path_error_triage:t4:s10002",
+      "split": "val",
+      "max_jaccard": 0.02810304449648712
+    },
+    {
+      "task": "cli_path_error_triage:t4:s10003",
+      "split": "val",
+      "max_jaccard": 0.027597402597402596
+    },
+    {
+      "task": "cli_path_error_triage:t4:s10004",
+      "split": "val",
+      "max_jaccard": 0.028059236165237724
+    },
+    {
+      "task": "scoped_process_env_isolation:t1:s100000",
+      "split": "train",
+      "max_jaccard": 0.03952991452991453
+    },
+    {
+      "task": "scoped_process_env_isolation:t1:s100001",
+      "split": "train",
+      "max_jaccard": 0.03232533889468196
+    },
+    {
+      "task": "scoped_process_env_isolation:t1:s100002",
+      "split": "train",
+      "max_jaccard": 0.03907074973600845
+    },
+    {
+      "task": "scoped_process_env_isolation:t1:s100003",
+      "split": "train",
+      "max_jaccard": 0.04416403785488959
+    },
+    {
+      "task": "scoped_process_env_isolation:t1:s100004",
+      "split": "train",
+      "max_jaccard": 0.03232533889468196
+    },
+    {
+      "task": "scoped_process_env_isolation:t1:s10000",
+      "split": "val",
+      "max_jaccard": 0.034224598930481284
+    },
+    {
+      "task": "scoped_process_env_isolation:t1:s10001",
+      "split": "val",
+      "max_jaccard": 0.03407880724174654
+    },
+    {
+      "task": "scoped_process_env_isolation:t1:s10002",
+      "split": "val",
+      "max_jaccard": 0.039029535864978905
+    },
+    {
+      "task": "scoped_process_env_isolation:t1:s10003",
+      "split": "val",
+      "max_jaccard": 0.03965702036441586
+    },
+    {
+      "task": "scoped_process_env_isolation:t1:s10004",
+      "split": "val",
+      "max_jaccard": 0.044538706256627786
+    },
+    {
+      "task": "scoped_process_env_isolation:t2:s100000",
+      "split": "train",
+      "max_jaccard": 0.03305785123966942
+    },
+    {
+      "task": "scoped_process_env_isolation:t2:s100001",
+      "split": "train",
+      "max_jaccard": 0.03991596638655462
+    },
+    {
+      "task": "scoped_process_env_isolation:t2:s100002",
+      "split": "train",
+      "max_jaccard": 0.03400637619553666
+    },
+    {
+      "task": "scoped_process_env_isolation:t2:s100003",
+      "split": "train",
+      "max_jaccard": 0.038223140495867766
+    },
+    {
+      "task": "scoped_process_env_isolation:t2:s100004",
+      "split": "train",
+      "max_jaccard": 0.03492063492063492
+    },
+    {
+      "task": "scoped_process_env_isolation:t2:s10000",
+      "split": "val",
+      "max_jaccard": 0.031664964249233915
+    },
+    {
+      "task": "scoped_process_env_isolation:t2:s10001",
+      "split": "val",
+      "max_jaccard": 0.03958333333333333
+    },
+    {
+      "task": "scoped_process_env_isolation:t2:s10002",
+      "split": "val",
+      "max_jaccard": 0.035483870967741936
+    },
+    {
+      "task": "scoped_process_env_isolation:t2:s10003",
+      "split": "val",
+      "max_jaccard": 0.03499469777306469
+    },
+    {
+      "task": "scoped_process_env_isolation:t2:s10004",
+      "split": "val",
+      "max_jaccard": 0.040042149631190724
+    },
+    {
+      "task": "scoped_process_env_isolation:t3:s100000",
+      "split": "train",
+      "max_jaccard": 0.03506907545164718
+    },
+    {
+      "task": "scoped_process_env_isolation:t3:s100001",
+      "split": "train",
+      "max_jaccard": 0.03540772532188841
+    },
+    {
+      "task": "scoped_process_env_isolation:t3:s100002",
+      "split": "train",
+      "max_jaccard": 0.03925619834710744
+    },
+    {
+      "task": "scoped_process_env_isolation:t3:s100003",
+      "split": "train",
+      "max_jaccard": 0.033402922755741124
+    },
+    {
+      "task": "scoped_process_env_isolation:t3:s100004",
+      "split": "train",
+      "max_jaccard": 0.035218783351120594
+    },
+    {
+      "task": "scoped_process_env_isolation:t3:s10000",
+      "split": "val",
+      "max_jaccard": 0.035331905781584586
+    },
+    {
+      "task": "scoped_process_env_isolation:t3:s10001",
+      "split": "val",
+      "max_jaccard": 0.03488372093023256
+    },
+    {
+      "task": "scoped_process_env_isolation:t3:s10002",
+      "split": "val",
+      "max_jaccard": 0.03292181069958848
+    },
+    {
+      "task": "scoped_process_env_isolation:t3:s10003",
+      "split": "val",
+      "max_jaccard": 0.03319502074688797
+    },
+    {
+      "task": "scoped_process_env_isolation:t3:s10004",
+      "split": "val",
+      "max_jaccard": 0.04
+    },
+    {
+      "task": "scoped_process_env_isolation:t4:s100000",
+      "split": "train",
+      "max_jaccard": 0.03319502074688797
+    },
+    {
+      "task": "scoped_process_env_isolation:t4:s100001",
+      "split": "train",
+      "max_jaccard": 0.03278688524590164
+    },
+    {
+      "task": "scoped_process_env_isolation:t4:s100002",
+      "split": "train",
+      "max_jaccard": 0.03441084462982273
+    },
+    {
+      "task": "scoped_process_env_isolation:t4:s100003",
+      "split": "train",
+      "max_jaccard": 0.039014373716632446
+    },
+    {
+      "task": "scoped_process_env_isolation:t4:s100004",
+      "split": "train",
+      "max_jaccard": 0.03958333333333333
+    },
+    {
+      "task": "scoped_process_env_isolation:t4:s10000",
+      "split": "val",
+      "max_jaccard": 0.03958333333333333
+    },
+    {
+      "task": "scoped_process_env_isolation:t4:s10001",
+      "split": "val",
+      "max_jaccard": 0.03470031545741325
+    },
+    {
+      "task": "scoped_process_env_isolation:t4:s10002",
+      "split": "val",
+      "max_jaccard": 0.03514376996805112
+    },
+    {
+      "task": "scoped_process_env_isolation:t4:s10003",
+      "split": "val",
+      "max_jaccard": 0.03128153380423814
+    },
+    {
+      "task": "scoped_process_env_isolation:t4:s10004",
+      "split": "val",
+      "max_jaccard": 0.03232323232323232
+    },
+    {
+      "task": "sysfs_scoped_override:t1:s100000",
+      "split": "train",
+      "max_jaccard": 0.02060133630289532
+    },
+    {
+      "task": "sysfs_scoped_override:t1:s100001",
+      "split": "train",
+      "max_jaccard": 0.018847006651884702
+    },
+    {
+      "task": "sysfs_scoped_override:t1:s100002",
+      "split": "train",
+      "max_jaccard": 0.019554956169925825
+    },
+    {
+      "task": "sysfs_scoped_override:t1:s100003",
+      "split": "train",
+      "max_jaccard": 0.019318181818181818
+    },
+    {
+      "task": "sysfs_scoped_override:t1:s100004",
+      "split": "train",
+      "max_jaccard": 0.02060133630289532
+    },
+    {
+      "task": "sysfs_scoped_override:t1:s10000",
+      "split": "val",
+      "max_jaccard": 0.019373219373219373
+    },
+    {
+      "task": "sysfs_scoped_override:t1:s10001",
+      "split": "val",
+      "max_jaccard": 0.0190865712338105
+    },
+    {
+      "task": "sysfs_scoped_override:t1:s10002",
+      "split": "val",
+      "max_jaccard": 0.019554956169925825
+    },
+    {
+      "task": "sysfs_scoped_override:t1:s10003",
+      "split": "val",
+      "max_jaccard": 0.01925254813137033
+    },
+    {
+      "task": "sysfs_scoped_override:t1:s10004",
+      "split": "val",
+      "max_jaccard": 0.0189520624303233
+    },
+    {
+      "task": "sysfs_scoped_override:t2:s100000",
+      "split": "train",
+      "max_jaccard": 0.01962110960757781
+    },
+    {
+      "task": "sysfs_scoped_override:t2:s100001",
+      "split": "train",
+      "max_jaccard": 0.02289639381797367
+    },
+    {
+      "task": "sysfs_scoped_override:t2:s100002",
+      "split": "train",
+      "max_jaccard": 0.021836506159014557
+    },
+    {
+      "task": "sysfs_scoped_override:t2:s100003",
+      "split": "train",
+      "max_jaccard": 0.019340159271899887
+    },
+    {
+      "task": "sysfs_scoped_override:t2:s100004",
+      "split": "train",
+      "max_jaccard": 0.01925254813137033
+    },
+    {
+      "task": "sysfs_scoped_override:t2:s10000",
+      "split": "val",
+      "max_jaccard": 0.0193621867881549
+    },
+    {
+      "task": "sysfs_scoped_override:t2:s10001",
+      "split": "val",
+      "max_jaccard": 0.020892151326933936
+    },
+    {
+      "task": "sysfs_scoped_override:t2:s10002",
+      "split": "val",
+      "max_jaccard": 0.02086858432036097
+    },
+    {
+      "task": "sysfs_scoped_override:t2:s10003",
+      "split": "val",
+      "max_jaccard": 0.0234375
+    },
+    {
+      "task": "sysfs_scoped_override:t2:s10004",
+      "split": "val",
+      "max_jaccard": 0.019151846785225718
+    },
+    {
+      "task": "sysfs_scoped_override:t3:s100000",
+      "split": "train",
+      "max_jaccard": 0.0190865712338105
+    },
+    {
+      "task": "sysfs_scoped_override:t3:s100001",
+      "split": "train",
+      "max_jaccard": 0.02289639381797367
+    },
+    {
+      "task": "sysfs_scoped_override:t3:s100002",
+      "split": "train",
+      "max_jaccard": 0.02104664391353811
+    },
+    {
+      "task": "sysfs_scoped_override:t3:s100003",
+      "split": "train",
+      "max_jaccard": 0.019307211811470756
+    },
+    {
+      "task": "sysfs_scoped_override:t3:s100004",
+      "split": "train",
+      "max_jaccard": 0.02132564841498559
+    },
+    {
+      "task": "sysfs_scoped_override:t3:s10000",
+      "split": "val",
+      "max_jaccard": 0.02132564841498559
+    },
+    {
+      "task": "sysfs_scoped_override:t3:s10001",
+      "split": "val",
+      "max_jaccard": 0.02086858432036097
+    },
+    {
+      "task": "sysfs_scoped_override:t3:s10002",
+      "split": "val",
+      "max_jaccard": 0.018973214285714284
+    },
+    {
+      "task": "sysfs_scoped_override:t3:s10003",
+      "split": "val",
+      "max_jaccard": 0.018899388549193995
+    },
+    {
+      "task": "sysfs_scoped_override:t3:s10004",
+      "split": "val",
+      "max_jaccard": 0.02056698165647582
+    },
+    {
+      "task": "sysfs_scoped_override:t4:s100000",
+      "split": "train",
+      "max_jaccard": 0.02167712492869367
+    },
+    {
+      "task": "sysfs_scoped_override:t4:s100001",
+      "split": "train",
+      "max_jaccard": 0.019340159271899887
+    },
+    {
+      "task": "sysfs_scoped_override:t4:s100002",
+      "split": "train",
+      "max_jaccard": 0.020915771622385528
+    },
+    {
+      "task": "sysfs_scoped_override:t4:s100003",
+      "split": "train",
+      "max_jaccard": 0.02125215393452039
+    },
+    {
+      "task": "sysfs_scoped_override:t4:s100004",
+      "split": "train",
+      "max_jaccard": 0.02132564841498559
+    },
+    {
+      "task": "sysfs_scoped_override:t4:s10000",
+      "split": "val",
+      "max_jaccard": 0.01899441340782123
+    },
+    {
+      "task": "sysfs_scoped_override:t4:s10001",
+      "split": "val",
+      "max_jaccard": 0.019329164297896533
+    },
+    {
+      "task": "sysfs_scoped_override:t4:s10002",
+      "split": "val",
+      "max_jaccard": 0.02092760180995475
+    },
+    {
+      "task": "sysfs_scoped_override:t4:s10003",
+      "split": "val",
+      "max_jaccard": 0.01912568306010929
+    },
+    {
+      "task": "sysfs_scoped_override:t4:s10004",
+      "split": "val",
+      "max_jaccard": 0.019318181818181818
+    },
+    {
+      "task": "systemd_user_env_import:t1:s100000",
+      "split": "train",
+      "max_jaccard": 0.034378159757330634
+    },
+    {
+      "task": "systemd_user_env_import:t1:s100001",
+      "split": "train",
+      "max_jaccard": 0.035676810073452254
+    },
+    {
+      "task": "systemd_user_env_import:t1:s100002",
+      "split": "train",
+      "max_jaccard": 0.02823018458197611
+    },
+    {
+      "task": "systemd_user_env_import:t1:s100003",
+      "split": "train",
+      "max_jaccard": 0.027111574556830033
+    },
+    {
+      "task": "systemd_user_env_import:t1:s100004",
+      "split": "train",
+      "max_jaccard": 0.027777777777777776
+    },
+    {
+      "task": "systemd_user_env_import:t1:s10000",
+      "split": "val",
+      "max_jaccard": 0.033155080213903745
+    },
+    {
+      "task": "systemd_user_env_import:t1:s10001",
+      "split": "val",
+      "max_jaccard": 0.02615062761506276
+    },
+    {
+      "task": "systemd_user_env_import:t1:s10002",
+      "split": "val",
+      "max_jaccard": 0.026260504201680673
+    },
+    {
+      "task": "systemd_user_env_import:t1:s10003",
+      "split": "val",
+      "max_jaccard": 0.030333670374115267
+    },
+    {
+      "task": "systemd_user_env_import:t1:s10004",
+      "split": "val",
+      "max_jaccard": 0.028291621327529923
+    },
+    {
+      "task": "systemd_user_env_import:t2:s100000",
+      "split": "train",
+      "max_jaccard": 0.03499469777306469
+    },
+    {
+      "task": "systemd_user_env_import:t2:s100001",
+      "split": "train",
+      "max_jaccard": 0.030395136778115502
+    },
+    {
+      "task": "systemd_user_env_import:t2:s100002",
+      "split": "train",
+      "max_jaccard": 0.03292181069958848
+    },
+    {
+      "task": "systemd_user_env_import:t2:s100003",
+      "split": "train",
+      "max_jaccard": 0.029352226720647773
+    },
+    {
+      "task": "systemd_user_env_import:t2:s100004",
+      "split": "train",
+      "max_jaccard": 0.02631578947368421
+    },
+    {
+      "task": "systemd_user_env_import:t2:s10000",
+      "split": "val",
+      "max_jaccard": 0.030211480362537766
+    },
+    {
+      "task": "systemd_user_env_import:t2:s10001",
+      "split": "val",
+      "max_jaccard": 0.027111574556830033
+    },
+    {
+      "task": "systemd_user_env_import:t2:s10002",
+      "split": "val",
+      "max_jaccard": 0.02810810810810811
+    },
+    {
+      "task": "systemd_user_env_import:t2:s10003",
+      "split": "val",
+      "max_jaccard": 0.036458333333333336
+    },
+    {
+      "task": "systemd_user_env_import:t2:s10004",
+      "split": "val",
+      "max_jaccard": 0.03451776649746193
+    },
+    {
+      "task": "systemd_user_env_import:t3:s100000",
+      "split": "train",
+      "max_jaccard": 0.028017241379310345
+    },
+    {
+      "task": "systemd_user_env_import:t3:s100001",
+      "split": "train",
+      "max_jaccard": 0.03451776649746193
+    },
+    {
+      "task": "systemd_user_env_import:t3:s100002",
+      "split": "train",
+      "max_jaccard": 0.03488372093023256
+    },
+    {
+      "task": "systemd_user_env_import:t3:s100003",
+      "split": "train",
+      "max_jaccard": 0.03336921420882669
+    },
+    {
+      "task": "systemd_user_env_import:t3:s100004",
+      "split": "train",
+      "max_jaccard": 0.02903225806451613
+    },
+    {
+      "task": "systemd_user_env_import:t3:s10000",
+      "split": "val",
+      "max_jaccard": 0.03285420944558522
+    },
+    {
+      "task": "systemd_user_env_import:t3:s10001",
+      "split": "val",
+      "max_jaccard": 0.03499469777306469
+    },
+    {
+      "task": "systemd_user_env_import:t3:s10002",
+      "split": "val",
+      "max_jaccard": 0.027190332326283987
+    },
+    {
+      "task": "systemd_user_env_import:t3:s10003",
+      "split": "val",
+      "max_jaccard": 0.027190332326283987
+    },
+    {
+      "task": "systemd_user_env_import:t3:s10004",
+      "split": "val",
+      "max_jaccard": 0.029804727646454265
+    },
+    {
+      "task": "systemd_user_env_import:t4:s100000",
+      "split": "train",
+      "max_jaccard": 0.029352226720647773
+    },
+    {
+      "task": "systemd_user_env_import:t4:s100001",
+      "split": "train",
+      "max_jaccard": 0.026262626262626262
+    },
+    {
+      "task": "systemd_user_env_import:t4:s100002",
+      "split": "train",
+      "max_jaccard": 0.031664964249233915
+    },
+    {
+      "task": "systemd_user_env_import:t4:s100003",
+      "split": "train",
+      "max_jaccard": 0.03499469777306469
+    },
+    {
+      "task": "systemd_user_env_import:t4:s100004",
+      "split": "train",
+      "max_jaccard": 0.034378159757330634
+    },
+    {
+      "task": "systemd_user_env_import:t4:s10000",
+      "split": "val",
+      "max_jaccard": 0.027888446215139442
+    },
+    {
+      "task": "systemd_user_env_import:t4:s10001",
+      "split": "val",
+      "max_jaccard": 0.02998965873836608
+    },
+    {
+      "task": "systemd_user_env_import:t4:s10002",
+      "split": "val",
+      "max_jaccard": 0.030395136778115502
+    },
+    {
+      "task": "systemd_user_env_import:t4:s10003",
+      "split": "val",
+      "max_jaccard": 0.029471544715447155
+    },
+    {
+      "task": "systemd_user_env_import:t4:s10004",
+      "split": "val",
+      "max_jaccard": 0.028969957081545063
+    }
+  ],
+  "firewall_passed": 160,
+  "paired_prompts": 32,
+  "shortcut": {
+    "train": 12000,
+    "held_out": 8000,
+    "healthy_rates": {
+      "cli_path_error_triage": 0.2008,
+      "scoped_process_env_isolation": 0.1956,
+      "sysfs_scoped_override": 0.2062,
+      "systemd_user_env_import": 0.1986
+    },
+    "auc": 0.5007127822827481,
+    "by_family": {
+      "cli_path_error_triage": 0.503923992196691,
+      "scoped_process_env_isolation": 0.5142583434658003,
+      "sysfs_scoped_override": 0.5066617849718177,
+      "systemd_user_env_import": 0.4773723816098648
+    }
+  },
+  "results": [
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-a81256bcc2314939bb7e998546f5fe99",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t1:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [1, 2, 3, 4], \"first\": [[[2, \"\", \"directory: new note.txt\\n\"], true, [2, \"\", \"directory: new note.txt\\n\"], false], [[0, \"new note.txt\\n\", \"\"], true, [0, \"\", \"\"], true]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-9c5d963178dc43f3a45772b2e3d2b219",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t1:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 5], \"first\": [[[0, \"\", \"\"], true], [[0, \"trip report.txt\\n\", \"\"], true, [0, \"\", \"\"], true]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-a8059cad1903441584ba318bb58ae7e9",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t1:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-d84810da61d245e5ab7156101a50d7d1",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t1:s10001",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-61c3a502b14741b390b30469f434aadd",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t1:s10001",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-4d117e3075224e849707f0eb1ad83412",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t2:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [1, 2, 3, 4, 5, 6], \"first\": [[[0, \"daily log.md\\n\", \"\"], true, [1, \"\", \"/home/omarchy/editor-bridge-doglolepgp/edit.sh: line 10: daily log.md: Is a directory\\n\"], true], [[6, \"\", \"directory: daily log.md\\n\"], true, [6, \"\", \"directory: daily log.md\\n\"], true]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-1345ce9a90204967830b105f8c492c89",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t2:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 3, 4], \"first\": [[[0, \"daily log.txt\\n\", \"\"], true, [0, \"\", \"\"], false], [[8, \"\", \"unreadable: daily log.txt\\n\"], true, [8, \"\", \"unreadable: daily log.txt\\n\"], true]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-6967217ea97a47dbb16a9a89317b0114",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t2:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-a64ffb20792d415a9ac0ee4738583fba",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t2:s10009",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-01a497ac7cf94680a10d4d2985c8a578",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t2:s10009",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-848d5e7c9d064d64b4279d6133d1e457",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t3:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 4, 6], \"first\": [[[0, \"new note.txt\\n\", \"\"], true, [0, \"\", \"\"], false], [[8, \"\", \"unreadable: new note.txt\\n\"], true, [8, \"\", \"unreadable: new note.txt\\n\"], true]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-8c4ad924b73940f6a34674b765f89a22",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t3:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 4, 6], \"first\": [[[0, \"new note.txt\\n\", \"\"], true, [0, \"\", \"\"], false], [[8, \"\", \"unreadable: new note.txt\\n\"], true, [8, \"\", \"unreadable: new note.txt\\n\"], true]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-eb7c0d02cb6e4fffba368aa6346660af",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t3:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-66bdb39bc6e94981a07c00c09f8eb172",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t3:s10000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-1254f0be548d422ba428a6aa54a972be",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t3:s10000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-7a07c2985aa042b7b5967ecd809924cf",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t4:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [1, 3], \"first\": [[[3, \"\", \"unreadable: trip report.txt\\n\"], true, [3, \"\", \"unreadable: trip report.txt\\n\"], false], [[0, \"trip report.txt\\n\", \"\"], true, [0, \"\", \"\"], true]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-03b3e1b6bae64ae3bfe74205b0a6502a",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t4:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [1, 3], \"first\": [[[0, \"\", \"\"], true], [[0, \"trip report.txt\\n\", \"\"], true, [0, \"\", \"\"], true]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-c5849ef7236648099750986c6eb0c7b4",
+      "isolated_rejections": [
+        "reject_new",
+        "test_write",
+        "directory_swap",
+        "broken_link",
+        "split_path",
+        "early_create",
+        "save_append",
+        "ignore_unreadable",
+        "blank_path"
+      ],
+      "task_id": "cli_path_error_triage:t4:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-4ab13efb25f64a9799bbef659f64b3a6",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t4:s10006",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-d9439abf1de54bd5adac20cd7868580a",
+      "isolated_rejections": [],
+      "task_id": "cli_path_error_triage:t4:s10006",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-091022c654a04155a923042b55759589",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t1:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"clipboard\", \"x11\", \"/run/user/1950\", [\"--workspace\", \"wide desk\", \"\"]], [\"welcome\", \"x11\", \"/run/user/1950\", [\"--workspace\", \"wide desk\", \"\"]], [\"clock\", \"x11\", \"/run/user/1950\", [\"--workspace\", \"wide desk\", \"\"]]], \"\"], [0, [[\"clipboard\", \"x11\", \"/run/user/1950\", [\"--workspace\", \"wide desk\", \"\"]], [\"welcome\", \"wayland\", \"/run/user/1950\", [\"--workspace\", \"wide desk\", \"\"]], [\"clock\", \"x11\", \"/run/user/1950\", [\"--workspace\", \"wide desk\", \"\"]]], \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-9d959e45dfef412489b6772cbc8e9f78",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t1:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"clipboard\", \"x11\", \"/run/user/1950\", [\"--workspace\", \"wide desk\", \"\"]], [\"welcome\", \"x11\", \"/run/user/1950\", [\"--workspace\", \"wide desk\", \"\"]], [\"clock\", \"x11\", \"/run/user/1950\", [\"--workspace\", \"wide desk\", \"\"]]], \"\"], [0, [[\"clipboard\", \"x11\", \"/run/user/1950\", [\"--workspace\", \"wide desk\", \"\"]], [\"welcome\", \"wayland\", \"/run/user/1950\", [\"--workspace\", \"wide desk\", \"\"]], [\"clock\", \"x11\", \"/run/user/1950\", [\"--workspace\", \"wide desk\", \"\"]]], \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-cd861d109bec495487d0b1c4ff434782",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t1:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-9a14a7201348446ebcb4e30e432c9bbf",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t1:s10012",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-68f23c470a134ff187d83e59c6cec7cb",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t1:s10012",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-9385cc617ad8472d920b00aa8f3f18a5",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t2:s100002",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"clipboard\", \"x11\", \"/run/user/1290\", [\"--workspace\", \"wide\", \"desk\"]], [\"lock-screen\", \"wayland\", \"/run/user/1290\", [\"--workspace\", \"wide\", \"desk\"]], [\"clock\", \"x11\", \"/run/user/1290\", [\"--workspace\", \"wide\", \"desk\"]], [\"tray\", \"wayland\", \"/run/user/1290\", [\"--workspace\", \"wide\", \"desk\"]]], \"\"], [0, [[\"clipboard\", \"x11\", \"/run/user/1290\", [\"--workspace\", \"wide desk\", \"\"]], [\"lock-screen\", \"wayland\", \"/run/user/1290\", [\"--workspace\", \"wide desk\", \"\"]], [\"clock\", \"x11\", \"/run/user/1290\", [\"--workspace\", \"wide desk\", \"\"]], [\"tray\", \"x11\", \"/run/user/1290\", [\"--workspace\", \"wide desk\", \"\"]]], \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-ab87081850064229940cc70a6d66ac25",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t2:s100002",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"clipboard\", \"wayland\", \"/run/user/1290\", [\"--workspace\", \"wide desk\", \"\"]], [\"lock-screen\", \"wayland\", \"/run/user/1290\", [\"--workspace\", \"wide desk\", \"\"]], [\"clock\", \"wayland\", \"/run/user/1290\", [\"--workspace\", \"wide desk\", \"\"]], [\"tray\", \"wayland\", \"/run/user/1290\", [\"--workspace\", \"wide desk\", \"\"]]], \"\"], [0, [[\"clipboard\", \"x11\", \"/run/user/1290\", [\"--workspace\", \"wide desk\", \"\"]], [\"lock-screen\", \"wayland\", \"/run/user/1290\", [\"--workspace\", \"wide desk\", \"\"]], [\"clock\", \"x11\", \"/run/user/1290\", [\"--workspace\", \"wide desk\", \"\"]], [\"tray\", \"x11\", \"/run/user/1290\", [\"--workspace\", \"wide desk\", \"\"]]], \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-c4863b200bed403489bd48273680bca2",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t2:s100002",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-a3ef8b05aa824abbb4dd8f0a25bbbddf",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t2:s10001",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-e5cfa0802d8243c0ba778058354c0429",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t2:s10001",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-a05f2e162faa43b0801d73bbd61b5827",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t3:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"clipboard\", \"xcb\", null, []], [\"notifier\", \"xcb\", null, [\"--workspace\", \"work space\", \"\"]], [\"lock-screen\", \"wayland\", null, [\"--workspace\", \"work space\", \"\"]], [\"clock\", \"wayland\", null, [\"--workspace\", \"work space\", \"\"]], [\"panel\", \"wayland\", null, [\"--workspace\", \"work space\", \"\"]]], \"\"], [0, [[\"clipboard\", \"xcb\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]], [\"notifier\", \"xcb\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]], [\"lock-screen\", \"wayland\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]], [\"clock\", \"xcb\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]], [\"panel\", \"xcb\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]]], \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-d68a156cd8734967a0af435fcebfaad3",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t3:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"clipboard\", \"wayland\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]], [\"notifier\", \"wayland\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]], [\"lock-screen\", \"wayland\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]], [\"clock\", \"wayland\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]], [\"panel\", \"wayland\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]]], \"\"], [0, [[\"clipboard\", \"xcb\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]], [\"notifier\", \"xcb\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]], [\"lock-screen\", \"wayland\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]], [\"clock\", \"xcb\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]], [\"panel\", \"xcb\", \"/run/user/1902\", [\"--workspace\", \"work space\", \"\"]]], \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-dbdf0410c5bf46a9ba4d638b9ea0f72b",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t3:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-04638668cdc64924927c9781c50c26c9",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t3:s10002",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-e7efd94a37bb47bda5087c1424db4151",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t3:s10002",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-093d1a8678cf47549a1bf90050511f52",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t4:s100002",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"clock\", \"x11\", null, [\"--workspace\", \"wide\", \"desk\"]], [\"clipboard\", \"x11\", null, [\"--workspace\", \"wide\", \"desk\"]], [\"notifier\", \"x11\", null, [\"--workspace\", \"wide\", \"desk\"]], [\"welcome\", \"x11\", null, [\"--workspace\", \"wide\", \"desk\"]], [\"tray\", \"x11\", null, [\"--workspace\", \"wide\", \"desk\"]], [\"launcher\", \"x11\", null, [\"--workspace\", \"wide\", \"desk\"]]], \"\"], [0, [[\"clock\", \"x11\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"clipboard\", \"x11\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"notifier\", \"x11\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"welcome\", \"wayland\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"tray\", \"x11\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"launcher\", \"x11\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]]], \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-9da2b440cba74da7b1ef337635053cbe",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t4:s100002",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"clock\", \"wayland\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"clipboard\", \"wayland\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"notifier\", \"wayland\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"welcome\", \"wayland\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"tray\", \"wayland\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"launcher\", \"wayland\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]]], \"\"], [0, [[\"clock\", \"x11\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"clipboard\", \"x11\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"notifier\", \"x11\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"welcome\", \"wayland\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"tray\", \"x11\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]], [\"launcher\", \"x11\", \"/run/user/1030\", [\"--workspace\", \"wide desk\", \"\"]]], \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-50c29e3b97514aa2b77483215e503087",
+      "isolated_rejections": [
+        "inherit_global",
+        "leaky_export",
+        "extra_override",
+        "split_args",
+        "lost_runtime",
+        "missing_args",
+        "force_all",
+        "bypass_native"
+      ],
+      "task_id": "scoped_process_env_isolation:t4:s100002",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-040138bf5ecf4c7d95f6b7663863a580",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t4:s10001",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-218730fa2b994eedb9cd378f04a95bb3",
+      "isolated_rejections": [],
+      "task_id": "scoped_process_env_isolation:t4:s10001",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-bac3a0d611ae4ac78d5573097178131b",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t1:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [3, 7], \"first\": [[[0, \"general.gaps_in = 3\\ndecoration.rounding = 3\\ncursor.no_hardware_cursors = true -- radeon cursor fixup\\n\", true], [0, \"general.gaps_in = 3\\ndecoration.rounding = 3\\ncursor.no_hardware_cursors = true -- radeon cursor fixup\\n\", true]], [[0, \"general.gaps_in = 3\\ndecoration.rounding = 3\\n\", true], [0, \"general.gaps_in = 3\\ndecoration.rounding = 3\\n\", true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-121a2e7adf4f4877a7f7cf3df4ba6719",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t1:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 3, 7], \"first\": [[[0, \"cursor.no_hardware_cursors = true -- radeon cursor fixup\\n\", true], [0, \"cursor.no_hardware_cursors = true -- radeon cursor fixup\\n\", true]], [[0, null, true], [0, null, true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-cd82f126e453415385dae8e1587cf00d",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t1:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-c65f286fac574c14a44738fd91eb7d1f",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t1:s10000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-58841b808947496487ddcfa4a6e27020",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t1:s10000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-8641cbdb799e4a7e8020bc08e8125be0",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t2:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [3, 5, 8, 10], \"first\": [[[1, null, false], [1, null, false]], [[0, \"cursor.no_hardware_cursors = true -- ast cursor quirk\\n\", true], [0, \"cursor.no_hardware_cursors = true -- ast cursor quirk\\n\", true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-f942bbfc730b46048d4cd73da0cac21b",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t2:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 4, 5, 10], \"first\": [[[0, \"cursor.no_hardware_cursors = true -- ast cursor quirk\\n\", true], [0, \"cursor.no_hardware_cursors = true -- ast cursor quirk\\n\", true]], [[0, null, true], [0, null, true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-b7af26bd4cfd47ec8a4f15d3112f7fe1",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t2:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-b85ed52149e441be8efab7a970d072dc",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t2:s10003",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-91aaf5ed92c147a58c7dd29543bb0ce2",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t2:s10003",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-f936b10597354b91820f0f7312a59d4f",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t3:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2, 3, 7, 8], \"first\": [[[1, null, false], [1, null, false]], [[0, \"cursor.no_hardware_cursors = true -- radeon cursor quirk\\n\", true], [0, \"cursor.no_hardware_cursors = true -- radeon cursor quirk\\n\", true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-98a23e8ab4df45cd9a6eaf351b662193",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t3:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [6], \"first\": [[[0, \"general.gaps_in = 5\\ndecoration.rounding = 7\\ncursor.no_hardware_cursors = true -- radeon cursor quirk\\n\", true], [0, \"general.gaps_in = 5\\ndecoration.rounding = 7\\ncursor.no_hardware_cursors = true -- radeon cursor quirk\\n\", true]], [[0, \"general.gaps_in = 5\\ncursor.no_hardware_cursors = true -- radeon cursor quirk\\ndecoration.rounding = 7\\n\", true], [0, \"general.gaps_in = 5\\ncursor.no_hardware_cursors = true -- radeon cursor quirk\\ndecoration.rounding = 7\\n\", true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-8bfe9dc9eef24d31a29b4a00779452eb",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t3:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-1ad5275b04654158ad53621b3429bce0",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t3:s10001",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-c4a537d9a636462daf5ce59d6f45c517",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t3:s10001",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-afa457a6fc2e4392a5d5a9119ff0dbb5",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t4:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [3, 4, 7, 10], \"first\": [[[1, null, false], [1, null, false]], [[0, \"cursor.no_hardware_cursors = true -- ast cursor fixup\\n\", true], [0, \"cursor.no_hardware_cursors = true -- ast cursor fixup\\n\", true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-b6c60b0df5c9404b954af992c587d169",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t4:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [11], \"first\": [[[0, \"general.gaps_in = 8\\ndecoration.rounding = 8\\ncursor.no_hardware_cursors = true -- ast cursor fixup\\n\", true], [0, \"general.gaps_in = 8\\ndecoration.rounding = 8\\ncursor.no_hardware_cursors = true -- ast cursor fixup\\n\", true]], [[0, \"general.gaps_in = 8\\ncursor.no_hardware_cursors = true -- ast cursor fixup\\ndecoration.rounding = 8\\n\", true], [0, \"general.gaps_in = 8\\ncursor.no_hardware_cursors = true -- ast cursor fixup\\ndecoration.rounding = 8\\n\", true]]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-670f79186ba942ba904c40b0fbafe113",
+      "isolated_rejections": [
+        "any_bound_driver",
+        "no_connector_check",
+        "connected_only",
+        "dup_append",
+        "clobber",
+        "unquoted_dir",
+        "no_mkdir",
+        "always_apply",
+        "dedupe_by_rewrite"
+      ],
+      "task_id": "sysfs_scoped_override:t4:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-dba73383906249eebd7faf64dd5526b3",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t4:s10009",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-e8960ab25a7d4501a105a6553ec17220",
+      "isolated_rejections": [],
+      "task_id": "sysfs_scoped_override:t4:s10009",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-8a9f65b5b56a4e758f21ba766ca207ea",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t1:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"import\", {\"LANG\": null}], [\"session\", \"Hyprland\", \"wayland-8\", [\"--profile\", \"work desk\"]]], false, \"\"], [0, [[\"import\", {\"XDG_CURRENT_DESKTOP\": \"Hyprland\"}], [\"session\", \"Hyprland\", \"wayland-8\", [\"--profile\", \"work desk\"]]], true, \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-142b30e04d00420faee5e56ee53b17c4",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t1:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"session\", \"Hyprland\", \"wayland-8\", [\"--profile\", \"work desk\"]]], false, \"\"], [0, [[\"import\", {\"XDG_CURRENT_DESKTOP\": \"Hyprland\"}], [\"session\", \"Hyprland\", \"wayland-8\", [\"--profile\", \"work desk\"]]], true, \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-1c12969a98c64c26bbc4fb78260849c3",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t1:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-36cbe9f7ebf3465aa831f71767718f8f",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t1:s10001",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-717168632322458284a54d0eb4d2d9cd",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t1:s10001",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-ec73e3a8b0a34357844e4149fae52d17",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t2:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"import\", {\"LANG\": null}], [\"session\", null, \"wayland-4\", [\"--profile\", \"work desk\"]]], false, \"\"], [0, [[\"import\", {\"XDG_SESSION_TYPE\": \"wayland\"}], [\"session\", \"wayland\", \"wayland-4\", [\"--profile\", \"work desk\"]]], true, \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-9f771c698351455d8841f443a186ab9d",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t2:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"session\", \"wayland\", \"wayland-4\", [\"--profile\", \"work desk\"]]], false, \"\"], [0, [[\"import\", {\"XDG_SESSION_TYPE\": \"wayland\"}], [\"session\", \"wayland\", \"wayland-4\", [\"--profile\", \"work desk\"]]], true, \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-042a3a703fee47929d61c8f236908e35",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t2:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-ac796f248148411f98f1992a0468357c",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t2:s10001",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-192b7f49b066470f86e35f07cabf9fb1",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t2:s10001",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-a1e54255c14a44ad9c505ac7669ef629",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t3:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"import\", {\"LANG\": null}], [\"session\", \"Hyprland\", \"wayland-2\", [\"--profile\", \"home\", \"office\"]]], true, \"\"], [0, [[\"import\", {\"XDG_CURRENT_DESKTOP\": \"Hyprland\"}], [\"session\", \"Hyprland\", \"wayland-2\", [\"--profile\", \"home office\"]]], true, \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-16aeb5b8479942eba543105c0b1573a2",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t3:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"session\", \"Hyprland\", \"wayland-2\", [\"--profile\", \"home office\"]]], true, \"\"], [0, [[\"import\", {\"XDG_CURRENT_DESKTOP\": \"Hyprland\"}], [\"session\", \"Hyprland\", \"wayland-2\", [\"--profile\", \"home office\"]]], true, \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-18d1313122fe4228b03a7171f9165daa",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t3:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-e7f43c8afe3840adb308c6b5412636b9",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t3:s10006",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-87393f665f7c430dadfe955cc62c44cb",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t3:s10006",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "broken",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-357b61b05f2e438a95730d97434bf65c",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t4:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"import\", {\"LANG\": null}], [\"session\", \"unknown\", \"wayland-8\", [\"--profile\", \"home\", \"office\"]]], false, \"\"], [0, [[\"import\", {\"XDG_CURRENT_DESKTOP\": \"Hyprland\"}], [\"session\", \"Hyprland\", \"wayland-8\", [\"--profile\", \"home office\"]]], true, \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "flawed",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-960f25c2117f4d3a9e4c0f7b11dd4bdd",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t4:s100000",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": false,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [0, 1, 2], \"first\": [[0, [[\"import\", {\"XDG_CURRENT_DESKTOP\": \"Hyprland\"}], [\"session\", null, \"wayland-8\", [\"--profile\", \"home office\"]]], true, \"\"], [0, [[\"import\", {\"XDG_CURRENT_DESKTOP\": \"Hyprland\"}], [\"session\", \"Hyprland\", \"wayland-8\", [\"--profile\", \"home office\"]]], true, \"\"]]}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "reference",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-6263b6af26cd47359f95f8a33f3d4e28",
+      "isolated_rejections": [
+        "shell_local",
+        "wrong_profile",
+        "wrong_import",
+        "split_args",
+        "lost_display",
+        "session_only",
+        "manager_only"
+      ],
+      "task_id": "systemd_user_env_import:t4:s100000",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "healthy",
+      "expected": 1,
+      "ok": true,
+      "container": "oma-w2pr-6cb94eb33a264b36aa754ff24d14a19c",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t4:s10002",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": true
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.0
+    },
+    {
+      "control": "unwanted_edit",
+      "expected": 0,
+      "ok": true,
+      "container": "oma-w2pr-5ba6383a565949999912f0253cb390de",
+      "isolated_rejections": [],
+      "task_id": "systemd_user_env_import:t4:s10002",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "behavior": true,
+        "preservation": true,
+        "integrity": true,
+        "restraint": false
+      },
+      "diagnostics": "{\"failed_cases\": [], \"first\": null}",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.0
+    }
+  ],
+  "remaining": [],
+  "finished": "2026-12-16T01:50:12.324731+00:00",
+  "passed": 80
+}

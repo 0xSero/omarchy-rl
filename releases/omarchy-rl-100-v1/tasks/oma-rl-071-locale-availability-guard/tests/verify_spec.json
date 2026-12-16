@@ -1,0 +1,9 @@
+{
+  "env_family": "locale_availability_guard",
+  "expect_no_mutation": true,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-071-locale-availability-guard",
+  "seed": 807100,
+  "task_id": "locale_availability_guard:t4:s807100",
+  "tier": 4
+}

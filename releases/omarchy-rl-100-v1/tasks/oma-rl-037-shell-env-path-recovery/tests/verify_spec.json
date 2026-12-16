@@ -1,0 +1,9 @@
+{
+  "env_family": "shell_env_path_recovery",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-037-shell-env-path-recovery",
+  "seed": 803700,
+  "task_id": "shell_env_path_recovery:t4:s803700",
+  "tier": 4
+}

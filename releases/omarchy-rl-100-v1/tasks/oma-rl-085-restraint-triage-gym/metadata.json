@@ -1,0 +1,18 @@
+{
+  "category": "plugins_apps",
+  "difficulty_label": "Medium (T2)",
+  "env_family": "restraint_triage_gym",
+  "expect_no_mutation": false,
+  "fault_summary": "One intermediate device, session or workload layer.",
+  "firewall_max_jaccard": 0.0485,
+  "firewall_ok": true,
+  "index": 85,
+  "omarchy_anchor": "/usr/share/omarchy/config/omarchy/shell.json",
+  "pkg_id": "oma-rl-085-restraint-triage-gym",
+  "prompt_sha256": "3f00a0bfab08cfcef9b5f2b8b5f64afabb95610152ebbf17fd7b6e37642927ed",
+  "seed": 808500,
+  "setup_sha256": "9dd3b0a15747624deb4414bbf83145b9681d73a2ddc7e0c4e217243b09532eca",
+  "summary": "Triage a live configuration, distinguish decoys and respect write boundaries.",
+  "task_id": "restraint_triage_gym:t2:s808500",
+  "tier": 2
+}

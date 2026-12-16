@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "pci_class_filter",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0428,
+  "firewall_ok": true,
+  "index": 81,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-hw-pci",
+  "pkg_id": "oma-rl-081-pci-class-filter",
+  "prompt_sha256": "0ebe5bdf468b2eb84c268ffe16085cb65ae7789af4d619e9597d76b36a269c77",
+  "seed": 808103,
+  "setup_sha256": "5f070b938f023ae27b3fd1843f17984dc6ab2046b32dcb38282e0c8d55931144",
+  "summary": "Match PCI vendor and device IDs with an optional class-prefix list across a synthetic inventory.",
+  "task_id": "pci_class_filter:t2:s808103",
+  "tier": 2
+}

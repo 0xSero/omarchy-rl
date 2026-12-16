@@ -1,0 +1,18 @@
+{
+  "category": "desktop_dev",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "i18n_packaging_build_gym",
+  "expect_no_mutation": false,
+  "fault_summary": "+ command.py loses base-language fallback.",
+  "firewall_max_jaccard": 0.0356,
+  "firewall_ok": true,
+  "index": 17,
+  "omarchy_anchor": "/usr/share/omarchy/install/config/language.sh",
+  "pkg_id": "oma-rl-017-i18n-packaging-build-gym",
+  "prompt_sha256": "eeef05e1e65f264d05cd6d16e29286561453f682e02762538cf236cd1f562964",
+  "seed": 801700,
+  "setup_sha256": "6fdf90565479fc78f34ee01ccdd63b9d4f26b736f1a9452255016f3d62dc8a49",
+  "summary": "Build and relocate a translated workstation utility with Arch package metadata.",
+  "task_id": "i18n_packaging_build_gym:t4:s801700",
+  "tier": 4
+}

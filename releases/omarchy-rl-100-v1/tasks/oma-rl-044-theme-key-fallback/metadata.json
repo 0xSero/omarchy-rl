@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "theme_key_fallback",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Treat empty bright_foreground as final.",
+  "firewall_max_jaccard": 0.049,
+  "firewall_ok": true,
+  "index": 44,
+  "omarchy_anchor": "omawrite#93",
+  "pkg_id": "oma-rl-044-theme-key-fallback",
+  "prompt_sha256": "5d6b205af4242f2fb38c9e1a333d27cf1e9baee11452700bc9cbccaacacf6be1",
+  "seed": 804400,
+  "setup_sha256": "7be2abb1c7b0db28b305894fb7f8927e1d96b4ffc156bead0119489163ab8966",
+  "summary": "Resolve selection fill and text independently across themed applications.",
+  "task_id": "theme_key_fallback:t3:s804400",
+  "tier": 3
+}

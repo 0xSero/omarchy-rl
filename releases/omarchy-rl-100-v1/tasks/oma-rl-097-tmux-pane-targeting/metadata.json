@@ -1,0 +1,18 @@
+{
+  "category": "desktop_dev",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "tmux_pane_targeting",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Drops the working directory on a split or leaves focus on a tool.",
+  "firewall_max_jaccard": 0.0264,
+  "firewall_ok": true,
+  "index": 97,
+  "omarchy_anchor": "/usr/share/omarchy/default/bash/fns/tmux",
+  "pkg_id": "oma-rl-097-tmux-pane-targeting",
+  "prompt_sha256": "187e9f915d0e0c02efe096f612613d2d5e323ef2abef8b4885b281e12fff43cd",
+  "seed": 809700,
+  "setup_sha256": "53efcb6fda762e7ff35c65a1e5aa12dc8bb89298cdc693a0cad4472f12612c2c",
+  "summary": "Use returned pane IDs instead of current focus when constructing a development layout.",
+  "task_id": "tmux_pane_targeting:t4:s809700",
+  "tier": 4
+}

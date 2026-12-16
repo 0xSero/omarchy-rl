@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/hw_guard_migration_lab-ippkgafgnc
+printf '%s' YWN0aW9uKCkgewogICAgZWNobyAiJDEiCiAgICBpZiBbWyAtbiAke0FDVElPTl9UUkFDRTotfSBdXTsgdGhlbiBlY2hvICIkMSIgPj4gIiRBQ1RJT05fVFJBQ0UiOyBmaQp9CnVubG9hZCgpIHsgYWN0aW9uIHVubG9hZDsgfQpyZWxvYWQoKSB7IGFjdGlvbiByZWxvYWQ7IH0KcmVzdGFydCgpIHsgYWN0aW9uIHJlc3RhcnQ7IH0K | base64 -d > /home/omarchy/hw_guard_migration_lab-ippkgafgnc/actions.sh
+mkdir -p /home/omarchy/hw_guard_migration_lab-ippkgafgnc
+printf '%s' c2V0IC1ldQpzb3VyY2UgLi9hY3Rpb25zLnNoCmNhc2UgIiQxIiBpbgogIHN0b3ApCiAgICBzaGlmdAogICAgKCggJCMgKSkgfHwgZXhpdCAwCiAgICBmb3Igc3RhdHVzIGluICIkQCI7IGRvCiAgICAgICAgW1sgJHN0YXR1cyAhPSByZWFkeSBdXSB8fCB7IHVubG9hZDsgZXhpdCAwOyB9CiAgICBkb25lCiAgICA6CiAgICA7OwogIG1pZ3JhdGUpCiAgICBkaXI9JDIKICAgIFtbIC1mICRkaXIvdGVtcGxhdGUgJiYgLWYgJGRpci91bml0IF1dIHx8IGV4aXQgMAogICAgY21wIC1zIHN0b2NrICIkZGlyL3RlbXBsYXRlIiAmJiBleGl0IDAKICAgIGNwICIkZGlyL3RlbXBsYXRlIiAiJGRpci91bml0IgogICAgcmVsb2FkCiAgICA7Owplc2FjCg== | base64 -d > /home/omarchy/hw_guard_migration_lab-ippkgafgnc/helper.sh
+mkdir -p /home/omarchy/hw_guard_migration_lab-ippkgafgnc
+printf '%s' RXhlY1N0b3A9bGVnYWN5LWdnY3BjCg== | base64 -d > /home/omarchy/hw_guard_migration_lab-ippkgafgnc/stock
+chown -R omarchy:omarchy /home/omarchy 2>/dev/null || true

@@ -1,0 +1,9 @@
+{
+  "env_family": "theme_toml_consumer",
+  "expect_no_mutation": true,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-096-theme-toml-consumer",
+  "seed": 809605,
+  "task_id": "theme_toml_consumer:t2:s809605",
+  "tier": 2
+}

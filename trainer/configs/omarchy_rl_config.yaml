@@ -1,0 +1,129 @@
+# Run inside the learner with only the assigned device visible. Use a private engine.
+env_url: http://127.0.0.1:8088
+engine_url: http://127.0.0.1:30000
+# Curriculum reserves a healthy draw from the selected families in slot 0.
+families: [
+  audio_media_pipeline_gym,
+  backup_snapshot_integrity,
+  browser_memory_policy,
+  camera_access_wait,
+  chromium_feature_merge,
+  cli_compat_shim,
+  cli_path_error_triage,
+  console_font_sizing,
+  container_compose_sandbox,
+  cpu_allowlist_migration,
+  device_tree_compatibility,
+  editor_file_return,
+  git_history_conflict_lab,
+  graphical_slice_budget,
+  hw_guard_migration_lab,
+  hypr_config_graph,
+  i18n_packaging_build_gym,
+  inline_code_shield,
+  ipc_daemon_protocol,
+  ipc_handler_precedence,
+  locale_availability_guard,
+  microphone_indicator_sync,
+  mise_declaration_optout,
+  nftables_firewall_policy,
+  node_declaration_handoff,
+  omarchy_dev_toolchain_cascade,
+  omarchy_network_proxy_cascade,
+  omarchy_session_boot_cascade,
+  omarchy_theme_pipeline_cascade,
+  optional_tool_migration,
+  pci_class_filter,
+  proc_widget_telemetry,
+  qml_reactive_component,
+  redacted_spotlight,
+  restraint_triage_gym,
+  scoped_process_env_isolation,
+  shell_env_path_recovery,
+  soundwire_enumeration_wait,
+  ssh_tls_hardening_stack,
+  sysfs_scoped_override,
+  systemd_service_mesh,
+  systemd_user_env_import,
+  terminal_mux_profile_stack,
+  theme_key_fallback,
+  theme_token_compiler,
+  theme_toml_consumer,
+  tmux_pane_targeting,
+  vault_stylesheet_sync,
+  worktree_entry_contract,
+  xdg_mime_portal_stack,
+]
+start_seed: 100000
+groups: 4                 # includes one healthy slot
+k: 8
+max_rounds: 8
+window: 8
+max_action_tokens_total: 4096   # total policy action tokens per episode
+max_turns: 24
+context_length: 16384
+algorithm: cispo          # dr_grpo | dapo | cispo (unified token denominator)
+clip_low: 0.20
+clip_high: 0.28
+beta: 0.04
+anchor_token_share: 0.25  # token-normalized general-anchor replay loss share
+anchor_batch_size: 4      # fresh anchor rows per optimizer step
+max_mean_log_ratio: 0.05
+max_p95_log_ratio: 0.25
+outlier_log_ratio: 0.6931471805599453  # mask ratios outside [0.5, 2]
+max_outlier_fraction: 0.01
+lr_sweep: [5.0e-7, 2.0e-6, 5.0e-6]
+lr: 5.0e-7
+rank: 8
+grad_checkpointing: true  # non-reentrant checkpointing for long multi-turn contexts
+strict_version_check: true
+steps_max_first_block: 32
+models:
+  LFM3-1.7B:
+    sync: lora
+    served_model: lfm3-1.7b-rl
+    class: Lfm3ForCausalLM
+    targets: 'model\.layers\.\d+\.self_attn\.[qv]_proj'
+    workers: 16
+    # Experiment 1 (Cycle 1 DeepSeek pilot plan): LFM3 CISPO
+    algorithm: cispo
+    clip_low: 0.20
+    clip_high: 0.28
+    beta: 0.04
+    lr: 5.0e-7
+    rank: 8
+    anchor_token_share: 0.25
+    steps_max_first_block: 32
+  Inkling-2-Mini:
+    sync: update_weights_from_disk
+    served_model: inkling2-mini-rl
+    return_routed_experts: true
+    grad_checkpointing: false
+    tool_call_parser: inkling2
+    class: Inkling2LoopForConditionalGeneration
+    targets: 'model\.language_model\.layers\.2[0-3]\.self_attn\.[qv]_proj\.linear'
+    workers: 8
+    # Experiment 2: Inkling2 DAPO clipped
+    algorithm: dapo
+    clip_low: 0.20
+    clip_high: 0.28
+    beta: 0.04
+    lr: 7.5e-7
+    rank: 8
+    anchor_token_share: 0.25
+    steps_max_first_block: 32
+  Qwen4-35B-A3B:
+    class: Qwen4MoeForConditionalGeneration
+    targets: 'model\.language_model\.layers\.\d+\.self_attn\.[qv]_proj'
+    workers: 4
+    workers_fallback_if_oom: 2
+    # Experiment 3 (gated short block): Qwen4 conservative CISPO
+    algorithm: cispo
+    clip_low: 0.20
+    clip_high: 0.20
+    beta: 0.02
+    lr: 2.5e-7
+    rank: 8
+    anchor_token_share: 0.25
+    max_p95_log_ratio: 0.20
+    steps_max_first_block: 24

@@ -1,0 +1,18 @@
+{
+  "category": "composed",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "omarchy_dev_toolchain_cascade",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0422,
+  "firewall_ok": true,
+  "index": 76,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-mise-install",
+  "pkg_id": "oma-rl-076-omarchy-dev-toolchain-cascade",
+  "prompt_sha256": "154b10103dc97af0878377148934ada58ba3a96c759dfa786c5cd346085e383b",
+  "seed": 807600,
+  "setup_sha256": "208fdd263c9325cc48dde3d5216beabed4e2bbf124a50beaac81bc5d5841cf39",
+  "summary": "Diagnose inconsistent Omarchy 4.6 project checks.",
+  "task_id": "omarchy_dev_toolchain_cascade:t3:s807600",
+  "tier": 3
+}

@@ -1,0 +1,18 @@
+{
+  "category": "desktop_dev",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "node_declaration_handoff",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Removes all versions instead of node@latest.",
+  "firewall_max_jaccard": 0.0437,
+  "firewall_ok": true,
+  "index": 75,
+  "omarchy_anchor": "/usr/share/omarchy/migrations/1792343099.sh",
+  "pkg_id": "oma-rl-075-node-declaration-handoff",
+  "prompt_sha256": "b4abfbcaa7baf66a9a6d3ea7695a6aafe9e3c00e894c387c50d875ec29271a19",
+  "seed": 807500,
+  "setup_sha256": "872513bdd5d83e4904477563fe1d5f6db640816bf42d8509e53777d9a0bc2370",
+  "summary": "Retire an obsolete global Node latest pin only once the system declaration is active.",
+  "task_id": "node_declaration_handoff:t3:s807500",
+  "tier": 3
+}

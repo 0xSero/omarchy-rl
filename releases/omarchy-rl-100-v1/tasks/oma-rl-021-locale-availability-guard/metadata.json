@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "locale_availability_guard",
+  "expect_no_mutation": false,
+  "fault_summary": "Three across \u22652 files where available. Add two available fallbacks.",
+  "firewall_max_jaccard": 0.0276,
+  "firewall_ok": true,
+  "index": 21,
+  "omarchy_anchor": "omarchy#22030",
+  "pkg_id": "oma-rl-021-locale-availability-guard",
+  "prompt_sha256": "521950d3d8690162a6e05f40c759cf6a85d61d6f24d14eecb0e5ccf333f9b737",
+  "seed": 802100,
+  "setup_sha256": "d49c342ef849772195feb4a6fa72f9b41c6e8df0cb434c82d9647c281f038b91",
+  "summary": "Resolve requested locales with UTF-8 aliases, locale.gen activation, ordered fallbacks and non-destructive locale.conf/vconsole.conf preservation.",
+  "task_id": "locale_availability_guard:t4:s802100",
+  "tier": 4
+}

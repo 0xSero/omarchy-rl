@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Medium (T2)",
+  "env_family": "sysfs_scoped_override",
+  "expect_no_mutation": false,
+  "fault_summary": "Two compatible faults. Also eligible L requires connected status or M splits directory path.",
+  "firewall_max_jaccard": 0.019,
+  "firewall_ok": true,
+  "index": 90,
+  "omarchy_anchor": "omarchy#22214",
+  "pkg_id": "oma-rl-090-sysfs-scoped-override",
+  "prompt_sha256": "0e27e969967d4713dce35e1ddb80f5383f79c45e88cf5b9c61cd58737d9014fc",
+  "seed": 809000,
+  "setup_sha256": "bf81c5a81449d2b5ab25389c7cb13aff8a14cc6a7cec53339e708650c847cbf2",
+  "summary": "Scope a GPU cursor workaround to devices with display connectors and append it idempotently.",
+  "task_id": "sysfs_scoped_override:t2:s809000",
+  "tier": 2
+}

@@ -1,0 +1,411 @@
+[
+  {
+    "repo": "omacom/omacalc",
+    "pr": 17,
+    "url": "https://github.com/omacom/omacalc/pull/17",
+    "title": "Fix blank calculator with inline theme comments",
+    "issues": [
+      {
+        "number": 12,
+        "title": "colors.toml values with a trailing comment render the whole window black",
+        "url": "https://github.com/omacom/omacalc/issues/12",
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
+      }
+    ],
+    "merged_at": "2026-10-14T09:42:56Z",
+    "merge_sha": "68302da5716da8ac7d75005187fd29a24a25e941",
+    "parent_sha": "cfa06b56e72308980b8b4b5605e01df378f54dd1",
+    "head_sha": "413a311df835cc9672e686a5b79bdb24a07230f7",
+    "commits": [
+      "d6957e8783aac681b0ff3cd6cd4e78646baa074e",
+      "a197dd8d1dfe76a9a4399f105ead1f00b2c4c826",
+      "413a311df835cc9672e686a5b79bdb24a07230f7"
+    ],
+    "touched_files": [
+      "src/backend.cpp",
+      "tests/tst_omacalc.cpp"
+    ],
+    "bug_pattern": "Inline comments obscure calculator colors while bare hex needs its leading hash.",
+    "firewall_excluded": false,
+    "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0"
+  },
+  {
+    "repo": "omacom/omarchy",
+    "pr": 22086,
+    "url": "https://github.com/omacom/omarchy/pull/22086",
+    "title": "Keep legacy Plymouth theme hooks working",
+    "issues": [
+      {
+        "number": 22018,
+        "title": "4.6 removed omarchy plymouth set, but user theme-set hooks calling it fail updates with exit 127",
+        "url": "https://github.com/omacom/omarchy/issues/22018",
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
+      }
+    ],
+    "merged_at": "2026-12-14T22:09:37Z",
+    "merge_sha": "d46da83ab609006544db5138a89f0b53a240ce66",
+    "parent_sha": "aca654492fe640cf3ec50a9f1f6973a06343c454",
+    "head_sha": "13b5619b005843d4396f07c0f0f0fd08947e73c9",
+    "commits": [
+      "13b5619b005843d4396f07c0f0f0fd08947e73c9"
+    ],
+    "touched_files": [
+      "bin/omarchy-plymouth-set",
+      "docs/boot-splash.md",
+      "test/cli"
+    ],
+    "bug_pattern": "Retired splash commands abort legacy theme hooks under errexit.",
+    "firewall_excluded": false,
+    "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0"
+  },
+  {
+    "repo": "omacom/omarchy",
+    "pr": 22135,
+    "url": "https://github.com/omacom/omarchy/pull/22135",
+    "title": "Let mise migrations succeed when mise is not installed",
+    "issues": [
+      {
+        "number": 21942,
+        "title": "Previously removing Mise breaks upgrade to 4.6.0",
+        "url": "https://github.com/omacom/omarchy/issues/21942",
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
+      }
+    ],
+    "merged_at": "2026-12-14T22:10:21Z",
+    "merge_sha": "4516a7a9ec7c9f1c2448d666dae4a22c13f1e708",
+    "parent_sha": "d46da83ab609006544db5138a89f0b53a240ce66",
+    "head_sha": "b8d4641e1f56c1c8b1cfe82c551d2fc102b3c56e",
+    "commits": [
+      "222b81136c70baf3e2d43b3faeb81a2297506cbe",
+      "b8d4641e1f56c1c8b1cfe82c551d2fc102b3c56e"
+    ],
+    "touched_files": [
+      "migrations/1795318856.sh",
+      "migrations/1795441383.sh"
+    ],
+    "bug_pattern": "An absent optional shim manager aborts mandatory package migrations.",
+    "firewall_excluded": false,
+    "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0"
+  },
+  {
+    "title": "Force Wayland for the Quickshell login screen",
+    "issues": [
+      {
+        "number": 22107,
+        "title": "4.6.0-1: greeter's Hyprland stalls during startup; desktop session runs invisibly behind the held boot-splash frame (Framework Laptop 16, AMD hybrid)",
+        "state": "CLOSED",
+        "stateReason": "COMPLETED",
+        "url": "https://github.com/omacom/omarchy/issues/22107"
+      }
+    ],
+    "merged_at": "2026-12-14T23:38:59Z",
+    "merge_sha": "41772aed3ec42a313372c39f3ab18553976427ba",
+    "parent_sha": "f513d12d183d2f3b3268cbe7ce984654205a7c99",
+    "head_sha": "81259e9843856542ee315a07ad720a6c6ee3e04b",
+    "commits": [
+      "81259e9843856542ee315a07ad720a6c6ee3e04b"
+    ],
+    "touched_files": [
+      "default/splash/greeter.lua"
+    ],
+    "repo": "omacom/omarchy",
+    "pr": 22184,
+    "url": "https://github.com/omacom/omarchy/pull/22184",
+    "bug_pattern": "The greeter inherits a global display backend incompatible with its session.",
+    "firewall_excluded": false,
+    "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0"
+  },
+  {
+    "title": "Scope the nouveau cursor workaround to GPUs with display connectors",
+    "issues": [
+      {
+        "number": 22204,
+        "title": "fix-nouveau-cursor.sh forces software cursors on hybrid laptops where nouveau drives no display",
+        "state": "CLOSED",
+        "stateReason": "COMPLETED",
+        "url": "https://github.com/omacom/omarchy/issues/22204"
+      }
+    ],
+    "merged_at": "2026-12-14T23:39:12Z",
+    "merge_sha": "666531eff684c4c6f26365c426071f60d453cb0b",
+    "parent_sha": "14fd845442b2c1b7571e2a31722aa54766af0a7c",
+    "head_sha": "f9e17903e06aabfe71bdf66e377dacc959c6051c",
+    "commits": [
+      "f9e17903e06aabfe71bdf66e377dacc959c6051c"
+    ],
+    "touched_files": [
+      "install/user/hardware/fix-nouveau-cursor.sh",
+      "test/shell.d/provision-user-test.sh"
+    ],
+    "repo": "omacom/omarchy",
+    "pr": 22214,
+    "url": "https://github.com/omacom/omarchy/pull/22214",
+    "bug_pattern": "Driver presence alone enables a cursor workaround on headless GPUs.",
+    "firewall_excluded": false,
+    "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0"
+  },
+  {
+    "title": "Set XDG_SESSION_CLASS=user for greetd sessions, as SDDM did",
+    "issues": [
+      {
+        "number": 22511,
+        "title": "4.6.0 greetd login doesn't set XDG_SESSION_CLASS, so localsearch-3 never starts (content search unavailable)",
+        "state": "CLOSED",
+        "stateReason": "COMPLETED",
+        "url": "https://github.com/omacom/omarchy/issues/22511"
+      }
+    ],
+    "merged_at": "2026-12-14T21:30:05Z",
+    "merge_sha": "40f8423a3bf1e001493885c4f89bf8db4ebbf4d2",
+    "parent_sha": "bc4e03a2b75d76dac560cf040a777e41d634ade7",
+    "head_sha": "f723538d99092b695d0dc5ecd9adb654072e4d76",
+    "commits": [
+      "f41096d20fb9a15d823af0b953effadc4265a712",
+      "3142c3dfc8a5a2d9304463c814e8c65b887a3c48",
+      "f723538d99092b695d0dc5ecd9adb654072e4d76"
+    ],
+    "touched_files": [
+      "default/splash/login-session",
+      "docs/boot-splash.md"
+    ],
+    "repo": "omacom/omarchy",
+    "pr": 22512,
+    "url": "https://github.com/omacom/omarchy/pull/22512",
+    "bug_pattern": "A stripped login variable prevents the user manager from satisfying a session condition.",
+    "firewall_excluded": false,
+    "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0"
+  },
+  {
+    "repo": "omacom/omarchy",
+    "pr": 22678,
+    "url": "https://github.com/omacom/omarchy/pull/22678",
+    "title": "Skip MT7925 Bluetooth unload after failed initialization",
+    "issues": [
+      {
+        "number": 22676,
+        "title": "omarchy-mt7925-bluetooth-shutdown.service hangs reboot/shutdown when MT7925 Bluetooth failed WMT init",
+        "url": "https://github.com/omacom/omarchy/issues/22676",
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
+      }
+    ],
+    "merged_at": "2026-12-14T23:39:16Z",
+    "merge_sha": "7c74bf74c666b9d7b8f35ee1f89394e381b014fa",
+    "parent_sha": "666531eff684c4c6f26365c426071f60d453cb0b",
+    "head_sha": "5b4a52df493cbfc2a9f764d7559af44d3ee21246",
+    "commits": [
+      "5b4a52df493cbfc2a9f764d7559af44d3ee21246"
+    ],
+    "touched_files": [
+      "bin/omarchy-hw-mt7925-bluetooth-shutdown",
+      "default/systemd/system/omarchy-mt7925-bluetooth-shutdown.service",
+      "migrations/1796852927.sh",
+      "test/shell.d/systemd-test.sh"
+    ],
+    "bug_pattern": "One initialized device masks another failed controller during shutdown.",
+    "firewall_excluded": false,
+    "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0"
+  },
+  {
+    "repo": "omacom/omasnap",
+    "pr": 47,
+    "url": "https://github.com/omacom/omasnap/pull/47",
+    "title": "Put redactions under the default annotation layer",
+    "issues": [
+      {
+        "number": 44,
+        "title": "Live redaction preview draws displaced for non-origin selections",
+        "url": "https://github.com/omacom/omasnap/issues/44",
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
+      }
+    ],
+    "merged_at": "2026-08-17T20:47:39Z",
+    "merge_sha": "f46200551c09a96189d783fdff51bdb1f6f40dd9",
+    "parent_sha": "a665e662defc0c0d3c1748c58fde0024b3210ab7",
+    "head_sha": "787e6f462ff9fee02e806a4619d3b8780395b440",
+    "commits": [
+      "787e6f462ff9fee02e806a4619d3b8780395b440"
+    ],
+    "touched_files": [
+      "src/capture.cpp",
+      "src/capture.hpp",
+      "src/editor.cpp",
+      "src/editor.hpp",
+      "tests/editor-smoke.cpp"
+    ],
+    "bug_pattern": "Spotlights sample the unredacted buffer and drawing order differs between outputs.",
+    "firewall_excluded": false,
+    "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0"
+  },
+  {
+    "repo": "omacom/omawrite",
+    "pr": 106,
+    "url": "https://github.com/omacom/omawrite/pull/106",
+    "title": "Notice a removed file coming back",
+    "issues": [
+      {
+        "number": 73,
+        "title": "\"File removed\" dialog: Reload is a dead click, and the verdict goes stale when the file comes back",
+        "url": "https://github.com/omacom/omawrite/issues/73",
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
+      }
+    ],
+    "merged_at": "2026-10-18T03:17:48Z",
+    "merge_sha": "3f8c3b6591dbb25014cccf57cb56766a18029cf7",
+    "parent_sha": "a7da0b14e501d6aab5b67258564052727ae1d1d9",
+    "head_sha": "d42b6e69824e46dba0b7513ed555ba06c15074aa",
+    "commits": [
+      "d63984612f5a173f298a04ea037b4fc6d851d090",
+      "ab1b6f3ae6438ecd2f02cff7782333e3d3889ec2",
+      "d42b6e69824e46dba0b7513ed555ba06c15074aa"
+    ],
+    "touched_files": [
+      "src/ExternalChangeDialog.qml",
+      "src/backend.cpp",
+      "src/backend.h",
+      "tests/tst_omawrite.cpp"
+    ],
+    "bug_pattern": "A file watcher leaves a stale removal dialog after replacement.",
+    "firewall_excluded": false,
+    "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0"
+  },
+  {
+    "title": "Take the name of a file that is not there yet",
+    "issues": [
+      {
+        "number": 6,
+        "title": "Bug: Opening a non-existent file from terminal forces \"Save As\" dialog on first save",
+        "state": "CLOSED",
+        "stateReason": "COMPLETED",
+        "url": "https://github.com/omacom/omawrite/issues/6"
+      }
+    ],
+    "merged_at": "2026-10-15T01:09:20Z",
+    "merge_sha": "5d48ecd425229cf3fd884f64a1609dd23da19429",
+    "parent_sha": "221545afccbd5ef108964343cfa4e9dad1947ead",
+    "head_sha": "67a42a290a4856f6dfdd8581c68d0888d194f0b5",
+    "commits": [
+      "fbcd6cdd7aa675c88def07d10331de7977b921d6",
+      "770f7144d15dbfe2aad67b8c7b480e1ae037daf2",
+      "f4be8dce9df95a3f9ba6bbcef74932d3ef4dc525",
+      "bf00e9115f999403ea044b76accbb41ef6f160ce",
+      "98f0c3fa56b205bec337d48cfa5e4288d75db02f",
+      "b0bf1cc58258fb504fe974419f726330a09c745f",
+      "df3274cc81b531e22f62bd6df73886b806eec4d8",
+      "6bc009287933d388913c0af8b2a2e8225192e0b2",
+      "e9fef6d55b52cc15220adcfa00522d1f51e44051",
+      "67a42a290a4856f6dfdd8581c68d0888d194f0b5"
+    ],
+    "touched_files": [
+      "src/backend.cpp",
+      "src/backend.h",
+      "src/main.cpp",
+      "tests/tst_omawrite.cpp"
+    ],
+    "repo": "omacom/omawrite",
+    "pr": 13,
+    "url": "https://github.com/omacom/omawrite/pull/13",
+    "bug_pattern": "Opening a missing document loses its intended first-save path.",
+    "firewall_excluded": false,
+    "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0"
+  },
+  {
+    "repo": "omacom/omawrite",
+    "pr": 34,
+    "url": "https://github.com/omacom/omawrite/pull/34",
+    "title": "Read theme colors past an inline TOML comment",
+    "issues": [
+      {
+        "number": 32,
+        "title": "Theme colors with inline TOML comments render as black text (colors.toml parser doesn't strip trailing comments)",
+        "url": "https://github.com/omacom/omawrite/issues/32",
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
+      }
+    ],
+    "merged_at": "2026-10-15T00:04:40Z",
+    "merge_sha": "67e67072632edb67795df97a1134d090cadfb389",
+    "parent_sha": "e58251b5d6123fdd9464521d256a7ac76d39d47a",
+    "head_sha": "d2add60ca69295df39fe90003c27e8d1aeab40c1",
+    "commits": [
+      "2fd7d4d516fe3d3308ef999eafe2fdf666f84b0f",
+      "d2add60ca69295df39fe90003c27e8d1aeab40c1"
+    ],
+    "touched_files": [
+      "src/backend.cpp",
+      "src/backend.h",
+      "tests/tst_omawrite.cpp"
+    ],
+    "bug_pattern": "Trailing comments invalidate quoted editor palette entries.",
+    "firewall_excluded": false,
+    "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0"
+  },
+  {
+    "repo": "omacom/omawrite",
+    "pr": 48,
+    "url": "https://github.com/omacom/omawrite/pull/48",
+    "title": "Don't apply emphasis or links inside inline code spans",
+    "issues": [
+      {
+        "number": 47,
+        "title": "Inline code spans still get emphasis applied: `The_brown_fox` renders \"brown\" italic",
+        "url": "https://github.com/omacom/omawrite/issues/47",
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
+      }
+    ],
+    "merged_at": "2026-10-14T23:45:38Z",
+    "merge_sha": "853dd87b4d9f900d185dbf7727b30a7513658ea2",
+    "parent_sha": "44e8990cf7fa01c8d8cfb534c3938558458725aa",
+    "head_sha": "57bdeba5a8e9b818d4f167abec26c2be9eb1b64c",
+    "commits": [
+      "bf0adb725a45f1980ab6da0c0ae998d7d3e2f14e",
+      "5f608212d181134573293c3a41e204304be509b2",
+      "0972a84baf3feefebf00fad9adcd15702e9c632b",
+      "57bdeba5a8e9b818d4f167abec26c2be9eb1b64c"
+    ],
+    "touched_files": [
+      "src/markdownhighlighter.cpp",
+      "tests/tst_omawrite.cpp"
+    ],
+    "bug_pattern": "Emphasis and link styling override literal inline code.",
+    "firewall_excluded": false,
+    "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0"
+  },
+  {
+    "repo": "omacom/omawrite",
+    "pr": 93,
+    "url": "https://github.com/omacom/omawrite/pull/93",
+    "title": "Draw selected text in the theme's selection foreground",
+    "issues": [
+      {
+        "number": 63,
+        "title": "Selected text is invisible when a theme's `selection` matches its `foreground` (`selection_foreground` is ignored)",
+        "url": "https://github.com/omacom/omawrite/issues/63",
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
+      }
+    ],
+    "merged_at": "2026-10-14T23:44:00Z",
+    "merge_sha": "fad6f4a496cd3ac25499944482013bb3a4b003f5",
+    "parent_sha": "7288f108e3931c7b60f39550fb40f56a3298a820",
+    "head_sha": "682e5fe78233655d7033b55dfcaadd252c6a6e87",
+    "commits": [
+      "682e5fe78233655d7033b55dfcaadd252c6a6e87"
+    ],
+    "touched_files": [
+      "src/Main.qml",
+      "src/backend.cpp",
+      "src/backend.h",
+      "tests/tst_omawrite.cpp"
+    ],
+    "bug_pattern": "Selection text ignores its own palette key and brighter fallback.",
+    "firewall_excluded": false,
+    "manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0"
+  }
+]

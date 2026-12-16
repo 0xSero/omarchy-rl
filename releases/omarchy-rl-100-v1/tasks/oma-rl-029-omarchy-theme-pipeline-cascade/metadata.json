@@ -1,0 +1,18 @@
+{
+  "category": "composed",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "omarchy_theme_pipeline_cascade",
+  "expect_no_mutation": false,
+  "fault_summary": "All four stages, one variant each.",
+  "firewall_max_jaccard": 0.0435,
+  "firewall_ok": true,
+  "index": 29,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-theme-set",
+  "pkg_id": "oma-rl-029-omarchy-theme-pipeline-cascade",
+  "prompt_sha256": "842a28539a4d9ed4287d2ca8899ea347321a2bc7034980a9a83c9a1a0ec86321",
+  "seed": 802900,
+  "setup_sha256": "05d5fbe1ac81d8dcbd5cafb1331e37da8ce5afe9a0a14dbc8fc45efb4c1870a9",
+  "summary": "Diagnose inconsistent Omarchy 4.6 theme switches.",
+  "task_id": "omarchy_theme_pipeline_cascade:t4:s802900",
+  "tier": 4
+}

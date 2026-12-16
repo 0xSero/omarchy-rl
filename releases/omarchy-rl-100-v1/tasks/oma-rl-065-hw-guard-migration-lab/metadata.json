@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Medium (T2)",
+  "env_family": "hw_guard_migration_lab",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Drop hook-file check.",
+  "firewall_max_jaccard": 0.0212,
+  "firewall_ok": true,
+  "index": 65,
+  "omarchy_anchor": "omarchy#22678",
+  "pkg_id": "oma-rl-065-hw-guard-migration-lab",
+  "prompt_sha256": "575d27db1d0aa2bc756545c7a76dcd8965387ecb70d06787250ba8811d71516d",
+  "seed": 806500,
+  "setup_sha256": "3296c0aaa41f0d20a457f3cd95c4cbf3211917f00f9c23acd99362a72dd96b0f",
+  "summary": "Check controller readiness and migrate a stock shutdown unit exactly once.",
+  "task_id": "hw_guard_migration_lab:t2:s806500",
+  "tier": 2
+}

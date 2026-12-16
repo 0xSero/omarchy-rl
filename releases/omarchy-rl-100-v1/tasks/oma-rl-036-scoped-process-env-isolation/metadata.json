@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "scoped_process_env_isolation",
+  "expect_no_mutation": false,
+  "fault_summary": "Two or three across \u22652 files where available. Four siblings.",
+  "firewall_max_jaccard": 0.0395,
+  "firewall_ok": true,
+  "index": 36,
+  "omarchy_anchor": "omarchy#22184",
+  "pkg_id": "oma-rl-036-scoped-process-env-isolation",
+  "prompt_sha256": "0c5adcb2a75169c6955b9ba11cfe96db800460898e9923c051f18c6e19cc6700",
+  "seed": 803600,
+  "setup_sha256": "61ba973b1b9c5484c858b5a4c09abdce649485f3e3eb7c59c535fa02d4a4a168",
+  "summary": "Isolate one backend override without changing sibling applications or user defaults.",
+  "task_id": "scoped_process_env_isolation:t3:s803600",
+  "tier": 3
+}

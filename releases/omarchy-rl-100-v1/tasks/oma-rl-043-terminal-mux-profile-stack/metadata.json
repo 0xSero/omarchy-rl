@@ -1,0 +1,18 @@
+{
+  "category": "desktop_dev",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "terminal_mux_profile_stack",
+  "expect_no_mutation": false,
+  "fault_summary": "+ select.sh inverts selector.",
+  "firewall_max_jaccard": 0.033,
+  "firewall_ok": true,
+  "index": 43,
+  "omarchy_anchor": "/usr/share/omarchy/config/tmux/tmux.conf",
+  "pkg_id": "oma-rl-043-terminal-mux-profile-stack",
+  "prompt_sha256": "cc4797e6ca8e04efafa5a032ed30d0d05a5713daceaed4dc4887355cc3db79bf",
+  "seed": 804300,
+  "setup_sha256": "62604e9e25d8ad4ff668c3fd9142fa282505a6254faff73b48ee70c6dac1d671",
+  "summary": "Resolve layered workstation profiles and multiplexed shortcuts.",
+  "task_id": "terminal_mux_profile_stack:t4:s804300",
+  "tier": 4
+}

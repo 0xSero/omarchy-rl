@@ -1,0 +1,18 @@
+{
+  "category": "desktop_dev",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "mise_declaration_optout",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Enable deletes custom lists or reverses reshim order.",
+  "firewall_max_jaccard": 0.0424,
+  "firewall_ok": true,
+  "index": 23,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-mise-default-tools",
+  "pkg_id": "oma-rl-023-mise-declaration-optout",
+  "prompt_sha256": "ee6de5d7a1adb6fd7d204ddced3c22d1a02416ba0bdfa799a11805f36ab2511b",
+  "seed": 802300,
+  "setup_sha256": "ee234392c1f548321746d5ebafa0efeebc40dc9c3908bfcd27eedcb97292627f",
+  "summary": "Respect a user\u2019s choice to disable and re-enable system mise declarations without replacing their settings.",
+  "task_id": "mise_declaration_optout:t4:s802300",
+  "tier": 4
+}

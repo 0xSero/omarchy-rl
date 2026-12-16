@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "editor_file_return",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Process sibling paths.",
+  "firewall_max_jaccard": 0.0383,
+  "firewall_ok": true,
+  "index": 62,
+  "omarchy_anchor": "omawrite#106",
+  "pkg_id": "oma-rl-062-editor-file-return",
+  "prompt_sha256": "4eb71bbe390852e87896f217484e59042a85fcf95c7fbc36b9c8cc966159aee6",
+  "seed": 806200,
+  "setup_sha256": "df92f33d3948954287362a4294c567aa14f82e11463f47a2aee54829332333b6",
+  "summary": "Recover editor reload state after unlink and recreation.",
+  "task_id": "editor_file_return:t3:s806200",
+  "tier": 3
+}

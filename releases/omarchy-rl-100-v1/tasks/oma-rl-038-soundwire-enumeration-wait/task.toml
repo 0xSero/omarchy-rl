@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-038-soundwire-enumeration-wait"
+description = "Bound WirePlumber startup delay while several SoundWire peripherals finish enumeration."
+
+[metadata]
+task_id = "soundwire_enumeration_wait:t3:s803800"
+family = "soundwire_enumeration_wait"
+category = "sysops"
+difficulty_tier = "T3"
+difficulty_label = "Hard (T3)"
+expect_no_mutation = false
+seed = 803800
+horizon_turns = 24
+omarchy_anchor = "/usr/share/omarchy/bin/omarchy-hw-wait-soundwire + /usr/share/omarchy/default/systemd/user/wireplumber.service.d/20-omarchy-soundwire.conf"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

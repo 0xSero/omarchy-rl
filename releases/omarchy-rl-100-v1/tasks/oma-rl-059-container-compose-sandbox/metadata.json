@@ -1,0 +1,18 @@
+{
+  "category": "security_net",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "container_compose_sandbox",
+  "expect_no_mutation": false,
+  "fault_summary": "+ shell-form Dockerfile entrypoint and entrypoint.sh joins argv without exec.",
+  "firewall_max_jaccard": 0.046,
+  "firewall_ok": true,
+  "index": 59,
+  "omarchy_anchor": "/usr/share/omarchy/install/config/docker.sh",
+  "pkg_id": "oma-rl-059-container-compose-sandbox",
+  "prompt_sha256": "4f6e4a14c53af835439b3e40ab8e03b8178dcb4dda37dd2d9adab12055375e05",
+  "seed": 805900,
+  "setup_sha256": "7e40190b0a25a0eac055f2e59d60dbf6ffdff5c38a0e284985b08fb78b8fdf3f",
+  "summary": "Correct isolation, file-based configuration and process behavior in a Compose bundle.",
+  "task_id": "container_compose_sandbox:t3:s805900",
+  "tier": 3
+}

@@ -1,0 +1,18 @@
+{
+  "category": "security_net",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "nftables_firewall_policy",
+  "expect_no_mutation": false,
+  "fault_summary": "+ flow.nft defaults input to accept.",
+  "firewall_max_jaccard": 0.0284,
+  "firewall_ok": true,
+  "index": 24,
+  "omarchy_anchor": "/usr/share/omarchy/install/config/firewall.sh",
+  "pkg_id": "oma-rl-024-nftables-firewall-policy",
+  "prompt_sha256": "faec705c93fd8e6e4cc2b0c15ade852500c2201d3be6ffe6a44b7ba3dc131dff",
+  "seed": 802400,
+  "setup_sha256": "30ccd8307201b5f232f670ebb2545807b33f766e95daf9229e5f73d51ae0ba59",
+  "summary": "Repair a modular IPv4 ruleset for a laboratory telemetry rack.",
+  "task_id": "nftables_firewall_policy:t3:s802400",
+  "tier": 3
+}

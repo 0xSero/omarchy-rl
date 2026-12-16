@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-010-cpu-allowlist-migration"
+description = "Match every CPU block against an allowlist and maintain one managed profile line without disturbing unknown hosts or user overrides."
+
+[metadata]
+task_id = "cpu_allowlist_migration:t3:s801000"
+family = "cpu_allowlist_migration"
+category = "github_prs"
+difficulty_tier = "T3"
+difficulty_label = "Hard (T3)"
+expect_no_mutation = false
+seed = 801000
+horizon_turns = 24
+omarchy_anchor = "omarchy#23152"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

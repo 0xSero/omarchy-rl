@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/rl-net/nft_flhhafkdfh/conf.d
+printf '%s' Y2hhaW4gZGVza19mbGhoYWZrZGZoIHsKICAgIGlpZm5hbWUgImxvIiBjb3VudGVyIGFjY2VwdCBjb21tZW50ICJvcGVyYXRvciBmbGhoYWZrZGZoIgp9Cg== | base64 -d > /home/omarchy/rl-net/nft_flhhafkdfh/conf.d/desk.nft
+mkdir -p /home/omarchy/rl-net/nft_flhhafkdfh/conf.d
+printf '%s' Y2hhaW4gYXJyaXZlX2ZsaGhhZmtkZmggewogICAgdHlwZSBmaWx0ZXIgaG9vayBpbnB1dCBwcmlvcml0eSBmaWx0ZXI7IHBvbGljeSBkcm9wOwogICAgY3Qgc3RhdGUgZXN0YWJsaXNoZWQscmVsYXRlZCBhY2NlcHQKICAgIHRjcCBkcG9ydCBAZmVlZHNfZmxoaGFma2RmaCBkcm9wCiAgICB0Y3AgZHBvcnQgQGZlZWRzX2ZsaGhhZmtkZmggbGltaXQgcmF0ZSAzNC9zZWNvbmQgYWNjZXB0CiAgICAjIERlc2sgcmVzZXJ2YXRpb24gZmxoaGFma2RmaAogICAganVtcCBkZXNrX2ZsaGhhZmtkZmgKfQpjaGFpbiBkZXBhcnRfZmxoaGFma2RmaCB7CiAgICB0eXBlIGZpbHRlciBob29rIG91dHB1dCBwcmlvcml0eSBmaWx0ZXI7IHBvbGljeSBkcm9wOwogICAgY3Qgc3RhdGUgZXN0YWJsaXNoZWQscmVsYXRlZCBhY2NlcHQKICAgIHVkcCBkcG9ydCA0MzUzMiBhY2NlcHQKfQpjaGFpbiBzdGFtcF9mbGhoYWZrZGZoIHsKICAgIHR5cGUgbmF0IGhvb2sgcG9zdHJvdXRpbmcgcHJpb3JpdHkgc3JjbmF0OyBwb2xpY3kgYWNjZXB0OwogICAgaXAgc2FkZHIgMTkyLjAuMi44NCBtYXNxdWVyYWRlCn0K | base64 -d > /home/omarchy/rl-net/nft_flhhafkdfh/conf.d/flow.nft
+mkdir -p /home/omarchy/rl-net/nft_flhhafkdfh/conf.d
+printf '%s' c2V0IGZlZWRzX2ZsaGhhZmtkZmggeyB0eXBlIGlwdjRfYWRkcjsgZWxlbWVudHMgPSB7IDEwMjY3LCAyNDY3MCwgMjczMTAgfTsgfQo= | base64 -d > /home/omarchy/rl-net/nft_flhhafkdfh/conf.d/ports.nft
+mkdir -p /home/omarchy/rl-net/nft_flhhafkdfh
+printf '%s' dGFibGUgaXAgcmFja19mbGhoYWZrZGZoIHsKICAgIGluY2x1ZGUgIi9ob21lL29tYXJjaHkvcmwtbmV0L25mdF9mbGhoYWZrZGZoL2NvbmYuZC9wb3J0cy5uZnQiCiAgICBpbmNsdWRlICIvaG9tZS9vbWFyY2h5L3JsLW5ldC9uZnRfZmxoaGFma2RmaC9jb25mLmQvZmxvdy5uZnQiCiAgICBpbmNsdWRlICIvaG9tZS9vbWFyY2h5L3JsLW5ldC9uZnRfZmxoaGFma2RmaC9jb25mLmQvZGVzay5uZnQiCn0K | base64 -d > /home/omarchy/rl-net/nft_flhhafkdfh/main.nft
+
+# Environment fixture initialization
+set -euo pipefail
+cd /home/omarchy/rl-net/nft_flhhafkdfh
+chown -R omarchy:omarchy /home/omarchy 2>/dev/null || true

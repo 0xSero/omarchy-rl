@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-012-editor-file-return"
+description = "Recover editor reload state after unlink and recreation."
+
+[metadata]
+task_id = "editor_file_return:t3:s801200"
+family = "editor_file_return"
+category = "github_prs"
+difficulty_tier = "T3"
+difficulty_label = "Hard (T3)"
+expect_no_mutation = false
+seed = 801200
+horizon_turns = 24
+omarchy_anchor = "omawrite#106"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

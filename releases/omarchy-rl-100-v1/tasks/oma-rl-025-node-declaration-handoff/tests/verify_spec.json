@@ -1,0 +1,9 @@
+{
+  "env_family": "node_declaration_handoff",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-025-node-declaration-handoff",
+  "seed": 802500,
+  "task_id": "node_declaration_handoff:t4:s802500",
+  "tier": 4
+}

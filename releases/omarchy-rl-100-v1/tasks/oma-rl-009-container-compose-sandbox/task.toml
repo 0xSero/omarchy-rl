@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-009-container-compose-sandbox"
+description = "Correct isolation, file-based configuration and process behavior in a Compose bundle."
+
+[metadata]
+task_id = "container_compose_sandbox:t4:s800900"
+family = "container_compose_sandbox"
+category = "security_net"
+difficulty_tier = "T4"
+difficulty_label = "Ultra-Hard (T4)"
+expect_no_mutation = false
+seed = 800900
+horizon_turns = 24
+omarchy_anchor = "/usr/share/omarchy/install/config/docker.sh"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

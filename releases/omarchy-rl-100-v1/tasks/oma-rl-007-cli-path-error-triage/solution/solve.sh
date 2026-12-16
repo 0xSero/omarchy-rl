@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/editor-bridge-lacdjmehbi
+printf '%s' IyEvYmluL2Jhc2gKc2V0IC1ldQpzb3VyY2UgIiQoZGlybmFtZSAiJDAiKS9saWIvY2hlY2suc2giCnBhdGg9JDIKY2hlY2tfcGF0aCAiJHBhdGgiCmNhc2UgJDEgaW4KICBvcGVuKSBwcmludGYgJyVzXG4nICIkcGF0aCIgOzsKICBzYXZlKSBta2RpciAtcCAtLSAiJChkaXJuYW1lIC0tICIkcGF0aCIpIgogICAgICAgIGNhdCA+ICIkcGF0aCIgOzsKICAqKSBleGl0IDEgOzsKZXNhYwo= | base64 -d > /home/omarchy/editor-bridge-lacdjmehbi/edit.sh
+mkdir -p /home/omarchy/editor-bridge-lacdjmehbi/lib
+printf '%s' Y2hlY2tfcGF0aCgpIHsKICBsb2NhbCBwPSQxCiAgaWYgW1sgLWQgJHAgXV07IHRoZW4KICAgIGVjaG8gImRpcmVjdG9yeTogJHAiID4mMgogICAgZXhpdCAzCiAgZWxpZiBbWyAtTCAkcCAmJiAhIC1lICRwIF1dIHx8IFtbIC1lICRwICYmICEgLXIgJHAgXV07IHRoZW4KICAgIGVjaG8gInVucmVhZGFibGU6ICRwIiA+JjIKICAgIGV4aXQgMgogIGZpCn0K | base64 -d > /home/omarchy/editor-bridge-lacdjmehbi/lib/check.sh

@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "camera_access_wait",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Accepts read or write alone.",
+  "firewall_max_jaccard": 0.0421,
+  "firewall_ok": true,
+  "index": 54,
+  "omarchy_anchor": "/usr/share/omarchy/bin/omarchy-hw-wait-camera-access + /usr/share/omarchy/default/systemd/user/wireplumber.service.d/10-omarchy-camera-access.conf",
+  "pkg_id": "oma-rl-054-camera-access-wait",
+  "prompt_sha256": "2dc0ca81429e9dc57da28274502ac1b3b5bbd84305ca9e84cab6533d7bdaa83f",
+  "seed": 805402,
+  "setup_sha256": "82cdf3454471ecf04fa4a381056b470869399f813144e350b473d5f4b9f4251f",
+  "summary": "Gate the camera pre-start delay on platform, media tags and actual read/write readiness.",
+  "task_id": "camera_access_wait:t3:s805402",
+  "tier": 3
+}

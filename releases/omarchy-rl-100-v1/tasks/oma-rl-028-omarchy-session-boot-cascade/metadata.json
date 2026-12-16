@@ -1,0 +1,18 @@
+{
+  "category": "composed",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "omarchy_session_boot_cascade",
+  "expect_no_mutation": false,
+  "fault_summary": "Three distinct stages, one variant each.",
+  "firewall_max_jaccard": 0.0363,
+  "firewall_ok": true,
+  "index": 28,
+  "omarchy_anchor": "/usr/share/omarchy/default/hypr/autostart.lua",
+  "pkg_id": "oma-rl-028-omarchy-session-boot-cascade",
+  "prompt_sha256": "935641403b71856102b86e122fd13b9f09c21283eb80534354ab4648718a550b",
+  "seed": 802800,
+  "setup_sha256": "95eb45ee6b78c14970ad00583961891ea2cec0c764bf1f13f09ac70b21cb408b",
+  "summary": "Diagnose incomplete Omarchy 4.6 desktop startup.",
+  "task_id": "omarchy_session_boot_cascade:t3:s802800",
+  "tier": 3
+}

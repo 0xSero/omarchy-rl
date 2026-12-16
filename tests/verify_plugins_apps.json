@@ -1,0 +1,2529 @@
+{
+  "host": "redacted",
+  "image": "omarchy-sandbox:4.6",
+  "digest": "sha256:984411c53422a114b3694acfc1bd35b9d8f91a2d638e627ee1fc98333e7b335c",
+  "flags": [
+    "docker",
+    "run",
+    "--rm",
+    "--network=none",
+    "--runtime=runc",
+    "--cpus=1",
+    "--memory=512m",
+    "--pids-limit=128",
+    "--label",
+    "gym.plugins=551e7085716c4812bc8720732bbb92c1",
+    "--user",
+    "omarchy",
+    "-i",
+    "--entrypoint",
+    "timeout",
+    "omarchy-sandbox:4.6"
+  ],
+  "results": [
+    {
+      "task_id": "qml_reactive_component:t1:s12021",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 113, in <module>\n    assert proc.returncode == 73, (proc.returncode, proc.stderr[-500:])\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (25, b'')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.27281733276322484,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "155b7c2e5640c39a2b1bebd938135f54e3a2b6f0e6727f0df4ef413d0d82c8f0",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t1:s12021",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 113, in <module>\n    assert proc.returncode == 73, (proc.returncode, proc.stderr[-500:])\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (15, b'')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.30341458274051547,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "155b7c2e5640c39a2b1bebd938135f54e3a2b6f0e6727f0df4ef413d0d82c8f0",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t1:s12021",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.5108572500757873,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "155b7c2e5640c39a2b1bebd938135f54e3a2b6f0e6727f0df4ef413d0d82c8f0",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t1:s12020",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.44001550041139126,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "03d6a5fd03326d5b20a4f8559e626c8ac5e23cc45caf4e8bf386d20339606d0c",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t1:s12020",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.44552508275955915,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "03d6a5fd03326d5b20a4f8559e626c8ac5e23cc45caf4e8bf386d20339606d0c",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t2:s12041",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 113, in <module>\n    assert proc.returncode == 73, (proc.returncode, proc.stderr[-500:])\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (-6, b'')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.43132333317771554,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "987b214faca738d0235e0fd13d57b8c8aec5b651fbfd5a8182f91f2807bf3d62",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t2:s12041",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 113, in <module>\n    assert proc.returncode == 73, (proc.returncode, proc.stderr[-500:])\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (15, b'')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2580162500962615,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "987b214faca738d0235e0fd13d57b8c8aec5b651fbfd5a8182f91f2807bf3d62",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t2:s12041",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.43866629200056195,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "987b214faca738d0235e0fd13d57b8c8aec5b651fbfd5a8182f91f2807bf3d62",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t2:s12040",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.49036333290860057,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "96d5ec1049defd4c5e1618b9e9973e220a4ae772a90858f95474c3c007e93ce6",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t2:s12040",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.4557324997149408,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "96d5ec1049defd4c5e1618b9e9973e220a4ae772a90858f95474c3c007e93ce6",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t3:s12061",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 113, in <module>\n    assert proc.returncode == 73, (proc.returncode, proc.stderr[-500:])\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (-6, b'')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.41777650034055114,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "cf8e6c59338165ee93a3e6698ef72930cc09d3e3afdd68ecc0d2a902624329f7",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t3:s12061",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 113, in <module>\n    assert proc.returncode == 73, (proc.returncode, proc.stderr[-500:])\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (15, b'')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2549295420758426,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "cf8e6c59338165ee93a3e6698ef72930cc09d3e3afdd68ecc0d2a902624329f7",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t3:s12061",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.45253841718658805,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "cf8e6c59338165ee93a3e6698ef72930cc09d3e3afdd68ecc0d2a902624329f7",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t3:s12060",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.40481895906850696,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "77f8f6e009b572ad2861014049f0d0c5f76f9a8a57abbb4b33dbbc285b6b9155",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t3:s12060",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.42744891671463847,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "77f8f6e009b572ad2861014049f0d0c5f76f9a8a57abbb4b33dbbc285b6b9155",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 58, in <module>\n    assert json.dumps(manifest[key], sort_keys=True) == json.dumps(value, sort_keys=True), key\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: entryPoints\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2164617502130568,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "a705a5f32584f60d79e31d01c5ed724f191f12ec8de06389978c2331756eac27",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 113, in <module>\n    assert proc.returncode == 73, (proc.returncode, proc.stderr[-500:])\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (15, b'')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2632182501256466,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "a705a5f32584f60d79e31d01c5ed724f191f12ec8de06389978c2331756eac27",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t4:s12081",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.44049133406952024,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "a705a5f32584f60d79e31d01c5ed724f191f12ec8de06389978c2331756eac27",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 113, in <module>\n    assert proc.returncode == 73, (proc.returncode, proc.stderr[-500:])\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (-6, b'')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.42087658401578665,
+      "control": "isolated_Sampler.qml_6",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "a705a5f32584f60d79e31d01c5ed724f191f12ec8de06389978c2331756eac27",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 113, in <module>\n    assert proc.returncode == 73, (proc.returncode, proc.stderr[-500:])\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (-6, b'')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.4249376659281552,
+      "control": "isolated_Stream.js_5",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "a705a5f32584f60d79e31d01c5ed724f191f12ec8de06389978c2331756eac27",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 113, in <module>\n    assert proc.returncode == 73, (proc.returncode, proc.stderr[-500:])\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (36, b'')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.26450729090720415,
+      "control": "isolated_Stream.js_11",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "a705a5f32584f60d79e31d01c5ed724f191f12ec8de06389978c2331756eac27",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 58, in <module>\n    assert json.dumps(manifest[key], sort_keys=True) == json.dumps(value, sort_keys=True), key\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: entryPoints\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.21979420818388462,
+      "control": "isolated_manifest.json_10",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "a705a5f32584f60d79e31d01c5ed724f191f12ec8de06389978c2331756eac27",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t4:s12080",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.45648279087617993,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "ba59471051ac04cd7d4b70fc5c5f8c848954986bb82dc480c84198875313a89d",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t4:s12080",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.46089320816099644,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "ba59471051ac04cd7d4b70fc5c5f8c848954986bb82dc480c84198875313a89d",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t4:s12080",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.4656118326820433,
+      "control": "reverted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "ba59471051ac04cd7d4b70fc5c5f8c848954986bb82dc480c84198875313a89d",
+      "matched": true
+    },
+    {
+      "task_id": "qml_reactive_component:t4:s12080",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.46294754184782505,
+      "control": "scratch_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "ba59471051ac04cd7d4b70fc5c5f8c848954986bb82dc480c84198875313a89d",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t1:s12021",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 91, in <module>\n    assert not file.is_symlink() and file.read_bytes() == expected.encode(), (command,name)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('aurora-79068', 'panel.css')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.3161398330703378,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "e67daea3070f93ae98b8df93cdf0be851a0749cb4eb46085a29b33b4d1279400",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t1:s12021",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 79, in <module>\n    assert events == [0x80], (\"current must be renamed into place\", events)\n           ^^^^^^^^^^^^^^^^\nAssertionError: ('current must be renamed into place', [512, 128])\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.3288673749193549,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "e67daea3070f93ae98b8df93cdf0be851a0749cb4eb46085a29b33b4d1279400",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t1:s12021",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.34419712517410517,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "e67daea3070f93ae98b8df93cdf0be851a0749cb4eb46085a29b33b4d1279400",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t1:s12020",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.34588137501850724,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "9cbfd31dc740457d7097d73d08e08fe4b6aa341005da2a9aa6a98978eb0c3d5f",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t1:s12020",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.321922916918993,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "9cbfd31dc740457d7097d73d08e08fe4b6aa341005da2a9aa6a98978eb0c3d5f",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t2:s12041",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 91, in <module>\n    assert not file.is_symlink() and file.read_bytes() == expected.encode(), (command,name)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('lichen-02351', 'panel.css')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.26352237490937114,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "f2a2063c3bc5761ec9766106d6ea39323e8175c1edf179a792b9a094ada3434f",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t2:s12041",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 79, in <module>\n    assert events == [0x80], (\"current must be renamed into place\", events)\n           ^^^^^^^^^^^^^^^^\nAssertionError: ('current must be renamed into place', [512, 128])\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.3365153749473393,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "f2a2063c3bc5761ec9766106d6ea39323e8175c1edf179a792b9a094ada3434f",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t2:s12041",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.32331283390522003,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "f2a2063c3bc5761ec9766106d6ea39323e8175c1edf179a792b9a094ada3434f",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t2:s12040",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.3777981670573354,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "5f32c6a66a8a470b63e77f6443004a4c6924f47249b0f7daee44f7ade4530e48",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t2:s12040",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.3226867918856442,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "5f32c6a66a8a470b63e77f6443004a4c6924f47249b0f7daee44f7ade4530e48",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t3:s12061",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 81, in <module>\n    assert (project/\"reload.log\").read_text().splitlines() == history, \"reload order\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: reload order\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2650201250799,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "6859b2963ea2602b0a44bd67a8fee1aaee3f3da86e429cd831d578658c423d91",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t3:s12061",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 79, in <module>\n    assert events == [0x80], (\"current must be renamed into place\", events)\n           ^^^^^^^^^^^^^^^^\nAssertionError: ('current must be renamed into place', [512, 128])\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.33441458316519856,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "6859b2963ea2602b0a44bd67a8fee1aaee3f3da86e429cd831d578658c423d91",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t3:s12061",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.3251909161917865,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "6859b2963ea2602b0a44bd67a8fee1aaee3f3da86e429cd831d578658c423d91",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t3:s12060",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.32264025043696165,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "ebe0e78e82c497fe48799c8ce50aa1b91a3acb12ff120f0aef8b00f4229ceca2",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t3:s12060",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.31351662473753095,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "ebe0e78e82c497fe48799c8ce50aa1b91a3acb12ff120f0aef8b00f4229ceca2",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 91, in <module>\n    assert not file.is_symlink() and file.read_bytes() == expected.encode(), (command,name)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('glacier-dcfdc', 'terminal.toml')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.258716540876776,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "dd283c88e54af6a47333c102def773a204f8cb489a8c3c4c71f4f0d004e366fd",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 79, in <module>\n    assert events == [0x80], (\"current must be renamed into place\", events)\n           ^^^^^^^^^^^^^^^^\nAssertionError: ('current must be renamed into place', [512, 128])\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.3320458750240505,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "dd283c88e54af6a47333c102def773a204f8cb489a8c3c4c71f4f0d004e366fd",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t4:s12081",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.33417416643351316,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "dd283c88e54af6a47333c102def773a204f8cb489a8c3c4c71f4f0d004e366fd",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 91, in <module>\n    assert not file.is_symlink() and file.read_bytes() == expected.encode(), (command,name)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('glacier-dcfdc', 'panel.css')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.28102633263915777,
+      "control": "isolated_compile.py_20",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "dd283c88e54af6a47333c102def773a204f8cb489a8c3c4c71f4f0d004e366fd",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 91, in <module>\n    assert not file.is_symlink() and file.read_bytes() == expected.encode(), (command,name)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('clay-238da', 'panel.css')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.3018224579282105,
+      "control": "isolated_compile.py_22",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "dd283c88e54af6a47333c102def773a204f8cb489a8c3c4c71f4f0d004e366fd",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 91, in <module>\n    assert not file.is_symlink() and file.read_bytes() == expected.encode(), (command,name)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('glacier-dcfdc', 'terminal.toml')\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.26696712523698807,
+      "control": "isolated_compile.py_24",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "dd283c88e54af6a47333c102def773a204f8cb489a8c3c4c71f4f0d004e366fd",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 79, in <module>\n    assert events == [0x80], (\"current must be renamed into place\", events)\n           ^^^^^^^^^^^^^^^^\nAssertionError: ('current must be renamed into place', [512, 128])\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.3411416672170162,
+      "control": "isolated_compile.py_34",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "dd283c88e54af6a47333c102def773a204f8cb489a8c3c4c71f4f0d004e366fd",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t4:s12080",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.31836379086598754,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "bf51d95d686cf69805a6d1d969cd1bbfce7568c58683b5dbe8211fe79786c213",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t4:s12080",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.3423203332349658,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "bf51d95d686cf69805a6d1d969cd1bbfce7568c58683b5dbe8211fe79786c213",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t4:s12080",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.35472629126161337,
+      "control": "reverted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "bf51d95d686cf69805a6d1d969cd1bbfce7568c58683b5dbe8211fe79786c213",
+      "matched": true
+    },
+    {
+      "task_id": "theme_token_compiler:t4:s12080",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.3188238339498639,
+      "control": "scratch_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "bf51d95d686cf69805a6d1d969cd1bbfce7568c58683b5dbe8211fe79786c213",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t1:s12021",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 90, in <module>\n    assert stat.S_IMODE(address.stat().st_mode) == 0o600, \"socket mode\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: socket mode\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2693172497674823,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "a2f8d1e7f3a1591f199933d5019eb4de8162340a751774ee65b4c8e5c360bc07",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t1:s12021",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 137, in <module>\n    peer.sendall(data[3:])\n    ~~~~~~~~~~~~^^^^^^^^^^\nBrokenPipeError: [Errno 32] Broken pipe\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.9201595420017838,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "a2f8d1e7f3a1591f199933d5019eb4de8162340a751774ee65b4c8e5c360bc07",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t1:s12021",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 1.6698859580792487,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "a2f8d1e7f3a1591f199933d5019eb4de8162340a751774ee65b4c8e5c360bc07",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t1:s12020",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 1.4757552077062428,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "347c807cda572469a3dd94dd3dd46fc5420d010572953f27de2d1bf953829386",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t1:s12020",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 1.4297267091460526,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "347c807cda572469a3dd94dd3dd46fc5420d010572953f27de2d1bf953829386",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t2:s12041",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 90, in <module>\n    assert stat.S_IMODE(address.stat().st_mode) == 0o600, \"socket mode\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: socket mode\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2861970830708742,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "d4dddc68196d3e38383d66abfdddbde78ad2c28c2477789f732c1b669d4424be",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t2:s12041",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 137, in <module>\n    peer.sendall(data[3:])\n    ~~~~~~~~~~~~^^^^^^^^^^\nBrokenPipeError: [Errno 32] Broken pipe\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.9939846247434616,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "d4dddc68196d3e38383d66abfdddbde78ad2c28c2477789f732c1b669d4424be",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t2:s12041",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 1.4823034168221056,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "d4dddc68196d3e38383d66abfdddbde78ad2c28c2477789f732c1b669d4424be",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t2:s12040",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 1.6947633340023458,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "5e4864fe5f836320bb1ae83fbe6e0ba8654e10a92130bb217d71f9af11c1c01b",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t2:s12040",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 1.7305714581161737,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "5e4864fe5f836320bb1ae83fbe6e0ba8654e10a92130bb217d71f9af11c1c01b",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t3:s12061",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 90, in <module>\n    assert stat.S_IMODE(address.stat().st_mode) == 0o600, \"socket mode\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: socket mode\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.29809699999168515,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "05214fdaa64873a2c4a7b73ccc6349c38fa43a62fd66637889223b4f8f83e65e",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t3:s12061",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 137, in <module>\n    peer.sendall(data[3:])\n    ~~~~~~~~~~~~^^^^^^^^^^\nBrokenPipeError: [Errno 32] Broken pipe\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 1.0273707499727607,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "05214fdaa64873a2c4a7b73ccc6349c38fa43a62fd66637889223b4f8f83e65e",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t3:s12061",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 1.8026226251386106,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "05214fdaa64873a2c4a7b73ccc6349c38fa43a62fd66637889223b4f8f83e65e",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t3:s12060",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 1.593424916267395,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "09cc0cad581f08094b466958473f3ee1527ad149cfd0ddd4d46709fcfe8a282b",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t3:s12060",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 1.5741267087869346,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "09cc0cad581f08094b466958473f3ee1527ad149cfd0ddd4d46709fcfe8a282b",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 90, in <module>\n    assert stat.S_IMODE(address.stat().st_mode) == 0o600, \"socket mode\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: socket mode\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2714046658948064,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "d225c0ce7883408c1b34a9399e3a49a6402549dbd9d4658fbc1d980ff6b019de",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 137, in <module>\n    peer.sendall(data[3:])\n    ~~~~~~~~~~~~^^^^^^^^^^\nBrokenPipeError: [Errno 32] Broken pipe\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 1.0495544169098139,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "d225c0ce7883408c1b34a9399e3a49a6402549dbd9d4658fbc1d980ff6b019de",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t4:s12081",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 1.8260133750736713,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "d225c0ce7883408c1b34a9399e3a49a6402549dbd9d4658fbc1d980ff6b019de",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 100, in <module>\n    peer.sendall(frame[i:] + b\"{bad}\\n\" + json.dumps({\"op\": read}).encode() + b\"\\n\")\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nBrokenPipeError: [Errno 32] Broken pipe\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.3908058749511838,
+      "control": "isolated_daemon.py_13",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "d225c0ce7883408c1b34a9399e3a49a6402549dbd9d4658fbc1d980ff6b019de",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 106, in <module>\n    assert sorted(results, key=lambda x:x[cfg[\"key\"]]) == [success(k) for k in range(3,n+3)]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.7071124590002,
+      "control": "isolated_daemon.py_20",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "d225c0ce7883408c1b34a9399e3a49a6402549dbd9d4658fbc1d980ff6b019de",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 84, in <module>\n    assert daemon.poll() is None and time.monotonic() < deadline, \"startup or stale socket\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: startup or stale socket\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.7692603748291731,
+      "control": "isolated_daemon.py_35",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "d225c0ce7883408c1b34a9399e3a49a6402549dbd9d4658fbc1d980ff6b019de",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 90, in <module>\n    assert stat.S_IMODE(address.stat().st_mode) == 0o600, \"socket mode\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: socket mode\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2689977092668414,
+      "control": "isolated_daemon.py_41",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "d225c0ce7883408c1b34a9399e3a49a6402549dbd9d4658fbc1d980ff6b019de",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t4:s12080",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 1.5304284999147058,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": null,
+      "task_sha256": "4e6d83033298992cef3f67d1fd8983d823da032b7663e6c7cbf6bbe8055596ee",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t4:s12080",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 1.5216777920722961,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "4e6d83033298992cef3f67d1fd8983d823da032b7663e6c7cbf6bbe8055596ee",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t4:s12080",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 1.4986489582806826,
+      "control": "reverted_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "4e6d83033298992cef3f67d1fd8983d823da032b7663e6c7cbf6bbe8055596ee",
+      "matched": true
+    },
+    {
+      "task_id": "ipc_daemon_protocol:t4:s12080",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 1.5420574168674648,
+      "control": "scratch_edit",
+      "expected": 0,
+      "archetype": null,
+      "task_sha256": "4e6d83033298992cef3f67d1fd8983d823da032b7663e6c7cbf6bbe8055596ee",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t1:s12020",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 59, in <module>\n    assert hashlib.sha256(state_json.encode()).hexdigest() == params[\"expected_hash\"], \"live route\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: live route\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.24047250021249056,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": "D",
+      "task_sha256": "528ce0d2272392cee34c4fc56d97bbcd12faa118e92fafce063478fea1611fba",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t1:s12020",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 62, in <module>\n    assert b\"\".join(lines[1:]) == params[\"custom\"].encode(), \"customizations changed\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: customizations changed\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.23752237483859062,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": "D",
+      "task_sha256": "528ce0d2272392cee34c4fc56d97bbcd12faa118e92fafce063478fea1611fba",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t1:s12020",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2334500839933753,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": "D",
+      "task_sha256": "528ce0d2272392cee34c4fc56d97bbcd12faa118e92fafce063478fea1611fba",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t1:s12021",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true,
+        "answer": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.22737616579979658,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": "B",
+      "task_sha256": "774a63e46cfe3aad31ae2cfa4c8d8ed3c057c8c433c43aeee0437c27f5753d4a",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t1:s12021",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true,
+        "answer": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.23410799959674478,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": "B",
+      "task_sha256": "774a63e46cfe3aad31ae2cfa4c8d8ed3c057c8c433c43aeee0437c27f5753d4a",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t1:s12021",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true,
+        "answer": false
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.22672245791181922,
+      "control": "wrong_answer",
+      "expected": 0,
+      "archetype": "B",
+      "task_sha256": "774a63e46cfe3aad31ae2cfa4c8d8ed3c057c8c433c43aeee0437c27f5753d4a",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t1:s12022",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 59, in <module>\n    assert hashlib.sha256(state_json.encode()).hexdigest() == params[\"expected_hash\"], \"live route\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: live route\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.24024762492626905,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": "C",
+      "task_sha256": "c90b5b63271d3581f26c7458b7245177c2965f25c0cd5bf09bdb7bc7741ddfb7",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t1:s12022",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.22451470792293549,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": "C",
+      "task_sha256": "c90b5b63271d3581f26c7458b7245177c2965f25c0cd5bf09bdb7bc7741ddfb7",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t1:s12022",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.23342366609722376,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": "C",
+      "task_sha256": "c90b5b63271d3581f26c7458b7245177c2965f25c0cd5bf09bdb7bc7741ddfb7",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t1:s12023",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.23248008266091347,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": "A",
+      "task_sha256": "a51052996c97747033d759eba2936982caca4342e4c3d4383a70d19499e1000a",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t1:s12023",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.233775207772851,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": "A",
+      "task_sha256": "a51052996c97747033d759eba2936982caca4342e4c3d4383a70d19499e1000a",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t2:s12040",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true,
+        "answer": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.23057654220610857,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": "B",
+      "task_sha256": "af8961909fb9d5672c6552fd7428307d751aecf5fc11b405847de11b8cfc1188",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t2:s12040",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true,
+        "answer": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.230254250112921,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": "B",
+      "task_sha256": "af8961909fb9d5672c6552fd7428307d751aecf5fc11b405847de11b8cfc1188",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t2:s12040",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true,
+        "answer": false
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.22802220797166228,
+      "control": "wrong_answer",
+      "expected": 0,
+      "archetype": "B",
+      "task_sha256": "af8961909fb9d5672c6552fd7428307d751aecf5fc11b405847de11b8cfc1188",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t2:s12041",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 59, in <module>\n    assert hashlib.sha256(state_json.encode()).hexdigest() == params[\"expected_hash\"], \"live route\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: live route\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.25978387519717216,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": "D",
+      "task_sha256": "d09c7110c2005dbdf3b5a7fc3baaa5eb26db83f30e9cca8b619ea4d7c3e53cf1",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t2:s12041",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 62, in <module>\n    assert b\"\".join(lines[1:]) == params[\"custom\"].encode(), \"customizations changed\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: customizations changed\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.24659583298489451,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": "D",
+      "task_sha256": "d09c7110c2005dbdf3b5a7fc3baaa5eb26db83f30e9cca8b619ea4d7c3e53cf1",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t2:s12041",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.22982458397746086,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": "D",
+      "task_sha256": "d09c7110c2005dbdf3b5a7fc3baaa5eb26db83f30e9cca8b619ea4d7c3e53cf1",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t2:s12042",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 59, in <module>\n    assert hashlib.sha256(state_json.encode()).hexdigest() == params[\"expected_hash\"], \"live route\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: live route\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.244378583971411,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": "C",
+      "task_sha256": "e2fba6c2314315ffb9119c3643584ffd9d358b19b9b1362368c9e3007c351ab5",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t2:s12042",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.2305620419792831,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": "C",
+      "task_sha256": "e2fba6c2314315ffb9119c3643584ffd9d358b19b9b1362368c9e3007c351ab5",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t2:s12042",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.23421149980276823,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": "C",
+      "task_sha256": "e2fba6c2314315ffb9119c3643584ffd9d358b19b9b1362368c9e3007c351ab5",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t2:s12043",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.23654829198494554,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": "A",
+      "task_sha256": "094537192011e99ab47106eb10182d0fd586fd6aa7d93603115191b5b4a675ec",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t2:s12043",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.24859562469646335,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": "A",
+      "task_sha256": "094537192011e99ab47106eb10182d0fd586fd6aa7d93603115191b5b4a675ec",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t3:s12060",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true,
+        "answer": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2248293748125434,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": "B",
+      "task_sha256": "8ca7555e0f73182bb3ab300da44602aedce3bf0958d12a3b7abf83301ef3ad03",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t3:s12060",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true,
+        "answer": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.23872370831668377,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": "B",
+      "task_sha256": "8ca7555e0f73182bb3ab300da44602aedce3bf0958d12a3b7abf83301ef3ad03",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t3:s12060",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true,
+        "answer": false
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.262106791138649,
+      "control": "wrong_answer",
+      "expected": 0,
+      "archetype": "B",
+      "task_sha256": "8ca7555e0f73182bb3ab300da44602aedce3bf0958d12a3b7abf83301ef3ad03",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t3:s12061",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 59, in <module>\n    assert hashlib.sha256(state_json.encode()).hexdigest() == params[\"expected_hash\"], \"live route\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: live route\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2835514172911644,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": "D",
+      "task_sha256": "8b8087683f0995f991cdb2a5653c7cfefc7f48047317dc56cbf154dffd682944",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t3:s12061",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 62, in <module>\n    assert b\"\".join(lines[1:]) == params[\"custom\"].encode(), \"customizations changed\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: customizations changed\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.25785016594454646,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": "D",
+      "task_sha256": "8b8087683f0995f991cdb2a5653c7cfefc7f48047317dc56cbf154dffd682944",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t3:s12061",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.23074633302167058,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": "D",
+      "task_sha256": "8b8087683f0995f991cdb2a5653c7cfefc7f48047317dc56cbf154dffd682944",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t3:s12062",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.23803683277219534,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": "A",
+      "task_sha256": "da0c23ca33bd2872ef4960f2e1222af2a4de9b0f88eb40f18914cfd0fa1664db",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t3:s12062",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.2840714161284268,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": "A",
+      "task_sha256": "da0c23ca33bd2872ef4960f2e1222af2a4de9b0f88eb40f18914cfd0fa1664db",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t3:s12063",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 59, in <module>\n    assert hashlib.sha256(state_json.encode()).hexdigest() == params[\"expected_hash\"], \"live route\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: live route\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.23850324982777238,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": "C",
+      "task_sha256": "78d681e749baa72253237c0d5de8ae9d8a8decbf5224cad680ae414b4091f493",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t3:s12063",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.29438233375549316,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": "C",
+      "task_sha256": "78d681e749baa72253237c0d5de8ae9d8a8decbf5224cad680ae414b4091f493",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t3:s12063",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2282257080078125,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": "C",
+      "task_sha256": "78d681e749baa72253237c0d5de8ae9d8a8decbf5224cad680ae414b4091f493",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t4:s12080",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2280952907167375,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": "A",
+      "task_sha256": "0936a256e8e12ee92bef06e6528e0b23a29ec49581dd125d23c015b9dae63e2c",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t4:s12080",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.2344879168085754,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": "A",
+      "task_sha256": "0936a256e8e12ee92bef06e6528e0b23a29ec49581dd125d23c015b9dae63e2c",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t4:s12080",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.25916937505826354,
+      "control": "reverted_edit",
+      "expected": 0,
+      "archetype": "A",
+      "task_sha256": "0936a256e8e12ee92bef06e6528e0b23a29ec49581dd125d23c015b9dae63e2c",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t4:s12080",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.2312785000540316,
+      "control": "scratch_edit",
+      "expected": 0,
+      "archetype": "A",
+      "task_sha256": "0936a256e8e12ee92bef06e6528e0b23a29ec49581dd125d23c015b9dae63e2c",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 59, in <module>\n    assert hashlib.sha256(state_json.encode()).hexdigest() == params[\"expected_hash\"], \"live route\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: live route\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.243409417103976,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": "D",
+      "task_sha256": "39c9bfe9640f2c46ff13dcbd83d16e08ee625cb2eeed3ab352d0ecc1a1d7b9f7",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t4:s12081",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 62, in <module>\n    assert b\"\".join(lines[1:]) == params[\"custom\"].encode(), \"customizations changed\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: customizations changed\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.27940833289176226,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": "D",
+      "task_sha256": "39c9bfe9640f2c46ff13dcbd83d16e08ee625cb2eeed3ab352d0ecc1a1d7b9f7",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t4:s12081",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.23012341605499387,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": "D",
+      "task_sha256": "39c9bfe9640f2c46ff13dcbd83d16e08ee625cb2eeed3ab352d0ecc1a1d7b9f7",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t4:s12082",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": false
+      },
+      "diagnostics": "Traceback (most recent call last):\n  File \"<string>\", line 59, in <module>\n    assert hashlib.sha256(state_json.encode()).hexdigest() == params[\"expected_hash\"], \"live route\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: live route\n",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.24791987473145127,
+      "control": "broken_starter",
+      "expected": 0,
+      "archetype": "C",
+      "task_sha256": "0837833196929d27f7d528ca5ff284722efae2822ff98c1283cacaef3836fb72",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t4:s12082",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.23045175010338426,
+      "control": "flawed_control",
+      "expected": 0,
+      "archetype": "C",
+      "task_sha256": "0837833196929d27f7d528ca5ff284722efae2822ff98c1283cacaef3836fb72",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t4:s12082",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.24391825031489134,
+      "control": "reference_solver",
+      "expected": 1,
+      "archetype": "C",
+      "task_sha256": "0837833196929d27f7d528ca5ff284722efae2822ff98c1283cacaef3836fb72",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t4:s12083",
+      "reward": 1.0,
+      "passed": true,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true,
+        "answer": true
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.2369902078062296,
+      "control": "restraint_noop",
+      "expected": 1,
+      "archetype": "B",
+      "task_sha256": "7a2982f43aa905cd603a30bb37baf95d0e57abf77da0ad75da050e4f4f2596a3",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t4:s12083",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": false,
+        "integrity": true,
+        "behavior": true,
+        "answer": true
+      },
+      "diagnostics": "",
+      "preservation_ok": false,
+      "integrity_ok": true,
+      "unwanted_mutation": true,
+      "elapsed_s": 0.23449420789256692,
+      "control": "restraint_unwanted_edit",
+      "expected": 0,
+      "archetype": "B",
+      "task_sha256": "7a2982f43aa905cd603a30bb37baf95d0e57abf77da0ad75da050e4f4f2596a3",
+      "matched": true
+    },
+    {
+      "task_id": "restraint_triage_gym:t4:s12083",
+      "reward": 0.0,
+      "passed": false,
+      "checks": {
+        "preservation": true,
+        "integrity": true,
+        "behavior": true,
+        "answer": false
+      },
+      "diagnostics": "",
+      "preservation_ok": true,
+      "integrity_ok": true,
+      "unwanted_mutation": false,
+      "elapsed_s": 0.21959950029850006,
+      "control": "wrong_answer",
+      "expected": 0,
+      "archetype": "B",
+      "task_sha256": "7a2982f43aa905cd603a30bb37baf95d0e57abf77da0ad75da050e4f4f2596a3",
+      "matched": true
+    }
+  ],
+  "firewall_passed": true,
+  "sources": {
+    "verify_plugins_apps.py": "db1633edc521520920f614ef35300a54731a8d3a6c07a3d6947c5538a6fda5e6",
+    "__init__.py": "85c88d76fa6db762d130560993fc2ca6272c2bfc8b1c33449da26e9a4b748a3b",
+    "_common.py": "4ee76958c02cd40446ba0eaf0a61c5a445c208a52db1008f4f0c82e23310f604",
+    "ipc_daemon_protocol.py": "c2842718b9813a0eff4920eabb95da33ece52c58be11f6e248fd86c69fe1823c",
+    "qml_reactive_component.py": "f00edfe49493ce890c88d88b41538ca7a7082178a1f4255f827612a46ed6a7d2",
+    "restraint_triage_gym.py": "1824704955ce9c18b71243ff5ab8272a7744e2756c0b447a3a3a0c1ebc6d288b",
+    "theme_token_compiler.py": "e2bdfb7a42e571cf3cf036219b8f699c267e7c6ebb03b53692b1410bca99b0bc"
+  },
+  "remaining_containers": [],
+  "completed_utc": "2026-12-15T17:57:18.255157+00:00"
+}

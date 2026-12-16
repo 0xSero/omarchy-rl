@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "inline_code_shield",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0571,
+  "firewall_ok": true,
+  "index": 68,
+  "omarchy_anchor": "omawrite#48",
+  "pkg_id": "oma-rl-068-inline-code-shield",
+  "prompt_sha256": "7d6e71bb1903057ffcc6f705489b19c02063f09544ecf333ada781d0a0c39df0",
+  "seed": 806805,
+  "setup_sha256": "05c0bde5289b9b4592cfde483edabdbdc0df1a6c2f120fb0b30fdb6000c04c55",
+  "summary": "Protect Markdown literals from emphasis and link highlighting.",
+  "task_id": "inline_code_shield:t4:s806805",
+  "tier": 4
+}

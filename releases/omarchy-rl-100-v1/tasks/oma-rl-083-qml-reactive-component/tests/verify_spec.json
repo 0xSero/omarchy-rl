@@ -1,0 +1,9 @@
+{
+  "env_family": "qml_reactive_component",
+  "expect_no_mutation": true,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-083-qml-reactive-component",
+  "seed": 808302,
+  "task_id": "qml_reactive_component:t4:s808302",
+  "tier": 4
+}

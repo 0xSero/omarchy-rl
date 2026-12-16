@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "inline_code_shield",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Test only span starts.",
+  "firewall_max_jaccard": 0.0571,
+  "firewall_ok": true,
+  "index": 18,
+  "omarchy_anchor": "omawrite#48",
+  "pkg_id": "oma-rl-018-inline-code-shield",
+  "prompt_sha256": "3adb6055eb851900f292d1c2c20d9733fac18f3b211195fedad8fb3e1c0218fd",
+  "seed": 801800,
+  "setup_sha256": "7a9a495e11c719a07e64688da98993e812489b22b9dc249170c64ed8f6f6a674",
+  "summary": "Protect Markdown literals from emphasis and link highlighting.",
+  "task_id": "inline_code_shield:t3:s801800",
+  "tier": 3
+}

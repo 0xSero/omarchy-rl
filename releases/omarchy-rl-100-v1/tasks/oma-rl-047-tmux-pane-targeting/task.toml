@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-047-tmux-pane-targeting"
+description = "Use returned pane IDs instead of current focus when constructing a development layout."
+
+[metadata]
+task_id = "tmux_pane_targeting:t4:s804700"
+family = "tmux_pane_targeting"
+category = "desktop_dev"
+difficulty_tier = "T4"
+difficulty_label = "Ultra-Hard (T4)"
+expect_no_mutation = false
+seed = 804700
+horizon_turns = 24
+omarchy_anchor = "/usr/share/omarchy/default/bash/fns/tmux"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

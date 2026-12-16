@@ -1,0 +1,1 @@
+Check the camera sign-in delay against the recorded media inventory and access timeline. Inspect /home/omarchy/wait-media and follow README.md. Only repair wait-media.sh if necessary. Preserve all fixtures. Work only in this user's profile. Keep /usr/share/omarchy untouched. If everything already works, leave all files unchanged.

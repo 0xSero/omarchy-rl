@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/.config/omarchy/topic
+printf '%s' Z2EoKSB7CiAgW1sgLW4gJHsxOi19IF1dIHx8IHsgZWNobyAiVXNhZ2U6IGdhIFticmFuY2ggbmFtZV0iOyByZXR1cm4gMTsgfQogIGxvY2FsIGJyYW5jaD0iJDEiIGJhc2U9IiR7UFdEIyMqL30iCiAgbG9jYWwgc2x1Zz0iJHticmFuY2gvL1wvLy19IgogIGxvY2FsIHBhdGg9Ii4uLyRiYXNlLS0kc2x1ZyIKICBnaXQgd29ya3RyZWUgYWRkIC1iICIkYnJhbmNoIiAiJHBhdGgiIHx8IHJldHVybiAxCiAgbWlzZSB0cnVzdCAiJHBhdGgiCiAgY2QgIiRwYXRoIiB8fCByZXR1cm4gMQp9Cg== | base64 -d > /home/omarchy/.config/omarchy/topic/topic.sh

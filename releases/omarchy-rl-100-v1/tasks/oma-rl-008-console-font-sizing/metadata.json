@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "console_font_sizing",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Treats an empty cached font as reusable.",
+  "firewall_max_jaccard": 0.0412,
+  "firewall_ok": true,
+  "index": 8,
+  "omarchy_anchor": "/usr/share/omarchy/install/provisioning/console-font.sh",
+  "pkg_id": "oma-rl-008-console-font-sizing",
+  "prompt_sha256": "f05c8fb88cdce6901bac3bfd99084b7c080602d3912fd67141d01a29fc52c7ce",
+  "seed": 800801,
+  "setup_sha256": "3bbbdcea1c102a43e16c8f20f4863d9fa6da1731eff5e671a08cd5fec3dc3196",
+  "summary": "Choose a stable installer console font and rebuild personalized glyphs only when required.",
+  "task_id": "console_font_sizing:t3:s800801",
+  "tier": 3
+}

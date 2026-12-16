@@ -1,0 +1,9 @@
+{
+  "env_family": "ipc_handler_precedence",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-070-ipc-handler-precedence",
+  "seed": 807000,
+  "task_id": "ipc_handler_precedence:t3:s807000",
+  "tier": 3
+}

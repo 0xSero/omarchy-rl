@@ -1,0 +1,9 @@
+{
+  "env_family": "terminal_mux_profile_stack",
+  "expect_no_mutation": false,
+  "firewall_manifest_sha256": "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0",
+  "pkg_id": "oma-rl-043-terminal-mux-profile-stack",
+  "seed": 804300,
+  "task_id": "terminal_mux_profile_stack:t4:s804300",
+  "tier": 4
+}

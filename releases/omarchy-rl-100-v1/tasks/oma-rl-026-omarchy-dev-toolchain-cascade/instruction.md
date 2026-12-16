@@ -1,0 +1,1 @@
+On Omarchy 4.6, my local project checks sometimes disagree with CI about what can land. In /home/omarchy/project-check, run `python3 -B .` to inspect the result. Fix the local scripts if needed. If everything works, leave all files untouched.

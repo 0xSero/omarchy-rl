@@ -1,0 +1,25 @@
+[task]
+name = "omarchy/oma-rl-079-omarchy-theme-pipeline-cascade"
+description = "Diagnose inconsistent Omarchy 4.6 theme switches."
+
+[metadata]
+task_id = "omarchy_theme_pipeline_cascade:t3:s807900"
+family = "omarchy_theme_pipeline_cascade"
+category = "composed"
+difficulty_tier = "T3"
+difficulty_label = "Hard (T3)"
+expect_no_mutation = false
+seed = 807900
+horizon_turns = 24
+omarchy_anchor = "/usr/share/omarchy/bin/omarchy-theme-set"
+
+[agent]
+user = "omarchy"
+timeout_sec = 600.0
+
+[verifier]
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+network_mode = "no-network"

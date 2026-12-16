@@ -1,0 +1,18 @@
+{
+  "category": "plugins_apps",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "qml_reactive_component",
+  "expect_no_mutation": false,
+  "fault_summary": "+ manifest.json points to Missing.qml.",
+  "firewall_max_jaccard": 0.0365,
+  "firewall_ok": true,
+  "index": 33,
+  "omarchy_anchor": "/usr/share/omarchy/shell/services/PluginRegistry.qml",
+  "pkg_id": "oma-rl-033-qml-reactive-component",
+  "prompt_sha256": "83b8ec72dac7bcf1f49677f28e5e9ddbb164ac6049c611287e99d5e4cfbccd58",
+  "seed": 803300,
+  "setup_sha256": "f8cbe84c98e9a6ef1cf4ad2f601256026b337735d5fef980c3f67fe6827ede67",
+  "summary": "Debug a reactive Omarchy service plugin consuming asynchronous telemetry.",
+  "task_id": "qml_reactive_component:t4:s803300",
+  "tier": 4
+}

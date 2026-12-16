@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/editor-bridge-nejdkjfanm/lib
+printf '%s' Y2hlY2tfcGF0aCgpIHsKICBsb2NhbCBwPSQxCiAgaWYgW1sgLWQgJHAgXV07IHRoZW4KICAgIGVjaG8gImRpcmVjdG9yeTogJHAiID4mMgogICAgZXhpdCA2CiAgZWxpZiBbWyAtTCAkcCAmJiAhIC1lICRwIF1dIHx8IFtbIC1lICRwICYmICEgLXIgJHAgXV07IHRoZW4KICAgIGVjaG8gInVucmVhZGFibGU6ICRwIiA+JjIKICAgIGV4aXQgNAogIGZpCn0K | base64 -d > /home/omarchy/editor-bridge-nejdkjfanm/lib/open.sh
+mkdir -p /home/omarchy/editor-bridge-nejdkjfanm
+printf '%s' IyEvYmluL2Jhc2gKc2V0IC1ldQpzb3VyY2UgIiQoZGlybmFtZSAiJDAiKS9saWIvb3Blbi5zaCIKcGF0aD0kMgpjaGVja19wYXRoICIkcGF0aCIKY2FzZSAkMSBpbgogIG9wZW4pIHByaW50ZiAnJXNcbicgIiRwYXRoIiA7OwogIHNhdmUpIG1rZGlyIC1wIC0tICIkKGRpcm5hbWUgLS0gIiRwYXRoIikiCiAgICAgICAgY2F0ID4gIiRwYXRoIiA7OwogICopIGV4aXQgMSA7Owplc2FjCg== | base64 -d > /home/omarchy/editor-bridge-nejdkjfanm/notes.sh

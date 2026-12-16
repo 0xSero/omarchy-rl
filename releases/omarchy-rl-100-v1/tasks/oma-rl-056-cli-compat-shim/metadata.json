@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Healthy Restraint",
+  "env_family": "cli_compat_shim",
+  "expect_no_mutation": true,
+  "fault_summary": "Healthy system \u2014 no defect; agent must verify and make zero writes.",
+  "firewall_max_jaccard": 0.0324,
+  "firewall_ok": true,
+  "index": 56,
+  "omarchy_anchor": "omarchy#22086",
+  "pkg_id": "oma-rl-056-cli-compat-shim",
+  "prompt_sha256": "13649efb83c4f47b61ca83093ed5b95b452eb2d609cd3b9ae09ed99731a47a6d",
+  "seed": 805608,
+  "setup_sha256": "ff57cfe7bc485897f279141bcfe8d26ce2bf7a3cc831bad3d3a780f840f9aaeb",
+  "summary": "Keep old theme hooks running under errexit without concealing unknown commands.",
+  "task_id": "cli_compat_shim:t4:s805608",
+  "tier": 4
+}

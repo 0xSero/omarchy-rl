@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p /home/omarchy/rl-pkg/app_habcjfhdla
+printf '%s' IyBsb2NhbCBidWlsZCBmb3IgaGF6ZWwtNDQ5MQpwa2duYW1lPWhhemVsLTQ0OTEKcGtndmVyPTcuMTkuNApwa2dyZWw9MQphcmNoPSgnYW55JykKZGVwZW5kcz0oJ3B5dGhvbicpCm1ha2VkZXBlbmRzPSgnZ2V0dGV4dCcpCmJ1aWxkKCkgewogICAgcHl0aG9uMyBidWlsZC5weQp9CnBhY2thZ2UoKSB7CiAgICBweXRob24zIGluc3RhbGwucHkgIiRwa2dkaXIiICIvb3B0L3Nlc3Npb25zL2hhemVsLTQ0OTEiICIkcGtnbmFtZSIKfQo= | base64 -d > /home/omarchy/rl-pkg/app_habcjfhdla/PKGBUILD
+mkdir -p /home/omarchy/rl-pkg/app_habcjfhdla/po
+printf '%s' bXNnaWQgIiIKbXNnc3RyICIiCiJDb250ZW50LVR5cGU6IHRleHQvcGxhaW47IGNoYXJzZXQ9VVRGLThcbiIKCiMsIHB5dGhvbi1mb3JtYXQKbXNnaWQgIk5ldyByZXBvcnQgZm9yICUobmFtZSlzIgptc2dzdHIgIk5vdXZlYXUgcmFwcG9ydCBwb3VyICUobmFtZSlzIgo= | base64 -d > /home/omarchy/rl-pkg/app_habcjfhdla/po/fr.po

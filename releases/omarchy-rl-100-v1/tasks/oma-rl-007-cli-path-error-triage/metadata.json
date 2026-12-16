@@ -1,0 +1,18 @@
+{
+  "category": "github_prs",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "cli_path_error_triage",
+  "expect_no_mutation": false,
+  "fault_summary": "Three across \u22652 files where available. Same pool, M and L.",
+  "firewall_max_jaccard": 0.0279,
+  "firewall_ok": true,
+  "index": 7,
+  "omarchy_anchor": "omawrite#13",
+  "pkg_id": "oma-rl-007-cli-path-error-triage",
+  "prompt_sha256": "be43c063db0c2773f5b67beabfbccd3cbd59459b679ab3b0d1695071f740a740",
+  "seed": 800700,
+  "setup_sha256": "bacf2c8b601aa49d189ad1a9635207ddc8b6c99e2a429f5993e2d158e38e0219",
+  "summary": "Keep the first-save path for missing notes and distinguish directory and permission errors.",
+  "task_id": "cli_path_error_triage:t4:s800700",
+  "tier": 4
+}

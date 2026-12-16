@@ -1,0 +1,18 @@
+{
+  "category": "composed",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "omarchy_network_proxy_cascade",
+  "expect_no_mutation": false,
+  "fault_summary": "All four stages, one variant each.",
+  "firewall_max_jaccard": 0.0408,
+  "firewall_ok": true,
+  "index": 27,
+  "omarchy_anchor": "/usr/share/omarchy/default/uwsm/env.d/10-omarchy",
+  "pkg_id": "oma-rl-027-omarchy-network-proxy-cascade",
+  "prompt_sha256": "a9d5a4635a1e6c42cde7caebaad7fb72b2f523b3072dd5130366d52704951744",
+  "seed": 802700,
+  "setup_sha256": "323287f953a04be353e8f74f61bd0a363263e17b2ea845cf5b5fc897ecd65919",
+  "summary": "Diagnose inconsistent access after changing networks on Omarchy 4.6.",
+  "task_id": "omarchy_network_proxy_cascade:t4:s802700",
+  "tier": 4
+}

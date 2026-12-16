@@ -1,0 +1,1 @@
+After changing networks on Omarchy 4.6, some downloads and internal sites seem unreachable. In /home/omarchy/connection-check, run `python3 -B .` to inspect the result. Fix the local scripts if needed. If everything works, leave all files untouched.

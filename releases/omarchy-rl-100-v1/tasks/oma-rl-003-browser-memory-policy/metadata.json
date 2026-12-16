@@ -1,0 +1,18 @@
+{
+  "category": "sysops",
+  "difficulty_label": "Ultra-Hard (T4)",
+  "env_family": "browser_memory_policy",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Ignores the image-build marker and leaves stale managed policy.",
+  "firewall_max_jaccard": 0.0336,
+  "firewall_ok": true,
+  "index": 3,
+  "omarchy_anchor": "/usr/share/omarchy/install/helpers/browser-policy.sh + /usr/share/omarchy/default/chromium/policies/omarchy-low-memory.json",
+  "pkg_id": "oma-rl-003-browser-memory-policy",
+  "prompt_sha256": "ed093c503f492654e9cdf1f2fc9e413a1f3a35c8808affb364a29067df4b3fbf",
+  "seed": 800300,
+  "setup_sha256": "74231558cceb69ac8a759e7b33418c140e2d3d07c861e3d9515569cce67cc0b5",
+  "summary": "Select a managed browser memory policy for a provisioned target without inheriting build-host RAM.",
+  "task_id": "browser_memory_policy:t4:s800300",
+  "tier": 4
+}

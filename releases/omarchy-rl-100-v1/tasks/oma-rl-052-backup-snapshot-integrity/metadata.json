@@ -1,0 +1,18 @@
+{
+  "category": "security_net",
+  "difficulty_label": "Medium (T2)",
+  "env_family": "backup_snapshot_integrity",
+  "expect_no_mutation": false,
+  "fault_summary": "+ retention.py prunes pins.",
+  "firewall_max_jaccard": 0.0304,
+  "firewall_ok": true,
+  "index": 52,
+  "omarchy_anchor": "/usr/share/omarchy/default/snapper/root",
+  "pkg_id": "oma-rl-052-backup-snapshot-integrity",
+  "prompt_sha256": "922225ca67d3e69d990c47262988a8bc8df062849789b26917ae2e9b201ee9fa",
+  "seed": 805200,
+  "setup_sha256": "13862c18c1f8c862263c77676f1b9c517ade8dc513316fe248ad349eac12b557",
+  "summary": "Repair checksum, member validation, retention and atomic notebook updates.",
+  "task_id": "backup_snapshot_integrity:t2:s805200",
+  "tier": 2
+}

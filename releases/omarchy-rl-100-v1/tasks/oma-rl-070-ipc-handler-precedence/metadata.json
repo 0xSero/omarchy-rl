@@ -1,0 +1,18 @@
+{
+  "category": "plugins_apps",
+  "difficulty_label": "Hard (T3)",
+  "env_family": "ipc_handler_precedence",
+  "expect_no_mutation": false,
+  "fault_summary": "+ Adds duplicate registrations.",
+  "firewall_max_jaccard": 0.0315,
+  "firewall_ok": true,
+  "index": 70,
+  "omarchy_anchor": "/usr/share/omarchy/shell/Commons/IpcRegistry.qml + /usr/share/omarchy/shell/Commons/ShellIpc.qml",
+  "pkg_id": "oma-rl-070-ipc-handler-precedence",
+  "prompt_sha256": "3c5587d8425865ee3877bdeef87f1180df5718e86d05f7cc2d074c10848c12a2",
+  "seed": 807000,
+  "setup_sha256": "73693c10f2bd139f4b5e87f8c70999bc43bb1a1a4196ef7ce4eb1ad556bc23b7",
+  "summary": "Route a shell request to the first live enabled handler for its target.",
+  "task_id": "ipc_handler_precedence:t3:s807000",
+  "tier": 3
+}

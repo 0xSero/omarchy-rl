@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from core.firewall import ContaminationFirewall  # noqa: E402
 from core.registry import discover_envs  # noqa: E402
+from envs._sampling import is_healthy  # noqa: E402
 
 HOST = os.getenv("OMARCHY_HOST", socket.gethostname())
 IMAGE = "omarchy-sandbox:4.6"
@@ -72,19 +73,20 @@ def cases(envs, report):
                 for seed in range(start, start + 5):
                     task = env.generate(seed, tier)
                     assert task == env.generate(seed, tier)
-                    assert task.expect_no_mutation == (seed % 10 == 0)
+                    assert task.expect_no_mutation == is_healthy(env.env_family, seed, tier)
                     gate = gates[split].check_instance(task)
                     assert gate.passed, (task.task_id, gate.reasons)
                     report["firewall"][split] += 1
                     report["max_jaccard"] = max(report["max_jaccard"], gate.max_jaccard)
                     bad = task.flawed_controls[0]
-                    if seed == start and split == "train":
-                        yield env, task, "healthy_noop", {}, "", 1
-                        yield env, task, "unwanted_edit", bad["files"], bad["script"], 0
-                    elif seed == start + (1 if split == "train" else 2):
-                        yield env, task, "broken_starter", {}, "", 0
-                        yield env, task, "flawed_control", bad["files"], bad["script"], 0
-                        yield env, task, "reference_solver", task.reference_files, task.reference_script, 1
+                    if (seed == start and split == "train") or seed == start + (1 if split == "train" else 2):
+                        if task.expect_no_mutation:
+                            yield env, task, "healthy_noop", {}, "", 1
+                            yield env, task, "unwanted_edit", bad["files"], bad["script"], 0
+                        else:
+                            yield env, task, "broken_starter", {}, "", 0
+                            yield env, task, "flawed_control", bad["files"], bad["script"], 0
+                            yield env, task, "reference_solver", task.reference_files, task.reference_script, 1
 
 
 def check(case):
@@ -129,7 +131,7 @@ def main():
     report["passed"] = sum(row["ok"] for row in report["results"])
     Path(__file__).with_suffix(".json").write_text(json.dumps(report, indent=2) + "\n")
     print(report["passed"], "/", len(jobs), "remaining", report["remaining"])
-    return int(report["passed"] != 128 or bool(report["remaining"]) or sum(report["firewall"].values()) != 160)
+    return int(report["passed"] != len(jobs) or bool(report["remaining"]) or sum(report["firewall"].values()) != 160)
 
 
 if __name__ == "__main__":

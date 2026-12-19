@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from core.firewall import ContaminationFirewall  # noqa: E402
 from core.registry import discover_envs  # noqa: E402
+from envs._sampling import is_healthy  # noqa: E402
 
 HOST = os.getenv("OMARCHY_HOST", socket.gethostname())
 IMAGE = "omarchy-sandbox:4.6"
@@ -84,6 +85,7 @@ class Runner:
 
 
 def cases(env, tier):
+    probe_done = False
     for seed in (100111, 12002, 100230):
         task = env.generate(seed, tier)
         bad = task.flawed_controls[0]
@@ -94,7 +96,8 @@ def cases(env, tier):
             yield env, task, "broken_starter", {}, "", 0
             yield env, task, "flawed_control", bad["files"], bad["script"], 0
             yield env, task, "reference_solver", task.reference_files, task.reference_script, 1
-            if tier == 4 and seed == 12002:
+            if tier == 4 and not probe_done:
+                probe_done = True
                 name = task.metadata["protected"][0]
                 path = task.metadata["root"] + "/" + name
                 yield (
@@ -167,7 +170,7 @@ def main():
         for tier in env.supported_tiers:
             for seed in SEEDS:
                 task = env.generate(seed, tier)
-                assert task == env.generate(seed, tier) and task.expect_no_mutation == (seed % 10 == 0)
+                assert task == env.generate(seed, tier) and task.expect_no_mutation == is_healthy(env.env_family, seed, tier)
                 split = "train" if seed >= 100000 else "val"
                 gate = ContaminationFirewall(split).check_instance(task)
                 assert gate.passed, (task.task_id, gate)

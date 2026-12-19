@@ -2,21 +2,41 @@
 
 import hashlib
 import json
+import re
 from collections import defaultdict
 
 import torch
 
 from .async_grpo_engine import advantages
 
+_UUID_RE = re.compile(r"\b[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\b")
+_ISO_TS_RE = re.compile(r"\b\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:(?:Z|[+-]\d{2}:?\d{2})\b|\b(?![.\dZ+-]))", re.ASCII)
+_TMP_PATH_RE = re.compile(r"(?<![A-Za-z0-9_./-])(/tmp/(?:omarchy-pi-|tmp\.))[A-Za-z0-9_]{6,}")
+_PID_RE = re.compile(r"(?i)(\bpid(?:[=:][ \t]*|[ \t]+))(?:[2-9]|[1-9]\d+)\b", re.ASCII)
 
-def anchor_hash(turn_idx, signature, observations):
+
+def normalize_observation(text: str, *, normalize_ids: bool = False) -> str:
+    text = text.replace("\r\n", "\n").rstrip("\n")
+    text = _TMP_PATH_RE.sub(r"\1<TMP>", text)
+    text = _PID_RE.sub(r"\1<PID>", text)
+    if normalize_ids:
+        text = _UUID_RE.sub("<UUID>", text)
+        text = _ISO_TS_RE.sub("<TIMESTAMP>", text)
+    return text
+
+
+def anchor_hash(turn_idx, signature, observations, normalize: bool = True, normalize_ids: bool = False):
     """Hash ordered tool results without call IDs, preserving indentation and exit status."""
-
-    def digest(value):
-        return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
-
-    normalized = [text.replace("\r\n", "\n").rstrip("\n") for text in observations]
-    return digest([turn_idx, signature, digest(normalized)])
+    if normalize:
+        normalized = [normalize_observation(text, normalize_ids=normalize_ids) for text in observations]
+    else:
+        normalized = [text.replace("\r\n", "\n").rstrip("\n") for text in observations]
+    obs_digest = hashlib.sha256(
+        json.dumps(normalized, sort_keys=True, separators=(",", ":")).encode()
+    ).hexdigest()
+    return hashlib.sha256(
+        json.dumps([turn_idx, signature, obs_digest], sort_keys=True, separators=(",", ":")).encode()
+    ).hexdigest()
 
 
 def token_advantages(group, step_weight=0.5):

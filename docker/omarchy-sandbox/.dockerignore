@@ -1,0 +1,5 @@
+README.md
+build.sh
+.cache/
+*.log
+.DS_Store

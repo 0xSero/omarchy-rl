@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from envs.sysops import SYSOPS_ENVS  # noqa: E402
 from core.firewall import ContaminationFirewall  # noqa: E402
+from envs._sampling import is_healthy  # noqa: E402
 
 IMAGE = "omarchy-sandbox:4.6"
 HOST = os.getenv("OMARCHY_HOST", socket.gethostname())
@@ -67,7 +68,7 @@ def cases():
             for seed in (100111, 100274, 100230):
                 task = env.generate(seed, tier)
                 assert task == env.generate(seed, tier)
-                assert task.expect_no_mutation == (seed % 10 == 0)
+                assert task.expect_no_mutation == is_healthy(env.env_family, seed, tier)
                 gate = firewall.check_instance(task)
                 assert gate.passed, (task.task_id, gate.reasons)
                 bad = task.flawed_controls[0]
@@ -99,9 +100,10 @@ def main():
                   sha256={str(f.relative_to(ROOT)): hashlib.sha256(f.read_bytes()).hexdigest()
                           for f in [Path(__file__).resolve(), *sorted((ROOT/"envs/sysops").glob("*.py"))]})
     assert report["host"] == HOST
+    jobs = list(cases())
     try:
         with concurrent.futures.ThreadPoolExecutor(3) as pool:
-            report["results"] = list(pool.map(check, cases()))
+            report["results"] = list(pool.map(check, jobs))
     finally:
         remaining = output("docker", "ps", "-aq", "--no-trunc", "--filter", "label=" + LABEL).split()
         for cid in remaining:
@@ -110,8 +112,8 @@ def main():
     report["finished"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
     report["passed"] = sum(row["ok"] for row in report["results"])
     Path(__file__).with_suffix(".json").write_text(json.dumps(report, indent=2) + "\n")
-    print(report["passed"], "/", len(report["results"]), "remaining", report["remaining"])
-    return int(report["passed"] != 128 or bool(report["remaining"]))
+    print(report["passed"], "/", len(jobs), "remaining", report["remaining"])
+    return int(report["passed"] != len(jobs) or bool(report["remaining"]))
 
 
 if __name__ == "__main__":

@@ -2,6 +2,7 @@
 
 import asyncio
 import math
+import time
 
 import httpx
 import pytest
@@ -9,7 +10,7 @@ import torch
 
 from trainer.async_grpo_engine import MASKED_FAILURE_REASONS, RolloutClient, Trajectory, policy_loss
 from trainer.curriculum import Curriculum, Task
-from trainer.gigpo import anchor_hash, token_advantages
+from trainer.gigpo import anchor_hash, normalize_observation, token_advantages
 from trainer.native import update
 from trainer.test_trainer import Server, Tiny, Tokenizer
 
@@ -169,3 +170,63 @@ def test_pi_pre_action_span_and_natural_stop():
         (0, 2, anchor_hash(0, "reset", ["", "inspect"])),
         (4, 6, anchor_hash(1, [pwd], ["EXIT=0"])),
     ]
+
+
+def test_anchor_normalizes_volatile_tokens():
+    call = {"name": "bash", "arguments": {"command": "status"}}
+    a = (
+        "EXIT=0\n"
+        "  pid=1234 pid: 2 PID 567\n"
+        "  dir=/tmp/omarchy-pi-abcdef12/work file=/tmp/tmp.Ab12Cd34Ef.log\n"
+    )
+    b = (
+        "EXIT=0\n"
+        "  pid=5678 pid: 99 PID 42\n"
+        "  dir=/tmp/omarchy-pi-xyz98765/work file=/tmp/tmp.Zx98Yw76Vu.log\n"
+    )
+    assert normalize_observation(a) == normalize_observation(b)
+    assert anchor_hash(1, call, [a]) == anchor_hash(1, call, [b])
+    assert anchor_hash(1, call, [a], normalize=False) != anchor_hash(1, call, [b], normalize=False)
+    assert anchor_hash(1, call, ["EXIT=0\n  pid=12"]) != anchor_hash(1, call, ["EXIT=1\n  pid=12"])
+    assert anchor_hash(1, call, ["EXIT=0\n  pid=12"]) != anchor_hash(1, call, ["EXIT=0\npid=12"])
+    assert anchor_hash(1, call, ["pid=0"]) != anchor_hash(1, call, ["pid=1"])
+    assert anchor_hash(1, call, ["pid=0"]) != anchor_hash(1, call, ["pid=2"])
+    assert anchor_hash(1, call, ["pid=1"]) != anchor_hash(1, call, ["pid=2"])
+    assert anchor_hash(1, call, ["rapid=123"]) != anchor_hash(1, call, ["rapid=456"])
+    assert anchor_hash(1, call, ["/tmp/tmpwatch"]) != anchor_hash(1, call, ["/tmp/tmpfile"])
+    assert anchor_hash(1, call, ["/tmp/tmpdir-alpha"]) != anchor_hash(1, call, ["/tmp/tmpdir-beta"])
+    assert anchor_hash(1, call, ["/foo/tmp/omarchy-pi-abcdef12"]) != anchor_hash(1, call, ["/foo/tmp/omarchy-pi-xyz98765"])
+    assert anchor_hash(1, call, ["/tmp/tmp.Ab_12Cd_34"]) == anchor_hash(1, call, ["/tmp/tmp.Zx_98Yw_76"])
+    assert normalize_observation("pid=\u0662\u0663") == "pid=\u0662\u0663"
+    assert normalize_observation("2026-12-19T12:00:00Z9", normalize_ids=True) == "2026-12-19T12:00:00Z9"
+    assert normalize_observation("2026-12-19T12:00:009", normalize_ids=True) == "2026-12-19T12:00:009"
+    assert normalize_observation("2026-12-19T12:00:00.123Z9", normalize_ids=True) == "2026-12-19T12:00:00.123Z9"
+    assert normalize_observation("2026-12-19T12:00:00.5+02:009", normalize_ids=True) == "2026-12-19T12:00:00.5+02:009"
+    assert normalize_observation("2026-12-19T12:00:00.", normalize_ids=True) == "2026-12-19T12:00:00."
+    for kept in ("2026-12-19T12:00:00z", "2026-12-19T12:00:00foo", "2026-12-19T12:00:00_v2"):
+        assert normalize_observation(kept, normalize_ids=True) == kept
+    for norm in ("2026-12-19T12:00:00Z", "2026-12-19T12:00:00+02:00", "2026-12-19T12:00:00"):
+        assert normalize_observation(norm, normalize_ids=True) == "<TIMESTAMP>"
+    assert normalize_observation("2026-12-19T12:00:00Z.", normalize_ids=True) == "<TIMESTAMP>."
+
+    uuid_a = "UUID=123e4567-e89b-12d3-a456-426614174000"
+    uuid_b = "UUID=ABCDEF01-2345-6789-ABCD-EF0123456789"
+    ts_a = "notAfter=2026-12-19T12:00:00Z started=2026-12-19 12:00:00"
+    ts_b = "notAfter=2025-01-02T03:04:05.678+02:00 started=2024-06-07 08:09:10"
+    assert anchor_hash(1, call, [uuid_a]) != anchor_hash(1, call, [uuid_b])
+    assert anchor_hash(1, call, [ts_a]) != anchor_hash(1, call, [ts_b])
+    assert anchor_hash(1, call, [uuid_a], normalize_ids=True) == anchor_hash(1, call, [uuid_b], normalize_ids=True)
+    assert anchor_hash(1, call, [ts_a], normalize_ids=True) == anchor_hash(1, call, [ts_b], normalize_ids=True)
+    assert normalize_observation(f"{uuid_a}\n{ts_a}", normalize_ids=True) == normalize_observation(
+        f"{uuid_b}\n{ts_b}", normalize_ids=True
+    )
+    assert anchor_hash(1, call, [uuid_a], normalize=False, normalize_ids=True) != anchor_hash(
+        1, call, [uuid_b], normalize=False, normalize_ids=True
+    )
+
+
+def test_normalize_observation_pid_redos_guard():
+    for sample in ("pid" + " " * 8000 + "x", "pid=" + " " * 8000 + "x", "pid" + " " * 8000 + "1234"):
+        start = time.perf_counter()
+        normalize_observation(sample)
+        assert time.perf_counter() - start < 0.1

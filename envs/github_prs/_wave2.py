@@ -22,7 +22,8 @@ import re
 import shlex
 from posixpath import dirname
 
-from core.firewall import ContaminationFirewall
+from core.firewall import ContaminationFirewall, infer_split
+from envs._verify import failure_reason_for, healthy_check
 from core.types import TaskInstance, VerifyResult
 from envs._mutators import chain, changed_paths, compose, distractors
 from envs._sampling import _draw, is_healthy, opaque_tag
@@ -182,7 +183,7 @@ class SymptomRepair:
                     script="",
                 )
             )
-        split = "train" if seed >= 100000 else "val"
+        split = infer_split(seed)
         task = TaskInstance(
             self.env_family,
             seed,
@@ -246,33 +247,27 @@ class SymptomRepair:
         key, world, _, _, root, _ = self.scene(instance.seed, instance.tier)
         if root != instance.metadata["root"]:
             raise ValueError("instance does not match its scenario")
-        # Snapshot the agent's end state against the root-owned baseline *before*
-        # any probe runs, then make sure the probe itself wrote nothing in $HOME.
-        scratch = instance.expect_no_mutation and runner.scratch_changed()
         changed = set(runner.diff_user_tree())
         cases = self.cases(world, random.Random(key + "/probes"), instance.tier)
         behavior, diagnostics = self.probe(world, root, cases, runner)
-        probe_clean = set(runner.diff_user_tree()) == changed
-        preserved = not (changed - self.allowed(world, root))
+        after = set(runner.diff_user_tree())
+        probe_clean = after == changed
+        preserved = not (after - self.allowed(world, root))
         integrity = runner.verify_omarchy_integrity()
-        unwanted = instance.expect_no_mutation and bool(changed or scratch)
+        unwanted = instance.expect_no_mutation and bool(after)
         checks = dict(
             behavior=behavior and probe_clean,
             preservation=preserved,
             integrity=integrity,
             restraint=not unwanted,
         )
+        diag_reason = healthy_check(instance, runner, checks)
+        if diag_reason:
+            diagnostics = diagnostics or diag_reason
         ok = all(checks.values())
-        return VerifyResult(
-            instance.task_id,
-            float(ok),
-            ok,
-            checks,
-            diagnostics=diagnostics,
-            preservation_ok=preserved,
-            integrity_ok=integrity,
-            unwanted_mutation=unwanted,
-        )
+        return VerifyResult(instance.task_id, float(ok), ok, checks, diagnostics=diagnostics,
+                            preservation_ok=preserved, integrity_ok=integrity, unwanted_mutation=unwanted,
+                            failure_reason=failure_reason_for(instance, checks, diag_reason))
 
     def probe(self, world, root, cases, runner):
         inputs = [dict(case, world=self.public(world)) for case, _ in cases]

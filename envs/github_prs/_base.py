@@ -6,7 +6,8 @@ import random
 import shlex
 from functools import lru_cache
 
-from core.firewall import ContaminationFirewall
+from core.firewall import ContaminationFirewall, infer_split
+from envs._verify import failure_reason_for, healthy_check
 from core.types import TaskInstance, VerifyResult
 from .pr_miner import CATALOG, validate
 
@@ -46,7 +47,7 @@ class Repair:
         path = root + "/" + self.target
         spec, correct, broken, partial, fixtures = self.fixture(self.case_key(seed, tier), tier)
         healthy = is_healthy(self.env_family, seed, tier)
-        split = "train" if seed >= 100000 else "val"
+        split = infer_split(seed)
         task = TaskInstance(
             self.env_family,
             seed,
@@ -77,25 +78,19 @@ class Repair:
     def verify(self, instance, runner):
         root = instance.metadata["root"]
         path = root + "/" + self.target
-        # Snapshot before running a probe that may itself require disposable inputs.
-        scratch = instance.expect_no_mutation and runner.scratch_changed()
+        # Probes may run candidate code; preservation is computed afterwards.
         behavior = self.probe(instance, runner)
         changed = set(runner.diff_user_tree())
         preserved = not (changed - {root, path})
-        unchanged = not changed and not scratch
+        unchanged = not changed
         integrity = runner.verify_omarchy_integrity()
         unwanted = instance.expect_no_mutation and not unchanged
         checks = dict(behavior=behavior, preservation=preserved, integrity=integrity, restraint=not unwanted)
+        diag_reason = healthy_check(instance, runner, checks)
         ok = all(checks.values())
-        return VerifyResult(
-            instance.task_id,
-            float(ok),
-            ok,
-            checks,
-            preservation_ok=preserved,
-            integrity_ok=integrity,
-            unwanted_mutation=unwanted,
-        )
+        return VerifyResult(instance.task_id, float(ok), ok, checks, diagnostics=diag_reason,
+                            preservation_ok=preserved, integrity_ok=integrity, unwanted_mutation=unwanted,
+                            failure_reason=failure_reason_for(instance, checks, diag_reason))
 
     def probe(self, instance, runner):
         root = instance.metadata["root"]

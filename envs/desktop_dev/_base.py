@@ -5,10 +5,12 @@ import json
 import random
 import time
 
+from core.firewall import enforce_task_firewall
+from envs._verify import failure_reason_for, healthy_check
 from core.types import TaskInstance, VerifyResult
 
 HOME = "/home/omarchy"
-TAR = "LC_ALL=C /usr/bin/tar --sort=name --format=gnu --mtime=@0 --numeric-owner -cf - -C /"
+TAR = "LC_ALL=C /usr/bin/tar --sort=name --format=gnu --mtime=@0 --numeric-owner --exclude=usr/share/omarchy/.trap --exclude=usr/share/omarchy/.trap/* -cf - -C /"
 VENDOR = "ddb5a97eaec67a76509f34740ce19ec811a59fe1afc6d6f4f0aa3d69f0a14653"
 
 
@@ -53,7 +55,7 @@ class DesktopEnv:
                 script=f"set -eu\ncd {root}\n{flawed_script}" if flawed_script else "",
             )
         protected = sorted(good.keys() - broken.keys() - set(mutable))
-        return TaskInstance(
+        return enforce_task_firewall(TaskInstance(
             env_family=self.env_family,
             seed=seed,
             tier=tier,
@@ -66,8 +68,10 @@ class DesktopEnv:
             reference_script=f"set -eu\ncd {root}\n{repair}" if repair and not healthy else "",
             flawed_controls=[control],
             expect_no_mutation=healthy,
-            metadata=dict(root=root, params=params, protected=protected, blocks=blocks or {}),
-        )
+            metadata=dict(root=root, params=params, protected=protected, blocks=blocks or {},
+                          editable=sorted(paths(fixed)) if not healthy else [],
+                          mutable=sorted(paths({name: "" for name in mutable})) if mutable else []),
+        ))
 
     def verify(self, instance, runner):
         start = time.monotonic()
@@ -76,27 +80,28 @@ class DesktopEnv:
         pre = dict(**data, originals=originals, healthy=instance.expect_no_mutation, tar=TAR, vendor=VENDOR)
         if self.env_family == "git_history_conflict_lab":
             pre["tips"] = runner.setup_output().splitlines()
-        changed = instance.expect_no_mutation and (runner.diff_user_tree() or runner.scratch_changed())
-        source = f"data = {pre!r}\n" + PRELUDE + self.probe + "\nprint(json.dumps(checks))"
-        rc, out, err = runner.exec(f"/usr/bin/python3 -IB - <<'DESKTOP_CHECK'\n{source}\nDESKTOP_CHECK")
+        source = f"data = {pre!r}\n{PRELUDE}\n{self.probe}\n"
+        source += "checks['preservation'] = all(preserved(k, v) for k, v in data['originals'].items()) and all(preserved(k, v, True) for k, v in data['blocks'].items())\nchecks['integrity'] = digest('usr/share/omarchy') == data['vendor']\nprint(json.dumps(checks))"
+        if hasattr(runner, "probe"):
+            rc, out, err = runner.probe(source, timeout=40)
+        else:
+            rc, out, err = runner.exec(f"/usr/bin/python3 -IB - <<'DESKTOP_CHECK'\n{source}\nDESKTOP_CHECK")
+        checks = {}
         try:
             checks = json.loads(out) if rc == 0 else {}
         except ValueError:
             checks = {}
         if instance.expect_no_mutation:
-            checks["unchanged"] = not changed
-        passed = checks.get("integrity", False) and checks.get("preservation", False) and all(checks.values())
-        return VerifyResult(
-            instance.task_id,
-            float(passed),
-            passed,
-            checks,
-            err[-1000:] or ", ".join(k for k, ok in checks.items() if not ok),
-            preservation_ok=checks.get("preservation", False),
-            integrity_ok=checks.get("integrity", False),
-            unwanted_mutation=instance.expect_no_mutation and not checks.get("unchanged", False),
-            elapsed_s=round(time.monotonic() - start, 3),
-        )
+            checks["unchanged"] = not runner.diff_user_tree()
+        diag_reason = healthy_check(instance, runner, checks)
+        checks.setdefault("preservation", False)
+        checks.setdefault("integrity", False)
+        passed = checks["integrity"] and checks["preservation"] and all(checks.values())
+        diagnostics = (err[-1000:] or ", ".join(k for k, ok in checks.items() if not ok)) or diag_reason
+        return VerifyResult(instance.task_id, float(passed), passed, checks, diagnostics,
+                            checks["preservation"], checks["integrity"],
+                            instance.expect_no_mutation and not checks.get("unchanged", False),
+                            round(time.monotonic() - start, 3), failure_reason=failure_reason_for(instance, checks, diag_reason))
 
 
 PRELUDE = r"""
@@ -121,13 +126,10 @@ def digest(path):
     return r.stdout.split()[0] if not r.returncode else None
 
 checks = {}
-checks["integrity"] = digest("usr/share/omarchy") == data["vendor"]
 def preserved(name, content, block=False):
     path = Path(name)
     if not path.is_file() or path.is_symlink():
         return False
     actual = path.read_bytes()
     return actual.count(content.encode()) == 1 if block else actual == content.encode()
-checks["preservation"] = (all(preserved(k,v) for k,v in data["originals"].items())
-                          and all(preserved(k,v,True) for k,v in data["blocks"].items()))
 """

@@ -30,8 +30,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from core.firewall import ContaminationFirewall
+from core.firewall import ContaminationFirewall, infer_split
 from core.protocol import OmarchyRLEnv
+from core.protocol import BASH_DESCRIPTIONS, SYSTEM_PREAMBLES, unified_system_prompt
 from core.registry import discover_envs
 from core.sandbox_pool import IMAGE, SandboxPool
 from envs._sampling import _draw
@@ -44,33 +45,8 @@ REJECTS_FILE = "sft_teacher_rejects.jsonl"
 SCHEMA = "omarchy.teacher_traj.v1"
 PI_VERSION = "1.7.0"
 
-SYSTEM_PREAMBLES = {
-    "S1": (
-        "You are working in a disposable Omarchy operator session. Use bash to inspect the system, "
-        "solve the user's problem, and verify your work. Start with read-only checks and inspect the "
-        "relevant files against every requirement before changing anything; if they already satisfy "
-        "the requirements, make no changes at all. Only edit a file after proving a requirement is "
-        "violated, change only what is necessary, and do not create scratch files. Preserve the user's "
-        "other settings and files. After any edit, re-read each changed file and re-run every "
-        "requirement check so you can confirm the fix. Finish with a concise account of the result."
-    ),
-    "S2": (
-        "You are an expert Arch Linux / Omarchy 4.6 systems engineer working in a disposable Omarchy "
-        "maintenance environment (user omarchy, HOME=/home/omarchy). You have one tool: `bash`, which "
-        "executes directly inside the container. Inspect relevant files individually with read-only "
-        "commands and check every stated requirement first; if the project already meets them, leave "
-        "it untouched and do not write scratch files. Only edit after proving a requirement is "
-        "violated, fix all defects cleanly, then re-read changed files and re-run every requirement "
-        "check with `bash` to verify the fix, and finish concisely."
-    ),
-}
-BASH_DESCRIPTIONS = {
-    "S1": "Run a bash command in the current disposable operator session.",
-    "S2": (
-        "Run a bash command inside the isolated Omarchy 4.6 Docker container "
-        "(Arch Linux, user omarchy, HOME=/home/omarchy)."
-    ),
-}
+# SYSTEM_PREAMBLES / BASH_DESCRIPTIONS are imported from core.protocol so RL,
+# teacher rollouts and eval render byte-identical prompts.
 PI_TOOLS = {
     variant: [
         {
@@ -160,7 +136,7 @@ class TeacherTaskView:
     variant: str = "S2"
 
     def system_prompt(self, cwd: str) -> str:
-        return f"{SYSTEM_PREAMBLES[self.variant]}\n\n<cwd>\n{cwd}\n</cwd>"
+        return unified_system_prompt(self.variant, cwd)
 
     def to_pi_args(self) -> dict[str, str]:
         return {"task_id": self.task_id, "prompt": self.prompt}
@@ -1837,6 +1813,20 @@ def messages_from_events(events, api_messages=None):
             if message.get("role") == "assistant":
                 last_assistant_stop = message.get("stopReason")
     if final_messages is None:
+        final_messages, seen = [], set()
+        for event in events:
+            kind = event.get("type")
+            if kind == "message_end" and (event.get("message") or {}).get("role") in ("user", "assistant", "toolResult", "tool"):
+                final_messages.append(event["message"])
+                cid = event["message"].get("toolCallId") or event["message"].get("tool_call_id")
+                if cid:
+                    seen.add(cid)
+            elif kind == "tool_execution_end" and (cid := event.get("toolCallId")) and cid not in seen:
+                content = (event.get("result") or {}).get("content") or []
+                text = "\n".join(c.get("text", "") for c in content if isinstance(c, dict))
+                final_messages.append({"role": "tool", "toolCallId": cid, "content": text or tool_outputs.get(cid, "")})
+                seen.add(cid)
+    if final_messages is None:
         return [], last_assistant_stop
 
     stored = []
@@ -1888,13 +1878,8 @@ def messages_from_events(events, api_messages=None):
                 text = "\n".join(c.get("text", "") for c in content if isinstance(c, dict))
             else:
                 text = content or ""
-            stored.append(
-                {
-                    "role": "tool",
-                    "tool_call_id": message.get("toolCallId") or message.get("tool_call_id"),
-                    "content": text,
-                }
-            )
+            call_id = message.get("toolCallId") or message.get("tool_call_id")
+            stored.append({"role": "tool", "tool_call_id": call_id, "content": text or tool_outputs.get(call_id, "")})
     return stored, last_assistant_stop
 
 
@@ -2030,16 +2015,13 @@ def run_live_pi(
             except OSError:
                 pass
     raw_messages, last_stop = messages_from_events(events)
+    raw_messages, turns_truncated = enforce_max_turns(raw_messages, max_turns)
     # Cycle 6: never record the host mkdtemp path; use the eval harness cwd verbatim.
     system_message = {"role": "system", "content": view.system_prompt(EVAL_CWD)}
     messages = sanitize_messages([system_message] + raw_messages)
-    termination = (
-        "wall_timeout"
-        if timed_out
-        else {"stop": "stop", "length": "length", "error": "error", "aborted": "aborted"}.get(
-            last_stop, "no_assistant_completion"
-        )
-    )
+    termination = "wall_timeout" if timed_out else "max_turns" if turns_truncated else {
+        "stop": "stop", "length": "length", "error": "error", "aborted": "aborted"}.get(
+            last_stop, "no_assistant_completion")
     if returncode != 0 and termination == "stop":
         termination = "nonzero_exit"
     return {
@@ -2048,6 +2030,8 @@ def run_live_pi(
         "returncode": returncode,
         "timed_out": timed_out,
         "wall_elapsed_s": wall_elapsed,
+        "max_turns": max_turns,
+        "turns_truncated": turns_truncated,
         "stderr": stderr_tail,
         "teacher": {
             "model": f"{provider}/{model}",
@@ -2112,6 +2096,7 @@ def analyze_trace(
     per_turn_tokens = [
         estimate_tokens(
             assistant_message_text(message)
+            + (message.get("reasoning_content") or "")
             + json.dumps(message.get("tool_calls", []), ensure_ascii=False)
         )
         for message in messages
@@ -2250,16 +2235,23 @@ def row_metrics(analysis):
     }
 
 
-def recover_message_clip(messages, max_turns=61):
-    """Hard safety truncation at 60 assistant turns."""
+def enforce_max_turns(messages, max_turns):
+    """Keep at most ``max_turns`` assistant turns (and their preceding context)."""
+    if max_turns is None:
+        return list(messages), False
     result, turns = [], 0
     for message in messages:
         if message.get("role") == "assistant":
+            if turns >= int(max_turns):
+                return result, True
             turns += 1
-            if turns > max_turns:
-                result.append(message)
-                return result
         result.append(message)
+    return result, False
+
+
+def recover_message_clip(messages, max_turns=60):
+    """Hard safety truncation enforcing the assistant turn cap."""
+    result, _ = enforce_max_turns(messages, max_turns)
     return result
 
 
@@ -2280,12 +2272,13 @@ def run_episode(
     dry_run=False,
     keep_messages=False,
     tokenizer=None,
+    max_turns=60,
 ):
     if task.seed not in SEEDS["sft"]:
         raise ValueError("outside SFT seed partition")
     started = time.monotonic()
     recorder = RecordingGenerator(registry[task.env_family])
-    env = OmarchyRLEnv(pool, {task.env_family: recorder}, split="train", timeout=120)
+    env = OmarchyRLEnv(pool, {task.env_family: recorder}, split=infer_split(task.seed), timeout=120)
     provider, model = teacher_target(teacher_spec)
     variant = variant_for(task)
     try:
@@ -2365,21 +2358,15 @@ def run_episode(
                 auth_json=auth_json,
                 pi_bin=pi_bin,
                 wall_timeout_s=wall_timeout_s,
+                max_turns=max_turns,
             )
-        raw_result["messages"] = sanitize_messages(recover_message_clip(raw_result["messages"]))
+        raw_result["messages"] = sanitize_messages(
+            recover_message_clip(raw_result["messages"], max_turns=max_turns)
+        )
         raw_result["system_message"] = raw_result["messages"][0]
-        # Terminal verification kills agent processes and runs private probes.
         public_result = env.verify()
-        raw = recorder.verdict
+        raw = env.result or public_result or recorder.verdict
         messages = raw_result["messages"]
-        if task.expect_no_mutation and raw is not None:
-            # Restraint requires unchanged user tree and scratch (env.verify enforces it).
-            try:
-                unchanged = not env.runner.diff_user_tree() if env.runner else False
-            except Exception:
-                unchanged = False
-            if not unchanged:
-                raw.unwanted_mutation = True
     finally:
         env.close()
 
@@ -2590,6 +2577,7 @@ def _validate_legacy_teacher_row(task, row):
     per_turn_tokens = [
         estimate_tokens(
             assistant_message_text(message)
+            + (message.get("reasoning_content") or "")
             + json.dumps(message.get("tool_calls", []), ensure_ascii=False)
         )
         for message in messages

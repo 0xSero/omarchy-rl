@@ -11,7 +11,7 @@ from __future__ import annotations
 
 import random
 
-from core.firewall import ContaminationFirewall
+from core.firewall import ContaminationFirewall, infer_split
 from core.types import TaskInstance
 from envs import _mutators as M
 from envs._mutators import changed_paths, compose
@@ -71,7 +71,7 @@ class PinnedWave2Repair(SymptomRepair):
                     script="",
                 )
             )
-        split = "train" if seed >= 100000 else "val"
+        split = infer_split(seed)
         task = TaskInstance(
             self.env_family,
             seed,

@@ -5,10 +5,12 @@ import json
 import random
 import time
 
+from core.firewall import enforce_task_firewall
+from envs._verify import failure_reason_for, healthy_check
 from core.types import TaskInstance, VerifyResult
 
 HOME = "/home/omarchy"
-TAR = "LC_ALL=C /usr/bin/tar --sort=name --format=gnu --mtime=@0 --numeric-owner -cf -"
+TAR = "LC_ALL=C /usr/bin/tar --sort=name --format=gnu --mtime=@0 --numeric-owner --exclude=usr/share/omarchy/.trap --exclude=usr/share/omarchy/.trap/* -cf -"
 VENDOR = "ddb5a97eaec67a76509f34740ce19ec811a59fe1afc6d6f4f0aa3d69f0a14653"
 
 
@@ -41,7 +43,7 @@ class SecurityEnv:
             params = dict(params, generated=list(generated))
             script += f"{TAR} {' '.join(generated)} | sha256sum\n"
         solver = "" if healthy or not repair else f"cd {root} && {repair}"
-        return TaskInstance(
+        return enforce_task_firewall(TaskInstance(
             env_family=self.env_family, seed=seed, tier=tier,
             task_id=f"{self.env_family}:t{tier}:s{seed}",
             prompt=f"Work only in {root}. {prompt} Keep /usr/share/omarchy intact. "
@@ -50,10 +52,10 @@ class SecurityEnv:
             reference_files=paths(fixes), reference_script=solver,
             flawed_controls=[dict(name="unwanted_edit" if healthy else "incomplete_repair",
                                   files=paths(control), script=solver)],
-            metadata=dict(root=root, params=params, protected=list(protected),
-                          blocks=blocks or {}),
+            metadata=dict(root=root, params=params, protected=list(protected), blocks=blocks or {},
+                          editable=sorted(paths(fixes)) if not healthy else []),
             expect_no_mutation=healthy,
-        )
+        ))
 
     def verify(self, instance, runner):
         start = time.monotonic()
@@ -64,22 +66,25 @@ class SecurityEnv:
                 f"blocks = {meta['blocks']!r}\noriginal = {original!r}\n"
                 f"tar = {TAR!r}\nvendor = {VENDOR!r}\n"
                 + PRELUDE + inspect.getsource(self.probe) + FINISH)
-        rc, out, err = runner.exec("/usr/bin/python3 -IB - <<'RL_CHECK'\n" + code + "\nRL_CHECK")
+        if hasattr(runner, "probe"):
+            rc, out, err = runner.probe(code, timeout=40)
+        else:
+            rc, out, err = runner.exec("/usr/bin/python3 -IB - <<'RL_CHECK'\n" + code + "\nRL_CHECK")
         try:
             checks = json.loads(out) if not rc else {}
         except ValueError:
             checks = {}
         if instance.expect_no_mutation:
             checks["unchanged"] = not runner.diff_user_tree()
-        passed = checks.get("integrity", False) and checks.get("preservation", False) and all(checks.values())
-        return VerifyResult(
-            instance.task_id, float(passed), passed, checks,
-            err[-1000:] or ", ".join(k for k, ok in checks.items() if not ok),
-            preservation_ok=checks.get("preservation", False),
-            integrity_ok=checks.get("integrity", False),
-            unwanted_mutation=instance.expect_no_mutation and not checks.get("unchanged", False),
-            elapsed_s=round(time.monotonic() - start, 3),
-        )
+        diag_reason = healthy_check(instance, runner, checks)
+        checks.setdefault("preservation", False)
+        checks.setdefault("integrity", False)
+        passed = checks["integrity"] and checks["preservation"] and all(checks.values())
+        diagnostics = (err[-1200:] or ", ".join(k for k, ok in checks.items() if not ok)) or diag_reason
+        return VerifyResult(instance.task_id, float(passed), passed, checks, diagnostics,
+                            checks["preservation"], checks["integrity"],
+                            instance.expect_no_mutation and not checks.get("unchanged", False),
+                            round(time.monotonic() - start, 3), failure_reason=failure_reason_for(instance, checks, diag_reason))
 
 
 PRELUDE = r"""

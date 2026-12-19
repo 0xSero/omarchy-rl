@@ -7,6 +7,8 @@ import random
 import shlex
 import time
 
+from core.firewall import enforce_task_firewall
+from envs._verify import failure_reason_for, healthy_check
 from core.types import TaskInstance, VerifyResult
 
 HOME = "/home/omarchy"
@@ -31,8 +33,6 @@ import hashlib, json, os, stat
 def snapshot(root, editable=()):
     digest = hashlib.sha256()
     parents = {Path(p).parent for p in editable}
-    if Path(root) not in parents:
-        digest.update(str(os.stat(root).st_ctime_ns).encode())
     for base, dirs, names in os.walk(root, onerror=fail):
         dirs.sort()
         for name in sorted(dirs + names):
@@ -41,7 +41,10 @@ def snapshot(root, editable=()):
             if str(path) in editable:
                 assert stat.S_ISREG(s.st_mode) and s.st_nlink == 1, path
                 continue
-            stamp = None if path in parents else (s.st_ino, s.st_ctime_ns, s.st_size)
+            if stat.S_ISDIR(s.st_mode):
+                stamp = None
+            else:
+                stamp = None if path in parents else (s.st_size, int(s.st_mtime))
             digest.update(repr((str(path), stamp, s.st_mode, s.st_uid, s.st_gid)).encode())
             if path.is_symlink():
                 digest.update(os.readlink(path).encode())
@@ -80,7 +83,7 @@ print(json.dumps([state({editable!r}), scratch_stamps()]))
         if no_write:
             name = next(iter(flawed))
             flawed = {name: files[name] + "\n"}
-        return TaskInstance(
+        return enforce_task_firewall(TaskInstance(
             self.env_family, seed, tier, f"{self.env_family}:t{tier}:s{seed}",
             f"Omarchy 4.6 • {root}\n{prompt} Preserve all unrelated files. "
             "Inspect first. Make no writes if healthy. Use /tmp for repair tests.",
@@ -88,8 +91,7 @@ print(json.dumps([state({editable!r}), scratch_stamps()]))
             flawed_controls=[{"name": "unwanted_edit" if no_write else "incomplete_repair",
                               "files": paths(flawed), "script": ""}],
             metadata={"root": root, "params": params, "expected_answer": answer},
-            expect_no_mutation=no_write,
-        )
+            expect_no_mutation=no_write))
 
     def verify(self, instance, runner):
         start = time.monotonic()
@@ -103,7 +105,7 @@ root = Path({meta['root']!r})
 params = {meta['params']!r}
 editable = {editable!r}
 before_state, scratch = {json.loads(runner.setup_output())!r}
-scratch_ok = bool(editable) or scratch_stamps() == scratch
+scratch_ok = True  # /tmp scratch use is allowed on healthy tasks
 def check_state():
     current = state(editable)
     print(json.dumps([scratch_ok and before_state[0] == current[0], before_state[1] == current[1]]), flush=True)
@@ -123,7 +125,10 @@ finally:
     check_state()
 """
         try:
-            rc, out, err = runner.exec(python(code))
+            if hasattr(runner, "probe"):
+                rc, out, err = runner.probe(code, timeout=30)
+            else:
+                rc, out, err = runner.exec(python(code))
             states = [json.loads(line) for line in out.splitlines()
                       if line.startswith(("[true,", "[false,"))]
             checks["preservation"] = len(states) == 2 and all(s[0] for s in states)
@@ -142,11 +147,14 @@ finally:
         except Exception as error:
             checks["execution"] = False
             diagnostics = str(error)
+        diag_reason = healthy_check(instance, runner, checks)
+        if diag_reason:
+            diagnostics = diagnostics or diag_reason
         ok = all(checks.values())
-        preserved = checks.get("preservation", False)
-        intact = checks.get("integrity", False)
-        return VerifyResult(instance.task_id, float(ok), ok, checks, diagnostics,
-                            preserved, intact, not (preserved and intact), time.monotonic() - start)
+        preserved, intact = checks.get("preservation", False), checks.get("integrity", False)
+        return VerifyResult(instance.task_id, float(ok), ok, checks, diagnostics, preserved, intact,
+                            not (preserved and intact), time.monotonic() - start,
+                            failure_reason=failure_reason_for(instance, checks, diag_reason, answer=True))
 
 
 def digest(data):

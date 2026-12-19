@@ -22,10 +22,14 @@ def probe(p, checks, run, tmp):
         checks["nft_parse"] = False
         return
 
-    def statements(text):
-        return [" ".join(line.split()) for line in re.split(r"[;\n]", text) if line.strip()]
+    def strip_comments(text):
+        return re.sub(r'("[^"\\]*(?:\\.[^"\\]*)*")|#[^\n]*', lambda m: m.group(1) or "", text)
 
-    main = Path("main.nft").read_text()
+    def statements(text):
+        cleaned = strip_comments(text)
+        return [" ".join(line.split()) for line in re.split(r"[;\n]", cleaned) if line.strip()]
+
+    main = strip_comments(Path("main.nft").read_text())
     table = re.fullmatch(r"\s*table\s+ip\s+(\w+)\s*\{([^{}]*)\}\s*", main)
     includes = [f'include "{Path.cwd()}/conf.d/{part}.nft"' for part in ("ports", "flow", "desk")]
     checks["topology"] = bool(table and table[1] == p["table"] and statements(table[2]) == includes)
@@ -34,7 +38,7 @@ def probe(p, checks, run, tmp):
                          r"\{\s*([1-9][0-9]*(?:\s*,\s*[1-9][0-9]*)*)\s*\}\s*;?\s*\}\s*", ports)
     checks["service_set"] = bool(named and named[1] == p["group"] and named[2] == "inet_service"
                                  and sorted(map(int, named[3].split(","))) == p["ports"])
-    flow = re.sub(r"#[^\n]*", "", Path("conf.d/flow.nft").read_text())
+    flow = strip_comments(Path("conf.d/flow.nft").read_text())
     pattern = r"(?m)^[ \t]*chain[ \t]+(\w+)[ \t]*\{([^{}]*)\}[ \t]*$"
     chains = [(name, statements(body)) for name, body in re.findall(pattern, flow)]
     checks["chain_shape"] = (not re.sub(pattern, "", flow).strip() and len(chains) == 3
@@ -45,13 +49,17 @@ def probe(p, checks, run, tmp):
     inbound, outbound, nat = [by_name.get(k, []) for k in p["chains"]]
     checks["fail_closed"] = inbound[:2] == ["type filter hook input priority filter", "policy drop"]
     match = "tcp dport @" + p["group"]
-    rules = [re.sub(r"related,\s*established|established,\s*related", "established,related", s)
-             for s in inbound[2:]]
+    def normalize_rule(s):
+        s = re.sub(r"\s+", " ", s).strip()
+        s = re.sub(r"related,\s*established|established,\s*related", "established,related", s)
+        return re.sub(r"^ct state new\s+|\s+ct state new(?=\s+(?:accept|drop)$)", "", s)
+
+    rules = [normalize_rule(s) for s in inbound[2:]]
     checks["priority"] = rules == [
         "ct state established,related accept", f"{match} limit rate {p['rate']}/second accept",
         match + " drop", "jump " + p["desk"]]
-    checks["outbound"] = outbound == ["type filter hook output priority filter", "policy drop",
-                                      "ct state established,related accept", f"udp dport {p['udp']} accept"]
+    out_rules = [normalize_rule(s) for s in outbound]
+    checks["outbound"] = (len(out_rules) == 4 and out_rules[:3] == ["type filter hook output priority filter", "policy drop", "ct state established,related accept"] and re.fullmatch(rf"(?:ct state new )?udp dport {p['udp']}(?: ct state new)? accept", out_rules[3]) is not None)
     checks["nat"] = nat == ["type nat hook postrouting priority srcnat", "policy accept",
                             f"ip saddr {p['source']} masquerade"]
 

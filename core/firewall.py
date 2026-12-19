@@ -18,6 +18,26 @@ from .types import TaskInstance
 MANIFEST = Path(__file__).with_name("eval_exclusion_manifest.json")
 PIN = "2dc1d1cfa1792ebdef6b788e8482355bb700602edf547eab674d3dbf9aa7b4a0"
 
+SEED_NAMESPACES = {
+    "val": (10_000, 100_000),
+    "train": (100_000, 500_000),
+    "sft": (500_000, 600_000),
+    "anchor": (600_000, 700_000),
+    "release": (800_000, 900_000),
+}
+PUBLIC_FIXTURE_KEYS = {
+    "params", "root", "protected", "blocks", "split", "editable", "mutable",
+    "allowed_mutations", "allowed_prefixes", "target_files", "fixtures", "family",
+    "category", "tier", "expect_no_mutation", "omarchy_anchor"}
+
+
+def seed_in_split(seed, split):
+    return split in SEED_NAMESPACES and type(seed) is int and SEED_NAMESPACES[split][0] <= seed < SEED_NAMESPACES[split][1]
+
+
+def infer_split(seed):
+    return next((k for k, (lo, hi) in SEED_NAMESPACES.items() if type(seed) is int and lo <= seed < hi), "train")
+
 
 def sha(s: str) -> str:
     return hashlib.sha256(s.encode()).hexdigest()
@@ -85,10 +105,13 @@ def _leaks(value, visible, key="", public=False):
         ):
             return True
         if key == "expected_answer" and isinstance(value, dict) and len(value) > 1:
-            return False
+            return any(
+                isinstance(v, (dict, list, tuple)) and _leaks(v, visible, "expected_answer", False)
+                for v in value.values()
+            )
         if isinstance(value, dict):
             for k, v in value.items():
-                fixture = public or k in {"params", "root", "protected", "blocks", "split"}
+                fixture = public or k in PUBLIC_FIXTURE_KEYS
                 if re.search(
                     r"answer|secret|expected|verifier|assertion|hidden|solution|oracle|private|gold", k, re.I
                 ):
@@ -102,7 +125,7 @@ def _leaks(value, visible, key="", public=False):
 
 class ContaminationFirewall:
     def __init__(self, split="train", threshold=0.35):
-        if split not in ("train", "val") or not 0 < threshold <= 1:
+        if split not in SEED_NAMESPACES or not 0 < threshold <= 1:
             raise ValueError("invalid split or threshold")
         self.split, self.threshold = split, threshold
         self.data, self.ids, self.markers = _load()
@@ -110,9 +133,7 @@ class ContaminationFirewall:
     def check_instance(self, instance: TaskInstance) -> FirewallReport:
         reasons = []
         seed = instance.seed
-        if type(seed) is not int or not (
-            seed >= 100_000 if self.split == "train" else 10_000 <= seed < 100_000
-        ):
+        if not seed_in_split(seed, self.split):
             reasons.append("seed_namespace")
         if instance.metadata.get("split", self.split) != self.split:
             reasons.append("split_mismatch")
@@ -168,15 +189,39 @@ class ContaminationFirewall:
         return FirewallReport(not reasons, tuple(reasons), score)
 
 
+@lru_cache(maxsize=8)
+def _gate_for_split(split):
+    return ContaminationFirewall(split)
+
+
+def enforce_task_firewall(task: TaskInstance) -> TaskInstance:
+    split = task.metadata.get("split")
+    if split == "invalid":
+        return task
+    if split not in SEED_NAMESPACES:
+        split = infer_split(task.seed)
+    if getattr(task, "_firewall_checked", None) == split:
+        return task
+    report = _gate_for_split(split).check_instance(task)
+    if report.reasons == ("seed_namespace",):
+        task.metadata["split"] = "invalid"
+        return task
+    if not report.passed:
+        raise ValueError((task.task_id, report.reasons))
+    task.metadata.setdefault("split", split)
+    object.__setattr__(task, "_firewall_checked", split)
+    return task
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scan-dir", type=Path, required=True)
-    parser.add_argument("--split", choices=("train", "val"), default="train")
+    parser.add_argument("--split", choices=tuple(SEED_NAMESPACES), default="train")
     parser.add_argument("--count", type=int, default=10)
     parser.add_argument("--seed", type=int)
     args = parser.parse_args()
     gate = ContaminationFirewall(args.split)
-    start = args.seed if args.seed is not None else (100000 if args.split == "train" else 10000)
+    start = args.seed if args.seed is not None else SEED_NAMESPACES[args.split][0]
     root = args.scan_dir.resolve(strict=True)
 
     def instances():
